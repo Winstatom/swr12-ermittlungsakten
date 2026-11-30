@@ -358,6 +358,13 @@ select, input.sw-num { border-width: 2px; border-radius: 12px; }
 }
 @media print { .sw-footer, #sw-pfad, #sw-geschafft { display: none !important; } }
 
+.sw-flow-no.sw-flow-ja { border-color: var(--green); color: var(--green-dark); background: var(--green-soft); }
+.sw-flow-no.sw-flow-ja:before { content: "ja →"; background: var(--paper); }
+.sw-flow-end.neutral { background: var(--paper-2); border-color: var(--line); }
+
+.sw-zahl { margin: 14px 0; font-size: 1.2rem; font-weight: 700; }
+input.sw-num.sw-num-gross { max-width: 160px; font-size: 1.3rem; text-align: center; }
+
 </style>
 </head>
 <body>
@@ -3066,14 +3073,14 @@ var qrcode = function() {
   }
 
   function flow(d) {
+    // Je Schritt ein Seitenausgang: „nein →“ (Standard) oder „ja →“ (wenn s.ja gesetzt); der Pfeil nach unten ist der jeweils andere Fall.
     var h = '<div class="sw-flow">';
     for (var i = 0; i < d.schritte.length; i++) {
-      var s = d.schritte[i];
-      h += '<div class="sw-flow-step"><div class="sw-flow-q">' + esc(s.frage) + '</div>' +
-        (s.nein ? '<div class="sw-flow-no">' + esc(s.nein) + '</div>' : '<div></div>') + '</div>' +
-        '<div class="sw-flow-arrow">↓ ' + (s.nein ? 'ja' : 'weiter') + '</div>';
+      var s = d.schritte[i], side = s.ja ? '<div class="sw-flow-no sw-flow-ja">' + esc(s.ja) + '</div>' : (s.nein ? '<div class="sw-flow-no">' + esc(s.nein) + '</div>' : '<div></div>');
+      h += '<div class="sw-flow-step"><div class="sw-flow-q">' + esc(s.frage) + '</div>' + side + '</div>' +
+        '<div class="sw-flow-arrow">↓ ' + (s.ja ? 'nein' : (s.nein ? 'ja' : 'weiter')) + '</div>';
     }
-    h += '<div class="sw-flow-yes">' + esc(d.ja) + '</div>';
+    h += '<div class="sw-flow-yes sw-flow-end' + (d.neutral ? ' neutral' : '') + '">' + esc(d.ja) + '</div>';
     if (d.hinweis) h += '<p class="klein" style="margin-top:10px">' + esc(d.hinweis) + '</p>';
     return h + '</div>';
   }
@@ -3604,7 +3611,7 @@ var qrcode = function() {
       for (var i = 0; i < A.kapitel.length; i++) {
         var k = A.kapitel[i], sec = U.el('section', 'sw-kapitel sw-hidden'), steps = [];
         sec.setAttribute('data-kap', k.id);
-        sec.innerHTML = '<div class="sw-kap-head"><div class="sw-kap-nr">' + ICONS[i % ICONS.length] + ' ' + esc(k.nr) + '</div><h2>' + esc(k.titel) + '</h2></div>';
+        sec.innerHTML = '<div class="sw-kap-head"><div class="sw-kap-nr">' + (A.kapitel[i].icon || ICONS[i % ICONS.length]) + ' ' + esc(k.nr) + '</div><h2>' + esc(k.titel) + '</h2></div>';
         for (var j = 0; j < k.bloecke.length; j++) {
           var st = U.el('div', 'sw-step sw-hidden');
           st.appendChild(block(k.bloecke[j]));
@@ -3637,7 +3644,7 @@ var qrcode = function() {
         var k = A.kapitel[i], done = g.indexOf(k.id) > -1, open = unlocked(i), cls = done ? 'fertig' : (i === jetzt ? 'jetzt' : (open ? 'offen' : 'gesperrt'));
         h += '<li class="lane' + lane[i % 4] + (i === jetzt ? ' mit-bubble' : '') + '">' + (i === jetzt ? '<span class="sw-bubble">' + (i === 0 ? 'Start' : 'Weiter') + '</span>' : '') +
           '<button type="button" class="sw-node ' + cls + '" data-act="kap" data-i="' + i + '"' + (open ? '' : ' disabled') + ' aria-label="' + esc(k.nr + ': ' + k.titel) + (open ? '' : ' (gesperrt)') + '">' +
-          '<span aria-hidden="true">' + (open ? ICONS[i % ICONS.length] : '🔒') + '</span>' + (done ? '<i class="sw-haken" aria-hidden="true">✓</i>' : '') + '</button>' +
+          '<span aria-hidden="true">' + (open ? (A.kapitel[i].icon || ICONS[i % ICONS.length]) : '🔒') + '</span>' + (done ? '<i class="sw-haken" aria-hidden="true">✓</i>' : '') + '</button>' +
           '<span class="sw-node-label"><b>' + esc(k.nr) + '</b>' + esc(k.titel) + '</span></li>';
       }
       pfad.innerHTML = h + '</ol>';
@@ -3864,6 +3871,8 @@ var qrcode = function() {
             var it = tk.items[oid];
             return '<li data-id="' + esc(oid) + '"><span>' + esc(it) + '</span><button type="button" class="sw-iconbtn" data-act="up" aria-label="nach oben">↑</button><button type="button" class="sw-iconbtn" data-act="down" aria-label="nach unten">↓</button></li>';
           }).join('') + '</ol>';
+        case 'number':
+          return '<p class="sw-zahl"><input class="sw-num sw-num-gross" type="text" inputmode="decimal" data-key="answer" aria-label="Deine Zahl" value="' + esc(ans === null || ans === undefined || typeof ans === 'object' ? '' : ans) + '"> ' + esc(tk.einheit || '') + '</p>';
         default: throw new Error('Unbekannter Aufgabentyp ' + tk.type);
       }
     }
@@ -3871,6 +3880,7 @@ var qrcode = function() {
     function collect(box, tk) {
       if (tk.type === 'choice') { var s = box.getAttribute('data-sel'); return s === null || s === '' ? null : Number(s); }
       if (tk.type === 'order') return U.qsa(box, '.sw-order li').map(function (li) { return li.getAttribute('data-id'); });
+      if (tk.type === 'number') { var inp = box.querySelector('[data-key="answer"]'); return inp ? inp.value : ''; }
       var a = {};
       U.qsa(box, '[data-key]').forEach(function (n) { a[n.getAttribute('data-key')] = n.value; });
       return a;
@@ -3915,6 +3925,7 @@ var qrcode = function() {
       function isEmpty(a) {
         if (a === null || a === undefined) return true;
         if (tk.type === 'order') return false;
+        if (typeof a === 'string') return a.replace(/\s/g, '') === '';
         if (typeof a !== 'object') return false;
         for (var k in a) if (Object.prototype.hasOwnProperty.call(a, k) && String(a[k]).replace(/\s/g, '') !== '') return false;
         return true;

@@ -4,7 +4,7 @@
   var SW = root.SW, U = SW.util, esc = U.esc;
   var LISTE = [
     { id: 'lb2-a1', href: 'lb2/akte1-selin.html', thema: 'Aufgaben der Personalabteilung · Arbeitsrecht · Vertragsfreiheit · Günstigkeitsprinzip' },
-    { nr: 2, titel: 'Der Fall Lea Sommer', thema: 'Tarifvertrag · Rechte und Pflichten aus dem Arbeitsvertrag · Abmahnung', bald: true }
+    { id: 'lb2-a2', href: 'lb2/akte2-lea.html', thema: 'Tarifvertrag · Rechte und Pflichten aus dem Arbeitsvertrag · Abmahnung und Kündigung' }
   ];
   function count(A) {
     var n = 0;

@@ -348,3 +348,10 @@ select, input.sw-num { border-width: 2px; border-radius: 12px; }
   .sw-node.jetzt, .sw-bubble, .sw-step, .sw-feedback, .sw-geschafft-stempel { animation: none; }
 }
 @media print { .sw-footer, #sw-pfad, #sw-geschafft { display: none !important; } }
+
+.sw-flow-no.sw-flow-ja { border-color: var(--green); color: var(--green-dark); background: var(--green-soft); }
+.sw-flow-no.sw-flow-ja:before { content: "ja →"; background: var(--paper); }
+.sw-flow-end.neutral { background: var(--paper-2); border-color: var(--line); }
+
+.sw-zahl { margin: 14px 0; font-size: 1.2rem; font-weight: 700; }
+input.sw-num.sw-num-gross { max-width: 160px; font-size: 1.3rem; text-align: center; }

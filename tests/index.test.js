@@ -2,12 +2,12 @@ var test = require('node:test');
 var assert = require('node:assert');
 var H = require('./helpers.js');
 
-test('Startseite listet Akte 1 mit Link und Akte 2 als in Vorbereitung', function () {
+test('Startseite listet Akte 1 und Akte 2 mit Link', function () {
   var p = H.openPage('index.html');
   assert.deepStrictEqual(p.errors, []);
   var link = p.document.querySelector('a[href="lb2/akte1-selin.html"]');
   assert.ok(link, 'Link zu Akte 1 fehlt');
-  assert.ok(p.document.body.textContent.indexOf('in Vorbereitung') > -1);
+  assert.ok(p.document.querySelector('a[href="lb2/akte2-lea.html"]'), 'Link zu Akte 2 fehlt');
   assert.ok(p.document.querySelector('a[href="lehrkraft/auswertung.html"]'));
 });
 

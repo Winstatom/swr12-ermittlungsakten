@@ -68,3 +68,29 @@ test('Auswertung liest Original und Screenshot, zeigt Klassenübersicht und Fehl
     assert.deepStrictEqual(errs, []);
   } finally { await browser.close(); }
 });
+
+test('Auswertung trennt Akte 1 und Akte 2 und kennt die Titel', async function () {
+  var browser = await pw.chromium.launch();
+  try {
+    var ctx = await browser.newContext({ acceptDownloads: true });
+    var p = await ctx.newPage();
+    await p.goto('file://' + path.join(root, 'lb2/akte2-lea.html'));
+    await p.fill('#sw-name', 'Lea Test'); await p.fill('#sw-klasse', 'F12S2'); await p.click('#sw-start');
+    await p.evaluate(function () { SW.app.showTask('a2b'); });
+    await p.fill('[data-task="a2b"] input[data-key="answer"], [data-task="a2b"] input', '4');
+    await p.click('[data-task="a2b"] .sw-pruefen');
+    await p.evaluate(function () { SW.app.showKap(SW.AKTE.kapitel.length - 1); });
+    var dl = p.waitForEvent('download');
+    await p.click('#sw-karte-speichern');
+    var file = path.join(tmp, (await dl).suggestedFilename());
+    await (await dl).saveAs(file);
+    assert.match(path.basename(file), /^akte2_Lea-Test_F12S2\.png$/);
+    var a = await ctx.newPage();
+    await a.goto('file://' + path.join(root, 'lehrkraft/auswertung.html'));
+    await a.setInputFiles('#aw-dateien', [file]);
+    await a.waitForFunction(function () { return document.querySelector('#aw-akte option[value="lb2-a2"]'); });
+    await a.selectOption('#aw-akte', 'lb2-a2');
+    var text = await a.textContent('#aw-klasse');
+    assert.ok(text.indexOf('Lea Test') > -1 && text.indexOf('Leas fehlende Stunden') > -1, text);
+  } finally { await browser.close(); }
+});

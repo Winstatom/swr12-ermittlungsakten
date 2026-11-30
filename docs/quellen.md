@@ -29,3 +29,28 @@ Es werden nur Überschrift, Quelle, Datum und Link übernommen, keine Artikeltex
 ## Fiktiv
 
 Kita Kraterkrümel, Rieser Lebenshilfe e. V., alle Personen, der Haustarifvertrag (§ 6: 39 Std., § 26: 30 Arbeitstage, angelehnt an den TVöD).
+
+# Quellen und fachliche Prüfung · Akte 2
+
+Grundlage: Materialien der Lehrkraft zu Stunde 2. Die dort als „nicht online geprüft“ markierten Normen wurden am 30.11.2026 auf gesetze-im-internet.de abgeglichen.
+
+| Norm | Ergebnis |
+|---|---|
+| § 613 BGB | bestätigt: Dienste im Zweifel in Person |
+| § 616 BGB | bestätigt: Vergütung bei vorübergehender, unverschuldeter Verhinderung |
+| § 618 Abs. 1 BGB | bestätigt: Schutz von Leben und Gesundheit |
+| § 273 Abs. 1 BGB | bestätigt: Zurückbehaltungsrecht |
+| § 326 Abs. 1 BGB | bestätigt: Gegenleistung entfällt (ohne Arbeit kein Lohn) |
+| § 241 Abs. 2 BGB | bestätigt: Rücksichtnahmepflicht |
+| § 622 Abs. 1 BGB | bestätigt; ergänzt: Grundfrist vier Wochen zum 15. oder Monatsende |
+| § 109 Abs. 1 GewO | bestätigt; ergänzt: Anspruch auf ein *schriftliches* Zeugnis |
+| §§ 74, 74a HGB | bestätigt: Schriftform, Karenzentschädigung mind. die Hälfte, höchstens zwei Jahre |
+| § 23 KSchG | bestätigt: Kündigungsschutz in Betrieben mit mehr als zehn Arbeitnehmern |
+| § 3 EFZG | Inhalt (sechs Wochen) wie im Material; Online-Abruf der Einzelnorm scheiterte an der Adresse |
+
+## Schlagzeilen (Kapitel 6)
+
+- tagesschau.de: „Studie: Immer weniger Beschäftigte arbeiten nach Tarif“ (30.05.2025, IAB)
+- Süddeutsche Zeitung (dpa): „Warnstreik trifft erneut kommunale Kitas“ (Januar 2026)
+- ZEIT ONLINE: „Bundestag verabschiedet das Tariftreuegesetz“ (Februar 2026)
+- Süddeutsche Zeitung (dpa): „SPD-Fraktion im Norden lehnt Karenztage im Krankheitsfall ab“ (April 2026)

@@ -7,6 +7,7 @@ var root = path.join(__dirname, '..');
 var TARGETS = [
   { src: 'src/index/page.html', out: 'index.html' },
   { src: 'src/akte1/page.html', out: 'lb2/akte1-selin.html' },
+  { src: 'src/akte2/page.html', out: 'lb2/akte2-lea.html' },
   { src: 'src/auswertung/page.html', out: 'lehrkraft/auswertung.html' }
 ];
 
