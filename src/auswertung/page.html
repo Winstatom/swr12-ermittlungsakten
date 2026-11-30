@@ -1,2 +1,64 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><title>Platzhalter</title></head><body></body></html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auswertung Ermittlungsakten</title>
+<meta name="description" content="Lokales Auswertungstool für die Ergebnis-Karten der SwR-12-Ermittlungsakten.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231f1c18'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='monospace'%3E%E2%9C%93%3C/text%3E%3C/svg%3E">
+<!--INLINE:lib/style.css-->
+<style>
+.sw-wrap, .sw-top-in { max-width: 1240px; }
+.aw-zone { border: 3px dashed var(--line); border-radius: 12px; padding: 26px 16px; text-align: center; background: var(--paper); }
+.aw-zone.over { border-color: var(--red); background: var(--red-soft); }
+.aw-tabs { display: flex; gap: 6px; margin: 18px 0 12px; flex-wrap: wrap; }
+.aw-tabs button { min-height: 44px; border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 16px; }
+.aw-tabs button.akt { background: var(--ink); color: var(--paper); }
+.aw-scroll { overflow-x: auto; }
+.aw-table { font-size: .9rem; min-width: 760px; }
+.aw-table td, .aw-table th { white-space: nowrap; }
+.aw-p.gut { background: var(--green-soft); } .aw-p.mittel { background: var(--amber-soft); } .aw-p.schwach { background: var(--red-soft); } .aw-p.leer { color: var(--ink-2); }
+.aw-badge { font-size: .8rem; padding: 2px 8px; border-radius: 999px; background: var(--paper-2); border: 1px solid var(--line); }
+.aw-badge.voll { background: var(--green-soft); } .aw-badge.qr { background: var(--amber-soft); } .aw-badge.geaendert { background: var(--red-soft); color: var(--red); font-weight: 700; }
+.aw-balken { height: 10px; background: var(--paper-2); border-radius: 6px; overflow: hidden; margin: 6px 0 10px; }
+.aw-balken i { display: block; height: 100%; background: var(--green); }
+.aw-stat, .aw-offen { margin-bottom: 14px; }
+.aw-antwort { white-space: pre-wrap; background: var(--paper-2); border-left: 4px solid var(--red); padding: 10px 12px; border-radius: 6px; margin: 8px 0; }
+.aw-grade { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-top: 10px; }
+.aw-grade textarea { width: 100%; min-height: 48px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2); padding: 8px; }
+@media (max-width: 680px) { .aw-table thead { display: table-header-group; } .aw-table, .aw-table tbody, .aw-table tr, .aw-table td { display: revert; width: auto; } }
+</style>
+</head>
+<body>
+<header class="sw-top"><div class="sw-top-in"><div class="sw-top-title">AUSWERTUNG · Ermittlungsakten SwR 12</div><span class="klein">läuft nur auf diesem Rechner</span></div></header>
+<main class="sw-wrap">
+  <h1>Ergebnis-Karten auswerten</h1>
+  <p>Wähle die PNG-Karten deiner Schülerinnen und Schüler aus oder ziehe sie in das Feld. Die Dateien werden nur in diesem Browser gelesen – nichts wird hochgeladen.</p>
+  <div class="aw-zone" id="aw-zone">
+    <p><strong>Karten hier hineinziehen</strong> oder</p>
+    <label class="sw-btn">Dateien auswählen<input type="file" id="aw-dateien" accept="image/*" multiple class="sw-hidden"></label>
+    <p class="klein" style="margin-top:10px">Originaldateien werden vollständig gelesen. Screenshots oder komprimierte Bilder werden über den QR-Code gelesen (Punkte vollständig, Freitext evtl. gekürzt).</p>
+  </div>
+  <p id="aw-msg" class="klein" role="status"></p>
+  <div class="sw-actions">
+    <label>Akte: <select id="aw-akte" style="width:auto"></select></label>
+    <button type="button" class="sw-btn" id="aw-csv" data-act="csv">CSV exportieren</button>
+    <button type="button" class="sw-btn sek" data-act="sichern">Bewertungen sichern</button>
+    <label class="sw-btn sek">Sicherung laden<input type="file" id="aw-import" accept=".json,application/json" class="sw-hidden"></label>
+    <button type="button" class="sw-btn sek" data-act="leeren">Alles leeren</button>
+  </div>
+  <nav class="aw-tabs"><button type="button" data-act="tab" data-tab="klasse">Klassenübersicht</button><button type="button" data-act="tab" data-tab="aufgaben">Aufgaben &amp; Fehler</button><button type="button" data-act="tab" data-tab="offen">Offene Antworten bewerten</button></nav>
+  <div id="aw-leer" class="sw-card"><p>Noch keine Karten eingelesen.</p></div>
+  <section id="aw-klasse"></section>
+  <section id="aw-aufgaben" class="sw-hidden"></section>
+  <section id="aw-offen" class="sw-hidden"></section>
+</main>
+<!--INLINE:vendor/jsQR.js-->
+<!--INLINE:lib/codec.js-->
+<!--INLINE:lib/store.js-->
+<!--INLINE:lib/util.js-->
+<!--INLINE:lib/auswertung.js-->
+<!--INLINE:src/akte1/data.js-->
+<!--INLINE:src/auswertung/app.js-->
+</body>
+</html>

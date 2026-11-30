@@ -473,4 +473,6 @@
   };
 
   root.SW.AKTE.offen.fachwoerter = root.SW.AKTE.fachwoerter;
+  root.SW.AKTEN = root.SW.AKTEN || {};
+  root.SW.AKTEN[root.SW.AKTE.id] = root.SW.AKTE;
 })(this);
