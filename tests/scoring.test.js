@@ -45,3 +45,11 @@ test('number: Toleranz und Komma als Dezimaltrenner', function () {
   assert.strictEqual(S.evaluate(t, '480,0').p, 2);
   assert.strictEqual(S.evaluate(t, '').p, 0);
 });
+
+test('solutionOf liefert für jeden Typ eine volle Antwort', function () {
+  var ts = [
+    { type: 'choice', solution: 2 }, { type: 'assign', solution: { A: 'x' } }, { type: 'cloze', solution: { g: ['a', 'b'] } },
+    { type: 'table', fields: { f: { solution: 20 }, g: { solution: ['ja', 'yes'] } } }, { type: 'order', solution: ['b', 'a'] }, { type: 'number', solution: 480 }
+  ];
+  ts.forEach(function (t) { assert.strictEqual(S.evaluate(t, S.solutionOf(t)).correct, true, t.type); });
+});
