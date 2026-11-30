@@ -62,3 +62,9 @@ test('Presse: 3 bis 5 Meldungen mit https-Link, Quelle und Datum', function () {
 test('offene Frage hat Fachwortkasten und Erwartungshorizont', function () {
   assert.ok(A.offen.frage && A.offen.fachwoerter.length >= 8 && A.offen.erwartung.length >= 3);
 });
+
+test('Podcast: Audiodatei liegt neben der Akte, Transkript nennt beide Sprecher', function () {
+  var fs = require('fs');
+  assert.ok(fs.existsSync(path.join(__dirname, '..', 'lb2', A.podcast.src)), 'Audiodatei fehlt');
+  assert.ok(A.podcast.transkript.indexOf('Erzähler') > -1 && A.podcast.transkript.indexOf('Ermittlerin') > -1);
+});
