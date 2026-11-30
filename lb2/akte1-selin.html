@@ -3711,6 +3711,14 @@ var qrcode = function() {
         return '<div class="sw-feedback teil">Auch der zweite Versuch passt noch nicht ganz. Die richtige Lösung ist jetzt eingetragen – schaut sie euch genau an. Gewertet: ' + t.p + '/' + t.max + ' Punkte.</div>';
       }
 
+      function isEmpty(a) {
+        if (a === null || a === undefined) return true;
+        if (tk.type === 'order') return false;
+        if (typeof a !== 'object') return false;
+        for (var k in a) if (Object.prototype.hasOwnProperty.call(a, k) && String(a[k]).replace(/\s/g, '') !== '') return false;
+        return true;
+      }
+
       function hasDetail(d) { for (var k in d) if (Object.prototype.hasOwnProperty.call(d, k)) return true; return false; }
 
       function mark(detail) {
@@ -3725,7 +3733,14 @@ var qrcode = function() {
 
       U.delegate(box, 'click', {
         pruefen: function () {
-          var t = getT(id), ans = collect(box, tk), r = SW.scoring.evaluate(tk, ans);
+          var t = getT(id), ans = collect(box, tk);
+          if (isEmpty(ans)) {
+            var fb = box.querySelector('.sw-leer-hinweis') || U.el('div', 'sw-feedback teil sw-leer-hinweis');
+            fb.textContent = 'Wählt zuerst eine Antwort aus – ein leerer Versuch wird nicht gezählt.';
+            box.appendChild(fb);
+            return;
+          }
+          var r = SW.scoring.evaluate(tk, ans);
           t.tries += 1;
           if (t.tries === 1) { t.p = r.p; t.max = r.max; t.err = r.err; t.first = ans; }
           t.done = r.correct || t.tries >= 2;

@@ -78,3 +78,12 @@ test('ohne localStorage läuft die Seite und warnt', function () {
   assert.deepStrictEqual(p.errors, []);
   assert.ok(p.document.body.textContent.indexOf('nicht gespeichert') > -1);
 });
+
+test('Prüfen ohne jede Eingabe verbraucht keinen Versuch', function () {
+  var p = start(), d = p.document, w = p.window;
+  var box = d.querySelector('[data-task="a1b"]');
+  H.click(w, box.querySelector('.sw-pruefen'));
+  var t = (w.SW.app.store.get('tasks') || {}).a1b;
+  assert.ok(!t || t.tries === 0, 'Versuch wurde gezählt');
+  assert.ok(box.textContent.indexOf('Wählt zuerst') > -1);
+});

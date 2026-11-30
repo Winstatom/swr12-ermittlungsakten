@@ -73,3 +73,17 @@ test('CSV mit Semikolon, BOM und Bewertung der offenen Frage', function () {
   assert.ok(lines[1].indexOf('"Selin; ""S"""') === 0, lines[1]);
   assert.ok(/;8;6;14;16;1;ja;7;10;21;gut$/.test(lines[1]), lines[1]);
 });
+
+test('manipulierte Karte: Zahlenfelder werden zu Zahlen, Listen zu Text bereinigt', function () {
+  var bad = result('<b>X</b>', 1, 7);
+  bad.total = '<img src=x onerror=alert(1)>';
+  bad.tasks.a1.p = '<script>';
+  bad.tasks.a1.err = ['<i>', { x: 1 }];
+  bad.tasks.a1.hints = ['<b>', 1, 5];
+  var r = AW.readCard(card(bad), noQR).result;
+  assert.strictEqual(r.total, 0);
+  assert.strictEqual(r.tasks.a1.p, 0);
+  assert.deepStrictEqual(r.tasks.a1.err, ['<i>', '[object Object]']);
+  assert.deepStrictEqual(r.tasks.a1.hints, [0, 1, 1]);
+  assert.strictEqual(r.name, '<b>X</b>');
+});
