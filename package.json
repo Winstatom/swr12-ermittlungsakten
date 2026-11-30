@@ -5,7 +5,7 @@
   "description": "Lernplattform SwR 12 (FOS Bayern) im True-Crime-Format",
   "scripts": {
     "build": "node tools/build.js",
-    "test": "node tools/build.js && node --test tests/"
+    "test": "node tools/build.js && node --test tests/*.test.js"
   },
   "devDependencies": {
     "jsdom": "^24.1.3",

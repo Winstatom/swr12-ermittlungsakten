@@ -1,2 +1,4078 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><title>Platzhalter</title></head><body></body></html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akte 1 · Der Fall Selin Aydin</title>
+<meta name="description" content="SwR 12, Lernbereich 2: Aufgaben der Personalabteilung und Arbeitsrecht – als True-Crime-Akte.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23a8231b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='monospace'%3E%C2%A7%3C/text%3E%3C/svg%3E">
+<style>
+/* SwR12 Ermittlungsakten – gemeinsames Stylesheet (Aktenlook, hell und dunkel) */
+:root {
+  --bg: #efe9df;
+  --paper: #fbf8f2;
+  --paper-2: #f3ede2;
+  --ink: #1f1c18;
+  --ink-2: #5a5249;
+  --line: #d6cdbf;
+  --red: #a8231b;
+  --red-soft: #f6dcd8;
+  --amber: #9a6a00;
+  --amber-soft: #f7ebcc;
+  --green: #22703a;
+  --green-soft: #dcefe1;
+  --blue: #1e4f8a;
+  --blue-soft: #dde8f5;
+  --shadow: 0 1px 2px rgba(40, 30, 20, .08), 0 6px 18px rgba(40, 30, 20, .08);
+  --mono: "Courier New", Courier, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --r: 10px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131315; --paper: #1d1d21; --paper-2: #26262b; --ink: #ece7de; --ink-2: #b3aca1; --line: #3a3a41;
+    --red: #ff6b5f; --red-soft: #3d1d1a; --amber: #f0b840; --amber-soft: #3a2f14; --green: #6fd08c; --green-soft: #183224;
+    --blue: #8ab8f0; --blue-soft: #1b2a3d; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131315; --paper: #1d1d21; --paper-2: #26262b; --ink: #ece7de; --ink-2: #b3aca1; --line: #3a3a41;
+  --red: #ff6b5f; --red-soft: #3d1d1a; --amber: #f0b840; --amber-soft: #3a2f14; --green: #6fd08c; --green-soft: #183224;
+  --blue: #8ab8f0; --blue-soft: #1b2a3d; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35); color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--sans); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--blue); }
+h1, h2, h3, .mono { font-family: var(--mono); letter-spacing: .01em; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: .2em 0 .3em; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 .6em; }
+h3 { font-size: 1.12rem; margin: 0 0 .5em; }
+p { margin: 0 0 .8em; }
+.klein { font-size: .9rem; color: var(--ink-2); }
+.sw-wrap { max-width: 920px; margin: 0 auto; padding: 0 16px 80px; }
+.sw-hidden { display: none !important; }
+
+/* Kopfzeile */
+.sw-top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+.sw-top-in { max-width: 920px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 10px; align-items: center; }
+.sw-top-title { flex: 1; min-width: 0; font-family: var(--mono); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sw-top-title small { font-weight: 400; color: var(--ink-2); }
+.sw-progress { font-family: var(--mono); font-size: .9rem; color: var(--ink-2); white-space: nowrap; }
+.sw-iconbtn { min-width: 44px; min-height: 44px; border: 1px solid var(--line); background: var(--paper-2); border-radius: 8px; padding: 0 10px; }
+.sw-bar { height: 4px; background: var(--paper-2); }
+.sw-bar > i { display: block; height: 100%; width: 0; background: var(--red); transition: width .4s; }
+
+/* Aktendeckel */
+.sw-cover { margin: 28px auto; max-width: 640px; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; box-shadow: var(--shadow); padding: 28px 24px; position: relative; overflow: hidden; }
+.sw-cover:before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--red); }
+.sw-stamp { display: inline-block; font-family: var(--mono); font-weight: 700; color: var(--red); border: 3px solid var(--red); padding: 2px 10px; transform: rotate(-4deg); letter-spacing: .12em; font-size: .9rem; }
+.sw-cover label { display: block; font-weight: 600; margin-top: 14px; }
+.sw-cover input { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2); }
+.sw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 8px 18px; border-radius: 8px; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); font-weight: 700; }
+.sw-btn.sek { background: transparent; color: var(--ink); border-color: var(--line); }
+.sw-btn:disabled { opacity: .45; cursor: default; }
+.sw-warn { background: var(--amber-soft); border-left: 4px solid var(--amber); padding: 10px 14px; border-radius: 6px; margin: 12px 0; }
+
+/* Kapitelnavigation */
+.sw-toc { display: flex; gap: 6px; overflow-x: auto; padding: 14px 0 6px; -webkit-overflow-scrolling: touch; }
+.sw-toc button { flex: 0 0 auto; min-height: 44px; border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 6px 14px; font-size: .88rem; }
+.sw-toc button.akt { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.sw-toc button.fertig:after { content: " ✓"; color: var(--green); }
+.sw-toc button.akt.fertig:after { color: var(--paper); }
+.sw-kap-head { margin: 22px 0 16px; }
+.sw-kap-nr { font-family: var(--mono); color: var(--red); text-transform: uppercase; letter-spacing: .14em; font-size: .85rem; }
+.sw-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 28px; }
+
+/* Blöcke */
+.sw-block { margin: 0 0 22px; }
+.sw-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; box-shadow: var(--shadow); }
+.sw-beweis { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 18px 18px 14px; position: relative; box-shadow: var(--shadow); }
+.sw-beweis .sw-tag { position: absolute; top: -12px; right: 14px; background: var(--amber); color: #1b1200; font-family: var(--mono); font-weight: 700; font-size: .8rem; padding: 3px 10px; border-radius: 3px; transform: rotate(2deg); }
+.sw-mailhead { font-family: var(--mono); font-size: .88rem; color: var(--ink-2); border-bottom: 1px dashed var(--line); padding-bottom: 8px; margin-bottom: 10px; }
+.sw-fragen { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.sw-fragen li { display: flex; gap: 12px; align-items: flex-start; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.sw-fragen b { font-family: var(--mono); color: var(--paper); background: var(--red); border-radius: 50%; min-width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; }
+.sw-hinweis { background: var(--blue-soft); border-left: 4px solid var(--blue); padding: 12px 14px; border-radius: 6px; }
+.sw-term { border: 0; background: none; padding: 0; color: inherit; font: inherit; text-decoration: underline dotted var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: help; }
+.sw-figtitle { font-family: var(--mono); font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-2); margin-bottom: 10px; }
+
+/* Podcast */
+.sw-podcast { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.sw-podcast .sw-mic { width: 52px; height: 52px; border-radius: 50%; background: var(--red); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex: 0 0 auto; }
+.sw-podcast audio { width: 100%; margin-top: 8px; }
+details summary { cursor: pointer; min-height: 32px; font-weight: 600; }
+
+/* Aufgaben */
+.sw-task { border-left: 6px solid var(--ink); }
+.sw-task.ok { border-left-color: var(--green); }
+.sw-task.teil { border-left-color: var(--amber); }
+.sw-task-head { display: flex; gap: 10px; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+.sw-pts { font-family: var(--mono); font-size: .85rem; color: var(--ink-2); }
+.sw-assign { display: grid; gap: 10px; margin: 12px 0; }
+.sw-row { display: grid; grid-template-columns: 1fr minmax(220px, 40%); gap: 10px; align-items: center; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2); }
+select, input.sw-num { min-width: 88px; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); padding: 6px 10px; width: 100%; max-width: 100%; }
+input.sw-num { max-width: 120px; }
+.sw-field-ok { outline: 3px solid var(--green); }
+.sw-field-bad { outline: 3px solid var(--red); }
+.sw-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+.sw-table th, .sw-table td { border: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+.sw-table th { background: var(--paper-2); font-size: .88rem; }
+.sw-table td .sw-info { font-family: var(--mono); font-size: .9rem; }
+.sw-choices { display: grid; gap: 8px; margin: 12px 0; }
+.sw-choice { text-align: left; min-height: 48px; padding: 10px 14px; border: 2px solid var(--line); border-radius: 8px; background: var(--paper-2); }
+.sw-choice.sel { border-color: var(--ink); background: var(--paper); font-weight: 600; }
+.sw-cloze { line-height: 2.6; margin: 12px 0; }
+.sw-cloze select { width: auto; display: inline-block; min-width: 140px; }
+.sw-order { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.sw-order li { display: flex; gap: 8px; align-items: center; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2); }
+.sw-order li span { flex: 1; }
+.sw-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+.sw-hilfen { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.sw-hilfe-btn { min-height: 44px; border-radius: 8px; border: 2px solid; padding: 4px 12px; font-weight: 600; background: var(--paper); }
+.sw-hilfe-btn.g { border-color: var(--green); color: var(--green); }
+.sw-hilfe-btn.y { border-color: var(--amber); color: var(--amber); }
+.sw-hilfe-btn.r { border-color: var(--red); color: var(--red); }
+.sw-hilfe-btn:disabled { opacity: .4; }
+.sw-hilfe { margin-top: 8px; padding: 10px 12px; border-radius: 8px; }
+.sw-hilfe.g { background: var(--green-soft); } .sw-hilfe.y { background: var(--amber-soft); } .sw-hilfe.r { background: var(--red-soft); }
+.sw-feedback { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--paper-2); }
+.sw-feedback.ok { background: var(--green-soft); } .sw-feedback.teil { background: var(--amber-soft); }
+
+/* Abbildungen */
+.sw-mindmap { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: center; }
+.sw-mindmap svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.sw-mindmap svg line { stroke: var(--red); stroke-width: .6; stroke-dasharray: 2 1.5; }
+.sw-mm-node { position: relative; background: var(--paper-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .9rem; }
+.sw-mm-node b { display: block; font-family: var(--mono); }
+.sw-mm-center { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; text-align: center; background: var(--red); color: #fff; font-family: var(--mono); font-weight: 700; font-size: 1.1rem; border-radius: 50%; aspect-ratio: 1; max-width: 170px; justify-self: center; align-self: center; width: 100%; white-space: pre-line; }
+.sw-mm-foot { grid-column: 1 / -1; text-align: center; font-family: var(--mono); font-size: .85rem; border-top: 2px solid var(--ink); padding-top: 8px; }
+.sw-tree { text-align: center; }
+.sw-tree-root { display: inline-block; background: var(--ink); color: var(--paper); font-family: var(--mono); font-weight: 700; padding: 8px 18px; border-radius: 8px; }
+.sw-tree-branches { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 22px; position: relative; }
+.sw-tree-branches:before { content: ""; position: absolute; top: -12px; left: 25%; right: 25%; border-top: 2px solid var(--ink); }
+.sw-tree-branch { position: relative; background: var(--paper-2); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.sw-tree-branch:before { content: ""; position: absolute; top: -23px; left: 50%; height: 22px; border-left: 2px solid var(--ink); }
+.sw-tree-branch b { font-family: var(--mono); display: block; }
+.sw-tree-leaves { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 10px; }
+.sw-tree-leaves span { background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: .85rem; }
+.sw-flow { display: grid; gap: 0; }
+.sw-flow-step { display: grid; grid-template-columns: 1fr 200px; gap: 12px; align-items: center; }
+.sw-flow-q { background: var(--paper-2); border: 2px solid var(--ink); border-radius: 10px; padding: 10px 12px; position: relative; }
+.sw-flow-q:before { content: "?"; position: absolute; left: -12px; top: -12px; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--paper); font-family: var(--mono); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.sw-flow-no { font-size: .88rem; border: 1px dashed var(--red); color: var(--red); border-radius: 8px; padding: 8px 10px; position: relative; }
+.sw-flow-no:before { content: "nein →"; position: absolute; top: -10px; left: 8px; background: var(--paper); font-family: var(--mono); font-size: .75rem; padding: 0 4px; }
+.sw-flow-arrow { font-family: var(--mono); color: var(--ink-2); padding: 4px 0 4px 18px; font-size: .85rem; }
+.sw-flow-yes { background: var(--green-soft); border: 2px solid var(--green); border-radius: 10px; padding: 10px 12px; font-weight: 600; }
+.sw-temple { max-width: 760px; margin: 0 auto; }
+.sw-temple-roof { background: var(--ink); color: var(--paper); text-align: center; font-family: var(--mono); font-weight: 700; padding: 26px 10px 10px; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.sw-temple-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 10px 0; }
+.sw-temple-col { background: var(--paper-2); border-left: 4px solid var(--ink); border-right: 4px solid var(--ink); padding: 10px; font-size: .88rem; }
+.sw-temple-col b { font-family: var(--mono); display: block; }
+.sw-temple-col em { display: block; color: var(--red); font-style: normal; font-weight: 700; margin-bottom: 6px; }
+.sw-temple-col ul { margin: 0; padding-left: 18px; }
+.sw-temple-base { background: var(--ink); color: var(--paper); padding: 8px 12px; text-align: center; font-size: .9rem; border-radius: 0 0 6px 6px; }
+.sw-pyr { display: grid; gap: 4px; justify-items: center; }
+.sw-pyr div { background: var(--paper-2); border: 1px solid var(--line); text-align: center; padding: 7px 8px; font-size: .92rem; border-radius: 4px; }
+.sw-pyr div b { font-family: var(--mono); color: var(--red); margin-right: 6px; }
+.sw-pyr-note { margin-top: 10px; text-align: center; font-family: var(--mono); font-size: .85rem; color: var(--red); }
+
+/* Animation */
+.sw-anim-stage { width: 100%; height: auto; display: block; background: var(--paper-2); border-radius: 8px; }
+.sw-anim-stage .el { opacity: 0; transition: opacity .6s, fill .6s, stroke .6s; }
+.sw-anim-stage .el.on { opacity: 1; }
+.sw-anim-stage rect { fill: var(--paper); stroke: var(--line); stroke-width: 2; }
+.sw-anim-stage text { fill: var(--ink); font-family: var(--mono); font-size: 26px; text-anchor: middle; dominant-baseline: middle; }
+.sw-anim-stage .el.hi rect { fill: var(--amber-soft); stroke: var(--amber); }
+.sw-anim-stage .el.ok rect { fill: var(--green-soft); stroke: var(--green); }
+.sw-anim-stage .el.dim { opacity: .25; }
+.sw-anim-stage .el.stamp text { fill: var(--red); font-weight: 700; }
+.sw-anim-stage .el.stamp rect { fill: none; stroke: var(--red); stroke-width: 4; }
+.sw-anim-cap { min-height: 3.2em; margin: 10px 0; font-size: 1.02rem; }
+.sw-anim-ctrl { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.sw-dots { display: flex; gap: 5px; margin-left: auto; }
+.sw-dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+.sw-dots i.on { background: var(--red); }
+@media (prefers-reduced-motion: reduce) { .sw-anim-stage .el, .sw-bar > i { transition: none; } }
+
+/* Presse */
+.sw-presse { display: grid; gap: 12px; }
+.sw-news { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px; box-shadow: var(--shadow); }
+.sw-news .q { font-family: var(--mono); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-2); }
+.sw-news h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; margin: 4px 0 6px; }
+.sw-news .bezug { border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 8px; font-size: .93rem; }
+.sw-diskussion { counter-reset: d; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.sw-diskussion li { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px 14px 56px; position: relative; }
+.sw-diskussion li:before { counter-increment: d; content: counter(d); position: absolute; left: 14px; top: 12px; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--red); color: var(--red); font-family: var(--mono); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.sw-diskussion textarea { width: 100%; min-height: 70px; margin-top: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2); padding: 8px; }
+
+/* Glossar-Popup und Merkzettel */
+.sw-pop { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(560px, calc(100% - 32px)); z-index: 50; background: var(--paper); border: 2px solid var(--ink); border-radius: 12px; padding: 16px; box-shadow: var(--shadow); }
+.sw-pop h3 { margin-bottom: 6px; }
+.sw-panel { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); display: flex; justify-content: flex-end; }
+.sw-panel-in { width: min(480px, 100%); height: 100%; overflow-y: auto; background: var(--paper); padding: 18px; }
+.sw-gl-item { border-bottom: 1px solid var(--line); padding: 10px 0; }
+.sw-gl-item.gemerkt b:before { content: "★ "; color: var(--amber); }
+
+@media (max-width: 680px) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.55rem; }
+  .sw-row { grid-template-columns: 1fr; }
+  .sw-mindmap { grid-template-columns: 1fr; }
+  .sw-mindmap svg { display: none; }
+  .sw-mm-center { order: -1; border-radius: 10px; aspect-ratio: auto; max-width: none; padding: 12px; }
+  .sw-tree-branches, .sw-temple-cols { grid-template-columns: 1fr; }
+  .sw-tree-branches:before, .sw-tree-branch:before { display: none; }
+  .sw-flow-step { grid-template-columns: 1fr; }
+  .sw-table thead { display: none; }
+  .sw-table, .sw-table tbody, .sw-table tr, .sw-table td { display: block; width: 100%; }
+  .sw-table tr { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; padding: 6px; }
+  .sw-table td { border: 0; padding: 6px 4px; }
+  .sw-table td[data-col]:before { content: attr(data-col); display: block; font-size: .8rem; color: var(--ink-2); font-weight: 600; }
+  .sw-top-title small { display: none; }
+}
+
+@media print {
+  .sw-top, .sw-toc, .sw-nav, .sw-actions, .sw-hilfen, .sw-noprint { display: none !important; }
+  body { background: #fff; color: #000; }
+  .sw-card, .sw-beweis { box-shadow: none; break-inside: avoid; }
+  body[data-print="merkzettel"] .sw-wrap { display: none !important; }
+  .sw-panel { position: static; background: none; display: block; }
+  .sw-panel-in { width: auto; height: auto; overflow: visible; }
+}
+
+</style>
+</head>
+<body>
+<div id="app"><noscript>Diese Akte braucht JavaScript.</noscript></div>
+<script>
+//---------------------------------------------------------------------
+//
+// QR Code Generator for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+//
+// The word 'QR Code' is registered trademark of
+// DENSO WAVE INCORPORATED
+//  http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+
+var qrcode = function() {
+
+  //---------------------------------------------------------------------
+  // qrcode
+  //---------------------------------------------------------------------
+
+  /**
+   * qrcode
+   * @param typeNumber 1 to 40
+   * @param errorCorrectionLevel 'L','M','Q','H'
+   */
+  var qrcode = function(typeNumber, errorCorrectionLevel) {
+
+    var PAD0 = 0xEC;
+    var PAD1 = 0x11;
+
+    var _typeNumber = typeNumber;
+    var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+    var _modules = null;
+    var _moduleCount = 0;
+    var _dataCache = null;
+    var _dataList = [];
+
+    var _this = {};
+
+    var makeImpl = function(test, maskPattern) {
+
+      _moduleCount = _typeNumber * 4 + 17;
+      _modules = function(moduleCount) {
+        var modules = new Array(moduleCount);
+        for (var row = 0; row < moduleCount; row += 1) {
+          modules[row] = new Array(moduleCount);
+          for (var col = 0; col < moduleCount; col += 1) {
+            modules[row][col] = null;
+          }
+        }
+        return modules;
+      }(_moduleCount);
+
+      setupPositionProbePattern(0, 0);
+      setupPositionProbePattern(_moduleCount - 7, 0);
+      setupPositionProbePattern(0, _moduleCount - 7);
+      setupPositionAdjustPattern();
+      setupTimingPattern();
+      setupTypeInfo(test, maskPattern);
+
+      if (_typeNumber >= 7) {
+        setupTypeNumber(test);
+      }
+
+      if (_dataCache == null) {
+        _dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+      }
+
+      mapData(_dataCache, maskPattern);
+    };
+
+    var setupPositionProbePattern = function(row, col) {
+
+      for (var r = -1; r <= 7; r += 1) {
+
+        if (row + r <= -1 || _moduleCount <= row + r) continue;
+
+        for (var c = -1; c <= 7; c += 1) {
+
+          if (col + c <= -1 || _moduleCount <= col + c) continue;
+
+          if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+              || (0 <= c && c <= 6 && (r == 0 || r == 6) )
+              || (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+            _modules[row + r][col + c] = true;
+          } else {
+            _modules[row + r][col + c] = false;
+          }
+        }
+      }
+    };
+
+    var getBestMaskPattern = function() {
+
+      var minLostPoint = 0;
+      var pattern = 0;
+
+      for (var i = 0; i < 8; i += 1) {
+
+        makeImpl(true, i);
+
+        var lostPoint = QRUtil.getLostPoint(_this);
+
+        if (i == 0 || minLostPoint > lostPoint) {
+          minLostPoint = lostPoint;
+          pattern = i;
+        }
+      }
+
+      return pattern;
+    };
+
+    var setupTimingPattern = function() {
+
+      for (var r = 8; r < _moduleCount - 8; r += 1) {
+        if (_modules[r][6] != null) {
+          continue;
+        }
+        _modules[r][6] = (r % 2 == 0);
+      }
+
+      for (var c = 8; c < _moduleCount - 8; c += 1) {
+        if (_modules[6][c] != null) {
+          continue;
+        }
+        _modules[6][c] = (c % 2 == 0);
+      }
+    };
+
+    var setupPositionAdjustPattern = function() {
+
+      var pos = QRUtil.getPatternPosition(_typeNumber);
+
+      for (var i = 0; i < pos.length; i += 1) {
+
+        for (var j = 0; j < pos.length; j += 1) {
+
+          var row = pos[i];
+          var col = pos[j];
+
+          if (_modules[row][col] != null) {
+            continue;
+          }
+
+          for (var r = -2; r <= 2; r += 1) {
+
+            for (var c = -2; c <= 2; c += 1) {
+
+              if (r == -2 || r == 2 || c == -2 || c == 2
+                  || (r == 0 && c == 0) ) {
+                _modules[row + r][col + c] = true;
+              } else {
+                _modules[row + r][col + c] = false;
+              }
+            }
+          }
+        }
+      }
+    };
+
+    var setupTypeNumber = function(test) {
+
+      var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+      }
+
+      for (var i = 0; i < 18; i += 1) {
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+        _modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+      }
+    };
+
+    var setupTypeInfo = function(test, maskPattern) {
+
+      var data = (_errorCorrectionLevel << 3) | maskPattern;
+      var bits = QRUtil.getBCHTypeInfo(data);
+
+      // vertical
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 6) {
+          _modules[i][8] = mod;
+        } else if (i < 8) {
+          _modules[i + 1][8] = mod;
+        } else {
+          _modules[_moduleCount - 15 + i][8] = mod;
+        }
+      }
+
+      // horizontal
+      for (var i = 0; i < 15; i += 1) {
+
+        var mod = (!test && ( (bits >> i) & 1) == 1);
+
+        if (i < 8) {
+          _modules[8][_moduleCount - i - 1] = mod;
+        } else if (i < 9) {
+          _modules[8][15 - i - 1 + 1] = mod;
+        } else {
+          _modules[8][15 - i - 1] = mod;
+        }
+      }
+
+      // fixed module
+      _modules[_moduleCount - 8][8] = (!test);
+    };
+
+    var mapData = function(data, maskPattern) {
+
+      var inc = -1;
+      var row = _moduleCount - 1;
+      var bitIndex = 7;
+      var byteIndex = 0;
+      var maskFunc = QRUtil.getMaskFunction(maskPattern);
+
+      for (var col = _moduleCount - 1; col > 0; col -= 2) {
+
+        if (col == 6) col -= 1;
+
+        while (true) {
+
+          for (var c = 0; c < 2; c += 1) {
+
+            if (_modules[row][col - c] == null) {
+
+              var dark = false;
+
+              if (byteIndex < data.length) {
+                dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+              }
+
+              var mask = maskFunc(row, col - c);
+
+              if (mask) {
+                dark = !dark;
+              }
+
+              _modules[row][col - c] = dark;
+              bitIndex -= 1;
+
+              if (bitIndex == -1) {
+                byteIndex += 1;
+                bitIndex = 7;
+              }
+            }
+          }
+
+          row += inc;
+
+          if (row < 0 || _moduleCount <= row) {
+            row -= inc;
+            inc = -inc;
+            break;
+          }
+        }
+      }
+    };
+
+    var createBytes = function(buffer, rsBlocks) {
+
+      var offset = 0;
+
+      var maxDcCount = 0;
+      var maxEcCount = 0;
+
+      var dcdata = new Array(rsBlocks.length);
+      var ecdata = new Array(rsBlocks.length);
+
+      for (var r = 0; r < rsBlocks.length; r += 1) {
+
+        var dcCount = rsBlocks[r].dataCount;
+        var ecCount = rsBlocks[r].totalCount - dcCount;
+
+        maxDcCount = Math.max(maxDcCount, dcCount);
+        maxEcCount = Math.max(maxEcCount, ecCount);
+
+        dcdata[r] = new Array(dcCount);
+
+        for (var i = 0; i < dcdata[r].length; i += 1) {
+          dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+        }
+        offset += dcCount;
+
+        var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+        var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+        var modPoly = rawPoly.mod(rsPoly);
+        ecdata[r] = new Array(rsPoly.getLength() - 1);
+        for (var i = 0; i < ecdata[r].length; i += 1) {
+          var modIndex = i + modPoly.getLength() - ecdata[r].length;
+          ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+        }
+      }
+
+      var totalCodeCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalCodeCount += rsBlocks[i].totalCount;
+      }
+
+      var data = new Array(totalCodeCount);
+      var index = 0;
+
+      for (var i = 0; i < maxDcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < dcdata[r].length) {
+            data[index] = dcdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      for (var i = 0; i < maxEcCount; i += 1) {
+        for (var r = 0; r < rsBlocks.length; r += 1) {
+          if (i < ecdata[r].length) {
+            data[index] = ecdata[r][i];
+            index += 1;
+          }
+        }
+      }
+
+      return data;
+    };
+
+    var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+
+      var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+
+      var buffer = qrBitBuffer();
+
+      for (var i = 0; i < dataList.length; i += 1) {
+        var data = dataList[i];
+        buffer.put(data.getMode(), 4);
+        buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+        data.write(buffer);
+      }
+
+      // calc num max data.
+      var totalDataCount = 0;
+      for (var i = 0; i < rsBlocks.length; i += 1) {
+        totalDataCount += rsBlocks[i].dataCount;
+      }
+
+      if (buffer.getLengthInBits() > totalDataCount * 8) {
+        throw 'code length overflow. ('
+          + buffer.getLengthInBits()
+          + '>'
+          + totalDataCount * 8
+          + ')';
+      }
+
+      // end code
+      if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+        buffer.put(0, 4);
+      }
+
+      // padding
+      while (buffer.getLengthInBits() % 8 != 0) {
+        buffer.putBit(false);
+      }
+
+      // padding
+      while (true) {
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD0, 8);
+
+        if (buffer.getLengthInBits() >= totalDataCount * 8) {
+          break;
+        }
+        buffer.put(PAD1, 8);
+      }
+
+      return createBytes(buffer, rsBlocks);
+    };
+
+    _this.addData = function(data, mode) {
+
+      mode = mode || 'Byte';
+
+      var newData = null;
+
+      switch(mode) {
+      case 'Numeric' :
+        newData = qrNumber(data);
+        break;
+      case 'Alphanumeric' :
+        newData = qrAlphaNum(data);
+        break;
+      case 'Byte' :
+        newData = qr8BitByte(data);
+        break;
+      case 'Kanji' :
+        newData = qrKanji(data);
+        break;
+      default :
+        throw 'mode:' + mode;
+      }
+
+      _dataList.push(newData);
+      _dataCache = null;
+    };
+
+    _this.isDark = function(row, col) {
+      if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+        throw row + ',' + col;
+      }
+      return _modules[row][col];
+    };
+
+    _this.getModuleCount = function() {
+      return _moduleCount;
+    };
+
+    _this.make = function() {
+      if (_typeNumber < 1) {
+        var typeNumber = 1;
+
+        for (; typeNumber < 40; typeNumber++) {
+          var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+          var buffer = qrBitBuffer();
+
+          for (var i = 0; i < _dataList.length; i++) {
+            var data = _dataList[i];
+            buffer.put(data.getMode(), 4);
+            buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+            data.write(buffer);
+          }
+
+          var totalDataCount = 0;
+          for (var i = 0; i < rsBlocks.length; i++) {
+            totalDataCount += rsBlocks[i].dataCount;
+          }
+
+          if (buffer.getLengthInBits() <= totalDataCount * 8) {
+            break;
+          }
+        }
+
+        _typeNumber = typeNumber;
+      }
+
+      makeImpl(false, getBestMaskPattern() );
+    };
+
+    _this.createTableTag = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var qrHtml = '';
+
+      qrHtml += '<table style="';
+      qrHtml += ' border-width: 0px; border-style: none;';
+      qrHtml += ' border-collapse: collapse;';
+      qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+      qrHtml += '">';
+      qrHtml += '<tbody>';
+
+      for (var r = 0; r < _this.getModuleCount(); r += 1) {
+
+        qrHtml += '<tr>';
+
+        for (var c = 0; c < _this.getModuleCount(); c += 1) {
+          qrHtml += '<td style="';
+          qrHtml += ' border-width: 0px; border-style: none;';
+          qrHtml += ' border-collapse: collapse;';
+          qrHtml += ' padding: 0px; margin: 0px;';
+          qrHtml += ' width: ' + cellSize + 'px;';
+          qrHtml += ' height: ' + cellSize + 'px;';
+          qrHtml += ' background-color: ';
+          qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+          qrHtml += ';';
+          qrHtml += '"/>';
+        }
+
+        qrHtml += '</tr>';
+      }
+
+      qrHtml += '</tbody>';
+      qrHtml += '</table>';
+
+      return qrHtml;
+    };
+
+    _this.createSvgTag = function(cellSize, margin, alt, title) {
+
+      var opts = {};
+      if (typeof arguments[0] == 'object') {
+        // Called by options.
+        opts = arguments[0];
+        // overwrite cellSize and margin.
+        cellSize = opts.cellSize;
+        margin = opts.margin;
+        alt = opts.alt;
+        title = opts.title;
+      }
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      // Compose alt property surrogate
+      alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+      alt.text = alt.text || null;
+      alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+
+      // Compose title property surrogate
+      title = (typeof title === 'string') ? {text: title} : title || {};
+      title.text = title.text || null;
+      title.id = (title.text) ? title.id || 'qrcode-title' : null;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var c, mc, r, mr, qrSvg='', rect;
+
+      rect = 'l' + cellSize + ',0 0,' + cellSize +
+        ' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+
+      qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+      qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+      qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+      qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+      qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+          escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+      qrSvg += '>';
+      qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+          escapeXml(title.text) + '</title>' : '';
+      qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+          escapeXml(alt.text) + '</description>' : '';
+      qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+      qrSvg += '<path d="';
+
+      for (r = 0; r < _this.getModuleCount(); r += 1) {
+        mr = r * cellSize + margin;
+        for (c = 0; c < _this.getModuleCount(); c += 1) {
+          if (_this.isDark(r, c) ) {
+            mc = c*cellSize+margin;
+            qrSvg += 'M' + mc + ',' + mr + rect;
+          }
+        }
+      }
+
+      qrSvg += '" stroke="transparent" fill="black"/>';
+      qrSvg += '</svg>';
+
+      return qrSvg;
+    };
+
+    _this.createDataURL = function(cellSize, margin) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      return createDataURL(size, size, function(x, y) {
+        if (min <= x && x < max && min <= y && y < max) {
+          var c = Math.floor( (x - min) / cellSize);
+          var r = Math.floor( (y - min) / cellSize);
+          return _this.isDark(r, c)? 0 : 1;
+        } else {
+          return 1;
+        }
+      } );
+    };
+
+    _this.createImgTag = function(cellSize, margin, alt) {
+
+      cellSize = cellSize || 2;
+      margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+
+      var img = '';
+      img += '<img';
+      img += '\u0020src="';
+      img += _this.createDataURL(cellSize, margin);
+      img += '"';
+      img += '\u0020width="';
+      img += size;
+      img += '"';
+      img += '\u0020height="';
+      img += size;
+      img += '"';
+      if (alt) {
+        img += '\u0020alt="';
+        img += escapeXml(alt);
+        img += '"';
+      }
+      img += '/>';
+
+      return img;
+    };
+
+    var escapeXml = function(s) {
+      var escaped = '';
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charAt(i);
+        switch(c) {
+        case '<': escaped += '&lt;'; break;
+        case '>': escaped += '&gt;'; break;
+        case '&': escaped += '&amp;'; break;
+        case '"': escaped += '&quot;'; break;
+        default : escaped += c; break;
+        }
+      }
+      return escaped;
+    };
+
+    var _createHalfASCII = function(margin) {
+      var cellSize = 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r1, r2, p;
+
+      var blocks = {
+        '██': '█',
+        '█ ': '▀',
+        ' █': '▄',
+        '  ': ' '
+      };
+
+      var blocksLastLineNoMargin = {
+        '██': '▀',
+        '█ ': '▀',
+        ' █': ' ',
+        '  ': ' '
+      };
+
+      var ascii = '';
+      for (y = 0; y < size; y += 2) {
+        r1 = Math.floor((y - min) / cellSize);
+        r2 = Math.floor((y + 1 - min) / cellSize);
+        for (x = 0; x < size; x += 1) {
+          p = '█';
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+            p = ' ';
+          }
+
+          if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+            p += ' ';
+          }
+          else {
+            p += '█';
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+        }
+
+        ascii += '\n';
+      }
+
+      if (size % 2 && margin > 0) {
+        return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.createASCII = function(cellSize, margin) {
+      cellSize = cellSize || 1;
+
+      if (cellSize < 2) {
+        return _createHalfASCII(margin);
+      }
+
+      cellSize -= 1;
+      margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+
+      var size = _this.getModuleCount() * cellSize + margin * 2;
+      var min = margin;
+      var max = size - margin;
+
+      var y, x, r, p;
+
+      var white = Array(cellSize+1).join('██');
+      var black = Array(cellSize+1).join('  ');
+
+      var ascii = '';
+      var line = '';
+      for (y = 0; y < size; y += 1) {
+        r = Math.floor( (y - min) / cellSize);
+        line = '';
+        for (x = 0; x < size; x += 1) {
+          p = 1;
+
+          if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+            p = 0;
+          }
+
+          // Output 2 characters per pixel, to create full square. 1 character per pixels gives only half width of square.
+          line += p ? white : black;
+        }
+
+        for (r = 0; r < cellSize; r += 1) {
+          ascii += line + '\n';
+        }
+      }
+
+      return ascii.substring(0, ascii.length-1);
+    };
+
+    _this.renderTo2dContext = function(context, cellSize) {
+      cellSize = cellSize || 2;
+      var length = _this.getModuleCount();
+      for (var row = 0; row < length; row++) {
+        for (var col = 0; col < length; col++) {
+          context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+          context.fillRect(row * cellSize, col * cellSize, cellSize, cellSize);
+        }
+      }
+    }
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrcode.stringToBytes
+  //---------------------------------------------------------------------
+
+  qrcode.stringToBytesFuncs = {
+    'default' : function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        bytes.push(c & 0xff);
+      }
+      return bytes;
+    }
+  };
+
+  qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+
+  //---------------------------------------------------------------------
+  // qrcode.createStringToBytes
+  //---------------------------------------------------------------------
+
+  /**
+   * @param unicodeData base64 string of byte array.
+   * [16bit Unicode],[16bit Bytes], ...
+   * @param numChars
+   */
+  qrcode.createStringToBytes = function(unicodeData, numChars) {
+
+    // create conversion map.
+
+    var unicodeMap = function() {
+
+      var bin = base64DecodeInputStream(unicodeData);
+      var read = function() {
+        var b = bin.read();
+        if (b == -1) throw 'eof';
+        return b;
+      };
+
+      var count = 0;
+      var unicodeMap = {};
+      while (true) {
+        var b0 = bin.read();
+        if (b0 == -1) break;
+        var b1 = read();
+        var b2 = read();
+        var b3 = read();
+        var k = String.fromCharCode( (b0 << 8) | b1);
+        var v = (b2 << 8) | b3;
+        unicodeMap[k] = v;
+        count += 1;
+      }
+      if (count != numChars) {
+        throw count + ' != ' + numChars;
+      }
+
+      return unicodeMap;
+    }();
+
+    var unknownChar = '?'.charCodeAt(0);
+
+    return function(s) {
+      var bytes = [];
+      for (var i = 0; i < s.length; i += 1) {
+        var c = s.charCodeAt(i);
+        if (c < 128) {
+          bytes.push(c);
+        } else {
+          var b = unicodeMap[s.charAt(i)];
+          if (typeof b == 'number') {
+            if ( (b & 0xff) == b) {
+              // 1byte
+              bytes.push(b);
+            } else {
+              // 2bytes
+              bytes.push(b >>> 8);
+              bytes.push(b & 0xff);
+            }
+          } else {
+            bytes.push(unknownChar);
+          }
+        }
+      }
+      return bytes;
+    };
+  };
+
+  //---------------------------------------------------------------------
+  // QRMode
+  //---------------------------------------------------------------------
+
+  var QRMode = {
+    MODE_NUMBER :    1 << 0,
+    MODE_ALPHA_NUM : 1 << 1,
+    MODE_8BIT_BYTE : 1 << 2,
+    MODE_KANJI :     1 << 3
+  };
+
+  //---------------------------------------------------------------------
+  // QRErrorCorrectionLevel
+  //---------------------------------------------------------------------
+
+  var QRErrorCorrectionLevel = {
+    L : 1,
+    M : 0,
+    Q : 3,
+    H : 2
+  };
+
+  //---------------------------------------------------------------------
+  // QRMaskPattern
+  //---------------------------------------------------------------------
+
+  var QRMaskPattern = {
+    PATTERN000 : 0,
+    PATTERN001 : 1,
+    PATTERN010 : 2,
+    PATTERN011 : 3,
+    PATTERN100 : 4,
+    PATTERN101 : 5,
+    PATTERN110 : 6,
+    PATTERN111 : 7
+  };
+
+  //---------------------------------------------------------------------
+  // QRUtil
+  //---------------------------------------------------------------------
+
+  var QRUtil = function() {
+
+    var PATTERN_POSITION_TABLE = [
+      [],
+      [6, 18],
+      [6, 22],
+      [6, 26],
+      [6, 30],
+      [6, 34],
+      [6, 22, 38],
+      [6, 24, 42],
+      [6, 26, 46],
+      [6, 28, 50],
+      [6, 30, 54],
+      [6, 32, 58],
+      [6, 34, 62],
+      [6, 26, 46, 66],
+      [6, 26, 48, 70],
+      [6, 26, 50, 74],
+      [6, 30, 54, 78],
+      [6, 30, 56, 82],
+      [6, 30, 58, 86],
+      [6, 34, 62, 90],
+      [6, 28, 50, 72, 94],
+      [6, 26, 50, 74, 98],
+      [6, 30, 54, 78, 102],
+      [6, 28, 54, 80, 106],
+      [6, 32, 58, 84, 110],
+      [6, 30, 58, 86, 114],
+      [6, 34, 62, 90, 118],
+      [6, 26, 50, 74, 98, 122],
+      [6, 30, 54, 78, 102, 126],
+      [6, 26, 52, 78, 104, 130],
+      [6, 30, 56, 82, 108, 134],
+      [6, 34, 60, 86, 112, 138],
+      [6, 30, 58, 86, 114, 142],
+      [6, 34, 62, 90, 118, 146],
+      [6, 30, 54, 78, 102, 126, 150],
+      [6, 24, 50, 76, 102, 128, 154],
+      [6, 28, 54, 80, 106, 132, 158],
+      [6, 32, 58, 84, 110, 136, 162],
+      [6, 26, 54, 82, 110, 138, 166],
+      [6, 30, 58, 86, 114, 142, 170]
+    ];
+    var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+    var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+    var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+
+    var _this = {};
+
+    var getBCHDigit = function(data) {
+      var digit = 0;
+      while (data != 0) {
+        digit += 1;
+        data >>>= 1;
+      }
+      return digit;
+    };
+
+    _this.getBCHTypeInfo = function(data) {
+      var d = data << 10;
+      while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+        d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+      }
+      return ( (data << 10) | d) ^ G15_MASK;
+    };
+
+    _this.getBCHTypeNumber = function(data) {
+      var d = data << 12;
+      while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+        d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+      }
+      return (data << 12) | d;
+    };
+
+    _this.getPatternPosition = function(typeNumber) {
+      return PATTERN_POSITION_TABLE[typeNumber - 1];
+    };
+
+    _this.getMaskFunction = function(maskPattern) {
+
+      switch (maskPattern) {
+
+      case QRMaskPattern.PATTERN000 :
+        return function(i, j) { return (i + j) % 2 == 0; };
+      case QRMaskPattern.PATTERN001 :
+        return function(i, j) { return i % 2 == 0; };
+      case QRMaskPattern.PATTERN010 :
+        return function(i, j) { return j % 3 == 0; };
+      case QRMaskPattern.PATTERN011 :
+        return function(i, j) { return (i + j) % 3 == 0; };
+      case QRMaskPattern.PATTERN100 :
+        return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+      case QRMaskPattern.PATTERN101 :
+        return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+      case QRMaskPattern.PATTERN110 :
+        return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+      case QRMaskPattern.PATTERN111 :
+        return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+
+      default :
+        throw 'bad maskPattern:' + maskPattern;
+      }
+    };
+
+    _this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+      var a = qrPolynomial([1], 0);
+      for (var i = 0; i < errorCorrectLength; i += 1) {
+        a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+      }
+      return a;
+    };
+
+    _this.getLengthInBits = function(mode, type) {
+
+      if (1 <= type && type < 10) {
+
+        // 1 - 9
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 10;
+        case QRMode.MODE_ALPHA_NUM : return 9;
+        case QRMode.MODE_8BIT_BYTE : return 8;
+        case QRMode.MODE_KANJI     : return 8;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 27) {
+
+        // 10 - 26
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 12;
+        case QRMode.MODE_ALPHA_NUM : return 11;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 10;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else if (type < 41) {
+
+        // 27 - 40
+
+        switch(mode) {
+        case QRMode.MODE_NUMBER    : return 14;
+        case QRMode.MODE_ALPHA_NUM : return 13;
+        case QRMode.MODE_8BIT_BYTE : return 16;
+        case QRMode.MODE_KANJI     : return 12;
+        default :
+          throw 'mode:' + mode;
+        }
+
+      } else {
+        throw 'type:' + type;
+      }
+    };
+
+    _this.getLostPoint = function(qrcode) {
+
+      var moduleCount = qrcode.getModuleCount();
+
+      var lostPoint = 0;
+
+      // LEVEL1
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount; col += 1) {
+
+          var sameCount = 0;
+          var dark = qrcode.isDark(row, col);
+
+          for (var r = -1; r <= 1; r += 1) {
+
+            if (row + r < 0 || moduleCount <= row + r) {
+              continue;
+            }
+
+            for (var c = -1; c <= 1; c += 1) {
+
+              if (col + c < 0 || moduleCount <= col + c) {
+                continue;
+              }
+
+              if (r == 0 && c == 0) {
+                continue;
+              }
+
+              if (dark == qrcode.isDark(row + r, col + c) ) {
+                sameCount += 1;
+              }
+            }
+          }
+
+          if (sameCount > 5) {
+            lostPoint += (3 + sameCount - 5);
+          }
+        }
+      };
+
+      // LEVEL2
+
+      for (var row = 0; row < moduleCount - 1; row += 1) {
+        for (var col = 0; col < moduleCount - 1; col += 1) {
+          var count = 0;
+          if (qrcode.isDark(row, col) ) count += 1;
+          if (qrcode.isDark(row + 1, col) ) count += 1;
+          if (qrcode.isDark(row, col + 1) ) count += 1;
+          if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+          if (count == 0 || count == 4) {
+            lostPoint += 3;
+          }
+        }
+      }
+
+      // LEVEL3
+
+      for (var row = 0; row < moduleCount; row += 1) {
+        for (var col = 0; col < moduleCount - 6; col += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row, col + 1)
+              &&  qrcode.isDark(row, col + 2)
+              &&  qrcode.isDark(row, col + 3)
+              &&  qrcode.isDark(row, col + 4)
+              && !qrcode.isDark(row, col + 5)
+              &&  qrcode.isDark(row, col + 6) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount - 6; row += 1) {
+          if (qrcode.isDark(row, col)
+              && !qrcode.isDark(row + 1, col)
+              &&  qrcode.isDark(row + 2, col)
+              &&  qrcode.isDark(row + 3, col)
+              &&  qrcode.isDark(row + 4, col)
+              && !qrcode.isDark(row + 5, col)
+              &&  qrcode.isDark(row + 6, col) ) {
+            lostPoint += 40;
+          }
+        }
+      }
+
+      // LEVEL4
+
+      var darkCount = 0;
+
+      for (var col = 0; col < moduleCount; col += 1) {
+        for (var row = 0; row < moduleCount; row += 1) {
+          if (qrcode.isDark(row, col) ) {
+            darkCount += 1;
+          }
+        }
+      }
+
+      var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+      lostPoint += ratio * 10;
+
+      return lostPoint;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // QRMath
+  //---------------------------------------------------------------------
+
+  var QRMath = function() {
+
+    var EXP_TABLE = new Array(256);
+    var LOG_TABLE = new Array(256);
+
+    // initialize tables
+    for (var i = 0; i < 8; i += 1) {
+      EXP_TABLE[i] = 1 << i;
+    }
+    for (var i = 8; i < 256; i += 1) {
+      EXP_TABLE[i] = EXP_TABLE[i - 4]
+        ^ EXP_TABLE[i - 5]
+        ^ EXP_TABLE[i - 6]
+        ^ EXP_TABLE[i - 8];
+    }
+    for (var i = 0; i < 255; i += 1) {
+      LOG_TABLE[EXP_TABLE[i] ] = i;
+    }
+
+    var _this = {};
+
+    _this.glog = function(n) {
+
+      if (n < 1) {
+        throw 'glog(' + n + ')';
+      }
+
+      return LOG_TABLE[n];
+    };
+
+    _this.gexp = function(n) {
+
+      while (n < 0) {
+        n += 255;
+      }
+
+      while (n >= 256) {
+        n -= 255;
+      }
+
+      return EXP_TABLE[n];
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrPolynomial
+  //---------------------------------------------------------------------
+
+  function qrPolynomial(num, shift) {
+
+    if (typeof num.length == 'undefined') {
+      throw num.length + '/' + shift;
+    }
+
+    var _num = function() {
+      var offset = 0;
+      while (offset < num.length && num[offset] == 0) {
+        offset += 1;
+      }
+      var _num = new Array(num.length - offset + shift);
+      for (var i = 0; i < num.length - offset; i += 1) {
+        _num[i] = num[i + offset];
+      }
+      return _num;
+    }();
+
+    var _this = {};
+
+    _this.getAt = function(index) {
+      return _num[index];
+    };
+
+    _this.getLength = function() {
+      return _num.length;
+    };
+
+    _this.multiply = function(e) {
+
+      var num = new Array(_this.getLength() + e.getLength() - 1);
+
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        for (var j = 0; j < e.getLength(); j += 1) {
+          num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+        }
+      }
+
+      return qrPolynomial(num, 0);
+    };
+
+    _this.mod = function(e) {
+
+      if (_this.getLength() - e.getLength() < 0) {
+        return _this;
+      }
+
+      var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+
+      var num = new Array(_this.getLength() );
+      for (var i = 0; i < _this.getLength(); i += 1) {
+        num[i] = _this.getAt(i);
+      }
+
+      for (var i = 0; i < e.getLength(); i += 1) {
+        num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+      }
+
+      // recursive call
+      return qrPolynomial(num, 0).mod(e);
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // QRRSBlock
+  //---------------------------------------------------------------------
+
+  var QRRSBlock = function() {
+
+    var RS_BLOCK_TABLE = [
+
+      // L
+      // M
+      // Q
+      // H
+
+      // 1
+      [1, 26, 19],
+      [1, 26, 16],
+      [1, 26, 13],
+      [1, 26, 9],
+
+      // 2
+      [1, 44, 34],
+      [1, 44, 28],
+      [1, 44, 22],
+      [1, 44, 16],
+
+      // 3
+      [1, 70, 55],
+      [1, 70, 44],
+      [2, 35, 17],
+      [2, 35, 13],
+
+      // 4
+      [1, 100, 80],
+      [2, 50, 32],
+      [2, 50, 24],
+      [4, 25, 9],
+
+      // 5
+      [1, 134, 108],
+      [2, 67, 43],
+      [2, 33, 15, 2, 34, 16],
+      [2, 33, 11, 2, 34, 12],
+
+      // 6
+      [2, 86, 68],
+      [4, 43, 27],
+      [4, 43, 19],
+      [4, 43, 15],
+
+      // 7
+      [2, 98, 78],
+      [4, 49, 31],
+      [2, 32, 14, 4, 33, 15],
+      [4, 39, 13, 1, 40, 14],
+
+      // 8
+      [2, 121, 97],
+      [2, 60, 38, 2, 61, 39],
+      [4, 40, 18, 2, 41, 19],
+      [4, 40, 14, 2, 41, 15],
+
+      // 9
+      [2, 146, 116],
+      [3, 58, 36, 2, 59, 37],
+      [4, 36, 16, 4, 37, 17],
+      [4, 36, 12, 4, 37, 13],
+
+      // 10
+      [2, 86, 68, 2, 87, 69],
+      [4, 69, 43, 1, 70, 44],
+      [6, 43, 19, 2, 44, 20],
+      [6, 43, 15, 2, 44, 16],
+
+      // 11
+      [4, 101, 81],
+      [1, 80, 50, 4, 81, 51],
+      [4, 50, 22, 4, 51, 23],
+      [3, 36, 12, 8, 37, 13],
+
+      // 12
+      [2, 116, 92, 2, 117, 93],
+      [6, 58, 36, 2, 59, 37],
+      [4, 46, 20, 6, 47, 21],
+      [7, 42, 14, 4, 43, 15],
+
+      // 13
+      [4, 133, 107],
+      [8, 59, 37, 1, 60, 38],
+      [8, 44, 20, 4, 45, 21],
+      [12, 33, 11, 4, 34, 12],
+
+      // 14
+      [3, 145, 115, 1, 146, 116],
+      [4, 64, 40, 5, 65, 41],
+      [11, 36, 16, 5, 37, 17],
+      [11, 36, 12, 5, 37, 13],
+
+      // 15
+      [5, 109, 87, 1, 110, 88],
+      [5, 65, 41, 5, 66, 42],
+      [5, 54, 24, 7, 55, 25],
+      [11, 36, 12, 7, 37, 13],
+
+      // 16
+      [5, 122, 98, 1, 123, 99],
+      [7, 73, 45, 3, 74, 46],
+      [15, 43, 19, 2, 44, 20],
+      [3, 45, 15, 13, 46, 16],
+
+      // 17
+      [1, 135, 107, 5, 136, 108],
+      [10, 74, 46, 1, 75, 47],
+      [1, 50, 22, 15, 51, 23],
+      [2, 42, 14, 17, 43, 15],
+
+      // 18
+      [5, 150, 120, 1, 151, 121],
+      [9, 69, 43, 4, 70, 44],
+      [17, 50, 22, 1, 51, 23],
+      [2, 42, 14, 19, 43, 15],
+
+      // 19
+      [3, 141, 113, 4, 142, 114],
+      [3, 70, 44, 11, 71, 45],
+      [17, 47, 21, 4, 48, 22],
+      [9, 39, 13, 16, 40, 14],
+
+      // 20
+      [3, 135, 107, 5, 136, 108],
+      [3, 67, 41, 13, 68, 42],
+      [15, 54, 24, 5, 55, 25],
+      [15, 43, 15, 10, 44, 16],
+
+      // 21
+      [4, 144, 116, 4, 145, 117],
+      [17, 68, 42],
+      [17, 50, 22, 6, 51, 23],
+      [19, 46, 16, 6, 47, 17],
+
+      // 22
+      [2, 139, 111, 7, 140, 112],
+      [17, 74, 46],
+      [7, 54, 24, 16, 55, 25],
+      [34, 37, 13],
+
+      // 23
+      [4, 151, 121, 5, 152, 122],
+      [4, 75, 47, 14, 76, 48],
+      [11, 54, 24, 14, 55, 25],
+      [16, 45, 15, 14, 46, 16],
+
+      // 24
+      [6, 147, 117, 4, 148, 118],
+      [6, 73, 45, 14, 74, 46],
+      [11, 54, 24, 16, 55, 25],
+      [30, 46, 16, 2, 47, 17],
+
+      // 25
+      [8, 132, 106, 4, 133, 107],
+      [8, 75, 47, 13, 76, 48],
+      [7, 54, 24, 22, 55, 25],
+      [22, 45, 15, 13, 46, 16],
+
+      // 26
+      [10, 142, 114, 2, 143, 115],
+      [19, 74, 46, 4, 75, 47],
+      [28, 50, 22, 6, 51, 23],
+      [33, 46, 16, 4, 47, 17],
+
+      // 27
+      [8, 152, 122, 4, 153, 123],
+      [22, 73, 45, 3, 74, 46],
+      [8, 53, 23, 26, 54, 24],
+      [12, 45, 15, 28, 46, 16],
+
+      // 28
+      [3, 147, 117, 10, 148, 118],
+      [3, 73, 45, 23, 74, 46],
+      [4, 54, 24, 31, 55, 25],
+      [11, 45, 15, 31, 46, 16],
+
+      // 29
+      [7, 146, 116, 7, 147, 117],
+      [21, 73, 45, 7, 74, 46],
+      [1, 53, 23, 37, 54, 24],
+      [19, 45, 15, 26, 46, 16],
+
+      // 30
+      [5, 145, 115, 10, 146, 116],
+      [19, 75, 47, 10, 76, 48],
+      [15, 54, 24, 25, 55, 25],
+      [23, 45, 15, 25, 46, 16],
+
+      // 31
+      [13, 145, 115, 3, 146, 116],
+      [2, 74, 46, 29, 75, 47],
+      [42, 54, 24, 1, 55, 25],
+      [23, 45, 15, 28, 46, 16],
+
+      // 32
+      [17, 145, 115],
+      [10, 74, 46, 23, 75, 47],
+      [10, 54, 24, 35, 55, 25],
+      [19, 45, 15, 35, 46, 16],
+
+      // 33
+      [17, 145, 115, 1, 146, 116],
+      [14, 74, 46, 21, 75, 47],
+      [29, 54, 24, 19, 55, 25],
+      [11, 45, 15, 46, 46, 16],
+
+      // 34
+      [13, 145, 115, 6, 146, 116],
+      [14, 74, 46, 23, 75, 47],
+      [44, 54, 24, 7, 55, 25],
+      [59, 46, 16, 1, 47, 17],
+
+      // 35
+      [12, 151, 121, 7, 152, 122],
+      [12, 75, 47, 26, 76, 48],
+      [39, 54, 24, 14, 55, 25],
+      [22, 45, 15, 41, 46, 16],
+
+      // 36
+      [6, 151, 121, 14, 152, 122],
+      [6, 75, 47, 34, 76, 48],
+      [46, 54, 24, 10, 55, 25],
+      [2, 45, 15, 64, 46, 16],
+
+      // 37
+      [17, 152, 122, 4, 153, 123],
+      [29, 74, 46, 14, 75, 47],
+      [49, 54, 24, 10, 55, 25],
+      [24, 45, 15, 46, 46, 16],
+
+      // 38
+      [4, 152, 122, 18, 153, 123],
+      [13, 74, 46, 32, 75, 47],
+      [48, 54, 24, 14, 55, 25],
+      [42, 45, 15, 32, 46, 16],
+
+      // 39
+      [20, 147, 117, 4, 148, 118],
+      [40, 75, 47, 7, 76, 48],
+      [43, 54, 24, 22, 55, 25],
+      [10, 45, 15, 67, 46, 16],
+
+      // 40
+      [19, 148, 118, 6, 149, 119],
+      [18, 75, 47, 31, 76, 48],
+      [34, 54, 24, 34, 55, 25],
+      [20, 45, 15, 61, 46, 16]
+    ];
+
+    var qrRSBlock = function(totalCount, dataCount) {
+      var _this = {};
+      _this.totalCount = totalCount;
+      _this.dataCount = dataCount;
+      return _this;
+    };
+
+    var _this = {};
+
+    var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+
+      switch(errorCorrectionLevel) {
+      case QRErrorCorrectionLevel.L :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+      case QRErrorCorrectionLevel.M :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+      case QRErrorCorrectionLevel.Q :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+      case QRErrorCorrectionLevel.H :
+        return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+      default :
+        return undefined;
+      }
+    };
+
+    _this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+
+      var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+
+      if (typeof rsBlock == 'undefined') {
+        throw 'bad rs block @ typeNumber:' + typeNumber +
+            '/errorCorrectionLevel:' + errorCorrectionLevel;
+      }
+
+      var length = rsBlock.length / 3;
+
+      var list = [];
+
+      for (var i = 0; i < length; i += 1) {
+
+        var count = rsBlock[i * 3 + 0];
+        var totalCount = rsBlock[i * 3 + 1];
+        var dataCount = rsBlock[i * 3 + 2];
+
+        for (var j = 0; j < count; j += 1) {
+          list.push(qrRSBlock(totalCount, dataCount) );
+        }
+      }
+
+      return list;
+    };
+
+    return _this;
+  }();
+
+  //---------------------------------------------------------------------
+  // qrBitBuffer
+  //---------------------------------------------------------------------
+
+  var qrBitBuffer = function() {
+
+    var _buffer = [];
+    var _length = 0;
+
+    var _this = {};
+
+    _this.getBuffer = function() {
+      return _buffer;
+    };
+
+    _this.getAt = function(index) {
+      var bufIndex = Math.floor(index / 8);
+      return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+    };
+
+    _this.put = function(num, length) {
+      for (var i = 0; i < length; i += 1) {
+        _this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+      }
+    };
+
+    _this.getLengthInBits = function() {
+      return _length;
+    };
+
+    _this.putBit = function(bit) {
+
+      var bufIndex = Math.floor(_length / 8);
+      if (_buffer.length <= bufIndex) {
+        _buffer.push(0);
+      }
+
+      if (bit) {
+        _buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+      }
+
+      _length += 1;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrNumber
+  //---------------------------------------------------------------------
+
+  var qrNumber = function(data) {
+
+    var _mode = QRMode.MODE_NUMBER;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _data;
+
+      var i = 0;
+
+      while (i + 2 < data.length) {
+        buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+        i += 3;
+      }
+
+      if (i < data.length) {
+        if (data.length - i == 1) {
+          buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+        } else if (data.length - i == 2) {
+          buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+        }
+      }
+    };
+
+    var strToNum = function(s) {
+      var num = 0;
+      for (var i = 0; i < s.length; i += 1) {
+        num = num * 10 + chatToNum(s.charAt(i) );
+      }
+      return num;
+    };
+
+    var chatToNum = function(c) {
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      }
+      throw 'illegal char :' + c;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrAlphaNum
+  //---------------------------------------------------------------------
+
+  var qrAlphaNum = function(data) {
+
+    var _mode = QRMode.MODE_ALPHA_NUM;
+    var _data = data;
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _data.length;
+    };
+
+    _this.write = function(buffer) {
+
+      var s = _data;
+
+      var i = 0;
+
+      while (i + 1 < s.length) {
+        buffer.put(
+          getCode(s.charAt(i) ) * 45 +
+          getCode(s.charAt(i + 1) ), 11);
+        i += 2;
+      }
+
+      if (i < s.length) {
+        buffer.put(getCode(s.charAt(i) ), 6);
+      }
+    };
+
+    var getCode = function(c) {
+
+      if ('0' <= c && c <= '9') {
+        return c.charCodeAt(0) - '0'.charCodeAt(0);
+      } else if ('A' <= c && c <= 'Z') {
+        return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+      } else {
+        switch (c) {
+        case ' ' : return 36;
+        case '$' : return 37;
+        case '%' : return 38;
+        case '*' : return 39;
+        case '+' : return 40;
+        case '-' : return 41;
+        case '.' : return 42;
+        case '/' : return 43;
+        case ':' : return 44;
+        default :
+          throw 'illegal char :' + c;
+        }
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qr8BitByte
+  //---------------------------------------------------------------------
+
+  var qr8BitByte = function(data) {
+
+    var _mode = QRMode.MODE_8BIT_BYTE;
+    var _data = data;
+    var _bytes = qrcode.stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return _bytes.length;
+    };
+
+    _this.write = function(buffer) {
+      for (var i = 0; i < _bytes.length; i += 1) {
+        buffer.put(_bytes[i], 8);
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // qrKanji
+  //---------------------------------------------------------------------
+
+  var qrKanji = function(data) {
+
+    var _mode = QRMode.MODE_KANJI;
+    var _data = data;
+
+    var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+    if (!stringToBytes) {
+      throw 'sjis not supported.';
+    }
+    !function(c, code) {
+      // self test for sjis support.
+      var test = stringToBytes(c);
+      if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+        throw 'sjis not supported.';
+      }
+    }('\u53cb', 0x9746);
+
+    var _bytes = stringToBytes(data);
+
+    var _this = {};
+
+    _this.getMode = function() {
+      return _mode;
+    };
+
+    _this.getLength = function(buffer) {
+      return ~~(_bytes.length / 2);
+    };
+
+    _this.write = function(buffer) {
+
+      var data = _bytes;
+
+      var i = 0;
+
+      while (i + 1 < data.length) {
+
+        var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+
+        if (0x8140 <= c && c <= 0x9FFC) {
+          c -= 0x8140;
+        } else if (0xE040 <= c && c <= 0xEBBF) {
+          c -= 0xC140;
+        } else {
+          throw 'illegal char at ' + (i + 1) + '/' + c;
+        }
+
+        c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+
+        buffer.put(c, 13);
+
+        i += 2;
+      }
+
+      if (i < data.length) {
+        throw 'illegal char at ' + (i + 1);
+      }
+    };
+
+    return _this;
+  };
+
+  //=====================================================================
+  // GIF Support etc.
+  //
+
+  //---------------------------------------------------------------------
+  // byteArrayOutputStream
+  //---------------------------------------------------------------------
+
+  var byteArrayOutputStream = function() {
+
+    var _bytes = [];
+
+    var _this = {};
+
+    _this.writeByte = function(b) {
+      _bytes.push(b & 0xff);
+    };
+
+    _this.writeShort = function(i) {
+      _this.writeByte(i);
+      _this.writeByte(i >>> 8);
+    };
+
+    _this.writeBytes = function(b, off, len) {
+      off = off || 0;
+      len = len || b.length;
+      for (var i = 0; i < len; i += 1) {
+        _this.writeByte(b[i + off]);
+      }
+    };
+
+    _this.writeString = function(s) {
+      for (var i = 0; i < s.length; i += 1) {
+        _this.writeByte(s.charCodeAt(i) );
+      }
+    };
+
+    _this.toByteArray = function() {
+      return _bytes;
+    };
+
+    _this.toString = function() {
+      var s = '';
+      s += '[';
+      for (var i = 0; i < _bytes.length; i += 1) {
+        if (i > 0) {
+          s += ',';
+        }
+        s += _bytes[i];
+      }
+      s += ']';
+      return s;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64EncodeOutputStream
+  //---------------------------------------------------------------------
+
+  var base64EncodeOutputStream = function() {
+
+    var _buffer = 0;
+    var _buflen = 0;
+    var _length = 0;
+    var _base64 = '';
+
+    var _this = {};
+
+    var writeEncoded = function(b) {
+      _base64 += String.fromCharCode(encode(b & 0x3f) );
+    };
+
+    var encode = function(n) {
+      if (n < 0) {
+        // error.
+      } else if (n < 26) {
+        return 0x41 + n;
+      } else if (n < 52) {
+        return 0x61 + (n - 26);
+      } else if (n < 62) {
+        return 0x30 + (n - 52);
+      } else if (n == 62) {
+        return 0x2b;
+      } else if (n == 63) {
+        return 0x2f;
+      }
+      throw 'n:' + n;
+    };
+
+    _this.writeByte = function(n) {
+
+      _buffer = (_buffer << 8) | (n & 0xff);
+      _buflen += 8;
+      _length += 1;
+
+      while (_buflen >= 6) {
+        writeEncoded(_buffer >>> (_buflen - 6) );
+        _buflen -= 6;
+      }
+    };
+
+    _this.flush = function() {
+
+      if (_buflen > 0) {
+        writeEncoded(_buffer << (6 - _buflen) );
+        _buffer = 0;
+        _buflen = 0;
+      }
+
+      if (_length % 3 != 0) {
+        // padding
+        var padlen = 3 - _length % 3;
+        for (var i = 0; i < padlen; i += 1) {
+          _base64 += '=';
+        }
+      }
+    };
+
+    _this.toString = function() {
+      return _base64;
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // base64DecodeInputStream
+  //---------------------------------------------------------------------
+
+  var base64DecodeInputStream = function(str) {
+
+    var _str = str;
+    var _pos = 0;
+    var _buffer = 0;
+    var _buflen = 0;
+
+    var _this = {};
+
+    _this.read = function() {
+
+      while (_buflen < 8) {
+
+        if (_pos >= _str.length) {
+          if (_buflen == 0) {
+            return -1;
+          }
+          throw 'unexpected end of file./' + _buflen;
+        }
+
+        var c = _str.charAt(_pos);
+        _pos += 1;
+
+        if (c == '=') {
+          _buflen = 0;
+          return -1;
+        } else if (c.match(/^\s$/) ) {
+          // ignore if whitespace.
+          continue;
+        }
+
+        _buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+        _buflen += 6;
+      }
+
+      var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+      _buflen -= 8;
+      return n;
+    };
+
+    var decode = function(c) {
+      if (0x41 <= c && c <= 0x5a) {
+        return c - 0x41;
+      } else if (0x61 <= c && c <= 0x7a) {
+        return c - 0x61 + 26;
+      } else if (0x30 <= c && c <= 0x39) {
+        return c - 0x30 + 52;
+      } else if (c == 0x2b) {
+        return 62;
+      } else if (c == 0x2f) {
+        return 63;
+      } else {
+        throw 'c:' + c;
+      }
+    };
+
+    return _this;
+  };
+
+  //---------------------------------------------------------------------
+  // gifImage (B/W)
+  //---------------------------------------------------------------------
+
+  var gifImage = function(width, height) {
+
+    var _width = width;
+    var _height = height;
+    var _data = new Array(width * height);
+
+    var _this = {};
+
+    _this.setPixel = function(x, y, pixel) {
+      _data[y * _width + x] = pixel;
+    };
+
+    _this.write = function(out) {
+
+      //---------------------------------
+      // GIF Signature
+
+      out.writeString('GIF87a');
+
+      //---------------------------------
+      // Screen Descriptor
+
+      out.writeShort(_width);
+      out.writeShort(_height);
+
+      out.writeByte(0x80); // 2bit
+      out.writeByte(0);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Global Color Map
+
+      // black
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+      out.writeByte(0x00);
+
+      // white
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+      out.writeByte(0xff);
+
+      //---------------------------------
+      // Image Descriptor
+
+      out.writeString(',');
+      out.writeShort(0);
+      out.writeShort(0);
+      out.writeShort(_width);
+      out.writeShort(_height);
+      out.writeByte(0);
+
+      //---------------------------------
+      // Local Color Map
+
+      //---------------------------------
+      // Raster Data
+
+      var lzwMinCodeSize = 2;
+      var raster = getLZWRaster(lzwMinCodeSize);
+
+      out.writeByte(lzwMinCodeSize);
+
+      var offset = 0;
+
+      while (raster.length - offset > 255) {
+        out.writeByte(255);
+        out.writeBytes(raster, offset, 255);
+        offset += 255;
+      }
+
+      out.writeByte(raster.length - offset);
+      out.writeBytes(raster, offset, raster.length - offset);
+      out.writeByte(0x00);
+
+      //---------------------------------
+      // GIF Terminator
+      out.writeString(';');
+    };
+
+    var bitOutputStream = function(out) {
+
+      var _out = out;
+      var _bitLength = 0;
+      var _bitBuffer = 0;
+
+      var _this = {};
+
+      _this.write = function(data, length) {
+
+        if ( (data >>> length) != 0) {
+          throw 'length over';
+        }
+
+        while (_bitLength + length >= 8) {
+          _out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+          length -= (8 - _bitLength);
+          data >>>= (8 - _bitLength);
+          _bitBuffer = 0;
+          _bitLength = 0;
+        }
+
+        _bitBuffer = (data << _bitLength) | _bitBuffer;
+        _bitLength = _bitLength + length;
+      };
+
+      _this.flush = function() {
+        if (_bitLength > 0) {
+          _out.writeByte(_bitBuffer);
+        }
+      };
+
+      return _this;
+    };
+
+    var getLZWRaster = function(lzwMinCodeSize) {
+
+      var clearCode = 1 << lzwMinCodeSize;
+      var endCode = (1 << lzwMinCodeSize) + 1;
+      var bitLength = lzwMinCodeSize + 1;
+
+      // Setup LZWTable
+      var table = lzwTable();
+
+      for (var i = 0; i < clearCode; i += 1) {
+        table.add(String.fromCharCode(i) );
+      }
+      table.add(String.fromCharCode(clearCode) );
+      table.add(String.fromCharCode(endCode) );
+
+      var byteOut = byteArrayOutputStream();
+      var bitOut = bitOutputStream(byteOut);
+
+      // clear code
+      bitOut.write(clearCode, bitLength);
+
+      var dataIndex = 0;
+
+      var s = String.fromCharCode(_data[dataIndex]);
+      dataIndex += 1;
+
+      while (dataIndex < _data.length) {
+
+        var c = String.fromCharCode(_data[dataIndex]);
+        dataIndex += 1;
+
+        if (table.contains(s + c) ) {
+
+          s = s + c;
+
+        } else {
+
+          bitOut.write(table.indexOf(s), bitLength);
+
+          if (table.size() < 0xfff) {
+
+            if (table.size() == (1 << bitLength) ) {
+              bitLength += 1;
+            }
+
+            table.add(s + c);
+          }
+
+          s = c;
+        }
+      }
+
+      bitOut.write(table.indexOf(s), bitLength);
+
+      // end code
+      bitOut.write(endCode, bitLength);
+
+      bitOut.flush();
+
+      return byteOut.toByteArray();
+    };
+
+    var lzwTable = function() {
+
+      var _map = {};
+      var _size = 0;
+
+      var _this = {};
+
+      _this.add = function(key) {
+        if (_this.contains(key) ) {
+          throw 'dup key:' + key;
+        }
+        _map[key] = _size;
+        _size += 1;
+      };
+
+      _this.size = function() {
+        return _size;
+      };
+
+      _this.indexOf = function(key) {
+        return _map[key];
+      };
+
+      _this.contains = function(key) {
+        return typeof _map[key] != 'undefined';
+      };
+
+      return _this;
+    };
+
+    return _this;
+  };
+
+  var createDataURL = function(width, height, getPixel) {
+    var gif = gifImage(width, height);
+    for (var y = 0; y < height; y += 1) {
+      for (var x = 0; x < width; x += 1) {
+        gif.setPixel(x, y, getPixel(x, y) );
+      }
+    }
+
+    var b = byteArrayOutputStream();
+    gif.write(b);
+
+    var base64 = base64EncodeOutputStream();
+    var bytes = b.toByteArray();
+    for (var i = 0; i < bytes.length; i += 1) {
+      base64.writeByte(bytes[i]);
+    }
+    base64.flush();
+
+    return 'data:image/gif;base64,' + base64;
+  };
+
+  //---------------------------------------------------------------------
+  // returns qrcode function.
+
+  return qrcode;
+}();
+
+// multibyte support
+!function() {
+
+  qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+    // http://stackoverflow.com/questions/18729405/how-to-convert-utf8-string-to-byte-array
+    function toUTF8Array(str) {
+      var utf8 = [];
+      for (var i=0; i < str.length; i++) {
+        var charcode = str.charCodeAt(i);
+        if (charcode < 0x80) utf8.push(charcode);
+        else if (charcode < 0x800) {
+          utf8.push(0xc0 | (charcode >> 6),
+              0x80 | (charcode & 0x3f));
+        }
+        else if (charcode < 0xd800 || charcode >= 0xe000) {
+          utf8.push(0xe0 | (charcode >> 12),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+        // surrogate pair
+        else {
+          i++;
+          // UTF-16 encodes 0x10000-0x10FFFF by
+          // subtracting 0x10000 and splitting the
+          // 20 bits of 0x0-0xFFFFF into two halves
+          charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+            | (str.charCodeAt(i) & 0x3ff));
+          utf8.push(0xf0 | (charcode >>18),
+              0x80 | ((charcode>>12) & 0x3f),
+              0x80 | ((charcode>>6) & 0x3f),
+              0x80 | (charcode & 0x3f));
+        }
+      }
+      return utf8;
+    }
+    return toUTF8Array(s);
+  };
+
+}();
+
+(function (factory) {
+  if (typeof define === 'function' && define.amd) {
+      define([], factory);
+  } else if (typeof exports === 'object') {
+      module.exports = factory();
+  }
+}(function () {
+    return qrcode;
+}));
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – Codec für die Ergebnis-Karte (ES5).
+   - Vollständige Daten als PNG-tEXt-Chunk (Schlüssel "swr12")
+   - Kompakte Daten als QR-Text (nur ASCII, damit jeder QR-Leser sie gleich liest) */
+(function (root) {
+  'use strict';
+
+  var CRC_TABLE = null;
+  function crcTable() {
+    if (CRC_TABLE) return CRC_TABLE;
+    CRC_TABLE = [];
+    for (var n = 0; n < 256; n++) {
+      var c = n;
+      for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+      CRC_TABLE[n] = c >>> 0;
+    }
+    return CRC_TABLE;
+  }
+
+  function crc32(bytes) {
+    var t = crcTable(), c = 0xFFFFFFFF;
+    for (var i = 0; i < bytes.length; i++) c = t[(c ^ bytes[i]) & 0xFF] ^ (c >>> 8);
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  }
+
+  function asciiBytes(s) {
+    var out = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i++) out[i] = s.charCodeAt(i) & 0xFF;
+    return out;
+  }
+  function bytesAscii(b, from, to) {
+    var s = '';
+    for (var i = from; i < to; i++) s += String.fromCharCode(b[i]);
+    return s;
+  }
+  function u32(b, i) { return ((b[i] << 24) | (b[i + 1] << 16) | (b[i + 2] << 8) | b[i + 3]) >>> 0; }
+  function putU32(b, i, v) { b[i] = (v >>> 24) & 255; b[i + 1] = (v >>> 16) & 255; b[i + 2] = (v >>> 8) & 255; b[i + 3] = v & 255; }
+
+  /* Fügt vor IEND einen tEXt-Chunk ein. text muss ASCII sein (packFull liefert das). */
+  function pngInsertText(png, key, text) {
+    var data = asciiBytes(key + '\u0000' + text);
+    var chunk = new Uint8Array(12 + data.length);
+    putU32(chunk, 0, data.length);
+    chunk.set(asciiBytes('tEXt'), 4);
+    chunk.set(data, 8);
+    putU32(chunk, 8 + data.length, crc32(chunk.subarray(4, 8 + data.length)));
+    var iend = png.length - 12;
+    var out = new Uint8Array(png.length + chunk.length);
+    out.set(png.subarray(0, iend), 0);
+    out.set(chunk, iend);
+    out.set(png.subarray(iend), iend + chunk.length);
+    return out;
+  }
+
+  function pngReadText(png, key) {
+    if (!png || png.length < 8 || png[0] !== 137 || png[1] !== 80) return null;
+    var i = 8;
+    while (i + 8 <= png.length) {
+      var len = u32(png, i), type = bytesAscii(png, i + 4, i + 8);
+      if (type === 'tEXt') {
+        var s = bytesAscii(png, i + 8, i + 8 + len), z = s.indexOf('\u0000');
+        if (z > -1 && s.substring(0, z) === key) return s.substring(z + 1);
+      }
+      if (type === 'IEND') break;
+      i += 12 + len;
+    }
+    return null;
+  }
+
+  function canonical(v) {
+    if (v === null || typeof v !== 'object') return JSON.stringify(v);
+    if (Object.prototype.toString.call(v) === '[object Array]') {
+      var a = [];
+      for (var i = 0; i < v.length; i++) a.push(canonical(v[i]));
+      return '[' + a.join(',') + ']';
+    }
+    var keys = [], k;
+    for (k in v) if (Object.prototype.hasOwnProperty.call(v, k) && v[k] !== undefined) keys.push(k);
+    keys.sort();
+    var parts = [];
+    for (var j = 0; j < keys.length; j++) parts.push(JSON.stringify(keys[j]) + ':' + canonical(v[keys[j]]));
+    return '{' + parts.join(',') + '}';
+  }
+
+  /* FNV-1a 32 Bit über das kanonische JSON. Erkennt nachträgliche Änderungen, ist aber kein Schutz gegen gezielte Manipulation. */
+  function checksum(obj) {
+    var s = unescape(encodeURIComponent('swr12|' + canonical(obj))), h = 0x811C9DC5;
+    for (var i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = (h + ((h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24))) >>> 0;
+    }
+    var hex = h.toString(16);
+    while (hex.length < 8) hex = '0' + hex;
+    return hex;
+  }
+
+  function packFull(result) {
+    return 'SWF1.' + checksum(result) + '.' + encodeURIComponent(JSON.stringify(result));
+  }
+
+  function unpackFull(s) {
+    if (typeof s !== 'string') return null;
+    var m = /^SWF1\.([0-9a-f]{8})\.(.*)$/.exec(s);
+    if (!m) return null;
+    var result;
+    try { result = JSON.parse(decodeURIComponent(m[2])); } catch (e) { return null; }
+    return { result: result, ok: checksum(result) === m[1] };
+  }
+
+  var enc = encodeURIComponent;
+
+  /* Kompaktformat (eine Zeile, nur ASCII):
+     SW1|akte|name|klasse|ts36|total|max|aufgaben|flags|text
+     aufgaben: id:p:max:tries:hhh:fehler+fehler , ...   flags: glossar drawn gekürzt (0/1) */
+  function packQR(result, maxLen) {
+    maxLen = maxLen || 700;
+    var tasks = [], id, t;
+    for (id in result.tasks) {
+      if (!Object.prototype.hasOwnProperty.call(result.tasks, id)) continue;
+      t = result.tasks[id];
+      tasks.push([enc(id), t.p, t.max, t.tries || 0, (t.hints || [0, 0, 0]).join(''), (t.err || []).map(enc).join('+')].join(':'));
+    }
+    var open = result.open || {};
+    var head = ['SW1', enc(result.akte), enc(result.name || ''), enc(result.klasse || ''), Number(result.ts).toString(36),
+      result.total, result.max, tasks.join(',')].join('|');
+    var text = open.text || '', cut = false, encText = enc(text);
+    var budget = maxLen - head.length - 5;
+    if (encText.length > budget) {
+      cut = true;
+      var lo = 0, hi = text.length;
+      while (lo < hi) {
+        var mid = Math.ceil((lo + hi) / 2);
+        if (enc(text.substring(0, mid)).length <= budget) lo = mid; else hi = mid - 1;
+      }
+      if (lo > 0 && /[\uD800-\uDBFF]/.test(text.charAt(lo - 1))) lo--;
+      encText = budget > 0 ? enc(text.substring(0, lo)) : '';
+    }
+    var flags = (open.glossar ? '1' : '0') + (open.drawn ? '1' : '0') + (cut ? '1' : '0');
+    return head + '|' + flags + '|' + encText;
+  }
+
+  function unpackQR(s) {
+    if (typeof s !== 'string' || s.indexOf('SW1|') !== 0) return null;
+    var f = s.split('|');
+    if (f.length < 10) return null;
+    var dec = decodeURIComponent;
+    try {
+      var tasks = {};
+      if (f[7]) {
+        var list = f[7].split(',');
+        for (var i = 0; i < list.length; i++) {
+          var p = list[i].split(':');
+          tasks[dec(p[0])] = {
+            p: Number(p[1]), max: Number(p[2]), err: p[5] ? p[5].split('+').map(dec) : [],
+            tries: Number(p[3]), hints: [Number(p[4].charAt(0)), Number(p[4].charAt(1)), Number(p[4].charAt(2))]
+          };
+        }
+      }
+      return {
+        v: 1, akte: dec(f[1]), name: dec(f[2]), klasse: dec(f[3]), ts: parseInt(f[4], 36),
+        total: Number(f[5]), max: Number(f[6]), tasks: tasks,
+        open: { text: dec(f.slice(9).join('|')), glossar: f[8].charAt(0) === '1', drawn: f[8].charAt(1) === '1', truncated: f[8].charAt(2) === '1' }
+      };
+    } catch (e) { return null; }
+  }
+
+  var api = {
+    crc32: crc32, pngInsertText: pngInsertText, pngReadText: pngReadText, checksum: checksum,
+    packFull: packFull, unpackFull: unpackFull, packQR: packQR, unpackQR: unpackQR
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else { root.SW = root.SW || {}; root.SW.codec = api; }
+})(this);
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – Bewertung der Aufgaben (ES5). */
+(function (root) {
+  'use strict';
+
+  function norm(v) {
+    if (v === undefined || v === null) return '';
+    var s = String(v).replace(/^\s+|\s+$/g, '');
+    if (/^-?\d+(?:[.,]\d+)?$/.test(s)) return String(Number(s.replace(',', '.')));
+    return s.toLowerCase();
+  }
+  function isMap(v) { return v !== null && typeof v === 'object' && Object.prototype.toString.call(v) !== '[object Array]'; }
+
+  function same(expected, given, tol) {
+    if (Object.prototype.toString.call(expected) === '[object Array]') {
+      for (var i = 0; i < expected.length; i++) if (same(expected[i], given, tol)) return true;
+      return false;
+    }
+    var e = norm(expected), g = norm(given);
+    if (g === '') return false;
+    if (tol && !isNaN(Number(e)) && !isNaN(Number(g))) return Math.abs(Number(e) - Number(g)) <= tol;
+    return e === g;
+  }
+
+  function errorsFor(task, answer) {
+    var out = [], ctx = isMap(answer) ? answer : { answer: answer };
+    var list = task.errors || [];
+    for (var i = 0; i < list.length; i++) {
+      var w = list[i].when, hit = true;
+      for (var k in w) if (Object.prototype.hasOwnProperty.call(w, k) && norm(ctx[k]) !== norm(w[k])) { hit = false; break; }
+      if (hit && out.indexOf(list[i].code) === -1) out.push(list[i].code);
+    }
+    return out;
+  }
+
+  function perKey(solution, answer, tolFor, pointsFor) {
+    var p = 0, max = 0, detail = {}, a = isMap(answer) ? answer : {};
+    for (var k in solution) {
+      if (!Object.prototype.hasOwnProperty.call(solution, k)) continue;
+      var pts = pointsFor(k);
+      max += pts;
+      detail[k] = same(solution[k], a[k], tolFor(k));
+      if (detail[k]) p += pts;
+    }
+    return { p: p, max: max, detail: detail };
+  }
+
+  function evaluate(task, answer) {
+    var r;
+    switch (task.type) {
+      case 'choice':
+        var max = task.points || 1, ok = same(task.solution, answer, 0);
+        r = { p: ok ? max : 0, max: max, detail: {} };
+        break;
+      case 'assign':
+      case 'cloze':
+        r = perKey(task.solution, answer, function () { return 0; }, function () { return 1; });
+        break;
+      case 'table':
+        var sol = {}, f;
+        for (f in task.fields) if (Object.prototype.hasOwnProperty.call(task.fields, f)) sol[f] = task.fields[f].solution;
+        r = perKey(sol, answer, function (k) { return task.fields[k].tol || 0; }, function (k) { return task.fields[k].points || 1; });
+        break;
+      case 'order':
+        var s = task.solution, a = answer || [], hits = 0;
+        for (var i = 0; i < s.length; i++) if (a[i] === s[i]) hits++;
+        var full = task.points || s.length;
+        r = { p: hits === s.length ? full : hits, max: full, detail: {} };
+        break;
+      case 'number':
+        var mx = task.points || 1;
+        r = { p: same(task.solution, answer, task.tol || 0) ? mx : 0, max: mx, detail: {} };
+        break;
+      default:
+        throw new Error('Unbekannter Aufgabentyp: ' + task.type);
+    }
+    r.correct = r.p === r.max;
+    r.err = r.correct ? [] : errorsFor(task, answer);
+    return r;
+  }
+
+  function first(v) { return Object.prototype.toString.call(v) === '[object Array]' ? v[0] : v; }
+
+  /* Musterantwort, mit der evaluate volle Punkte vergibt (für Lösungsanzeige und Tests). */
+  function solutionOf(task) {
+    var out = {}, k;
+    switch (task.type) {
+      case 'choice': case 'number': return first(task.solution);
+      case 'order': return task.solution.slice();
+      case 'table':
+        for (k in task.fields) if (Object.prototype.hasOwnProperty.call(task.fields, k)) out[k] = first(task.fields[k].solution);
+        return out;
+      default:
+        for (k in task.solution) if (Object.prototype.hasOwnProperty.call(task.solution, k)) out[k] = first(task.solution[k]);
+        return out;
+    }
+  }
+
+  var api = { evaluate: evaluate, norm: norm, solutionOf: solutionOf };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else { root.SW = root.SW || {}; root.SW.scoring = api; }
+})(this);
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – Speicher im Browser (ES5). Alles unter einem Schlüssel je Namespace. */
+(function (root) {
+  'use strict';
+
+  function create(ns, storage) {
+    var data = {}, available = true;
+    try {
+      storage = storage || root.localStorage;
+      var raw = storage.getItem(ns);
+      if (raw) data = JSON.parse(raw) || {};
+      storage.setItem(ns + '.probe', '1');
+      if (storage.removeItem) storage.removeItem(ns + '.probe');
+    } catch (e) { available = false; }
+
+    function persist() {
+      if (!available) return;
+      try { storage.setItem(ns, JSON.stringify(data)); } catch (e) { available = false; api.available = false; }
+    }
+    function clone(v) { return v === undefined ? undefined : JSON.parse(JSON.stringify(v)); }
+
+    var api = {
+      available: available,
+      get: function (key) { return clone(data[key]); },
+      set: function (key, val) { data[key] = clone(val); persist(); },
+      all: function () { return clone(data); },
+      clear: function () { data = {}; persist(); },
+      exportJSON: function () { return JSON.stringify({ ns: ns, exported: new Date().toISOString(), data: data }); },
+      importJSON: function (str) {
+        var obj;
+        try { obj = JSON.parse(str); } catch (e) { return false; }
+        if (!obj || obj.ns !== ns || typeof obj.data !== 'object') return false;
+        data = obj.data; persist();
+        return true;
+      }
+    };
+    return api;
+  }
+
+  var api = { create: create };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else { root.SW = root.SW || {}; root.SW.store = api; }
+})(this);
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – kleine DOM-Helfer (ES5, iOS-Safari-sicher). */
+(function (root) {
+  'use strict';
+  var SW = root.SW = root.SW || {};
+
+  function esc(s) {
+    return String(s === undefined || s === null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  /* [[Begriff]] oder [[Begriff|Anzeigetext]] → Glossar-Knopf. Der übrige Text ist vertrauenswürdiges HTML aus den Akten-Daten. */
+  function terms(html) {
+    return String(html || '').replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, function (m, t, label) {
+      return '<button type="button" class="sw-term" data-term="' + esc(t) + '">' + (label || t) + '</button>';
+    });
+  }
+
+  function qsa(rootEl, sel) { return Array.prototype.slice.call(rootEl.querySelectorAll(sel)); }
+
+  function el(tag, cls, html) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (html !== undefined) n.innerHTML = html;
+    return n;
+  }
+
+  function on(node, type, fn) { node.addEventListener(type, fn, false); }
+
+  /* Klick auf ein Element mit data-act innerhalb von rootEl (Event-Delegation). */
+  function delegate(rootEl, type, handlers) {
+    on(rootEl, type, function (e) {
+      var n = e.target;
+      while (n && n !== rootEl) {
+        var act = n.getAttribute && n.getAttribute('data-act');
+        if (act && handlers[act]) { handlers[act](n, e); return; }
+        n = n.parentNode;
+      }
+    });
+  }
+
+  function hasClass(n, c) { return (' ' + n.className + ' ').indexOf(' ' + c + ' ') > -1; }
+  function setClass(n, c, onOff) { if (onOff) n.classList.add(c); else n.classList.remove(c); }
+
+  SW.util = { esc: esc, terms: terms, qsa: qsa, el: el, on: on, delegate: delegate, hasClass: hasClass, setClass: setClass };
+})(this);
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – Abbildungen als HTML/CSS (skaliert auf Smartphone, Tablet, Chromebook). */
+(function (root) {
+  'use strict';
+  var SW = root.SW = root.SW || {};
+  var U = SW.util, esc = U.esc;
+
+  function mindmap(d) {
+    // 3×3-Raster: Mitte = Zentrum, ringsum acht Äste. Linien als SVG-Overlay (Prozentkoordinaten).
+    var pos = [0, 1, 2, 3, 5, 6, 7, 8], cells = [], lines = '', i;
+    for (i = 0; i < 9; i++) cells.push('');
+    for (i = 0; i < d.aeste.length && i < 8; i++) {
+      var a = d.aeste[i], p = pos[i];
+      cells[p] = '<div class="sw-mm-node"><b>' + esc(a.t) + '</b>' + esc(a.s) + '</div>';
+      lines += '<line x1="50" y1="50" x2="' + ((p % 3) * 33.3 + 16.7) + '" y2="' + (Math.floor(p / 3) * 33.3 + 16.7) + '"/>';
+    }
+    cells[4] = '<div class="sw-mm-center">' + esc(d.zentrum) + '</div>';
+    return '<div class="sw-mindmap"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">' + lines + '</svg>' +
+      cells.join('') + (d.fuss ? '<div class="sw-mm-foot">' + esc(d.fuss) + '</div>' : '') + '</div>';
+  }
+
+  function baum(d) {
+    var b = '';
+    for (var i = 0; i < d.zweige.length; i++) {
+      var z = d.zweige[i];
+      b += '<div class="sw-tree-branch"><b>' + esc(z.t) + '</b><span class="klein">' + esc(z.s) + '</span><div class="sw-tree-leaves">' +
+        z.blaetter.map(function (l) { return '<span>' + esc(l) + '</span>'; }).join('') + '</div></div>';
+    }
+    return '<div class="sw-tree"><div class="sw-tree-root">' + esc(d.wurzel) + '</div><div class="sw-tree-branches">' + b + '</div></div>';
+  }
+
+  function flow(d) {
+    var h = '<div class="sw-flow">';
+    for (var i = 0; i < d.schritte.length; i++) {
+      var s = d.schritte[i];
+      h += '<div class="sw-flow-step"><div class="sw-flow-q">' + esc(s.frage) + '</div>' +
+        (s.nein ? '<div class="sw-flow-no">' + esc(s.nein) + '</div>' : '<div></div>') + '</div>' +
+        '<div class="sw-flow-arrow">↓ ' + (s.nein ? 'ja' : 'weiter') + '</div>';
+    }
+    h += '<div class="sw-flow-yes">' + esc(d.ja) + '</div>';
+    if (d.hinweis) h += '<p class="klein" style="margin-top:10px">' + esc(d.hinweis) + '</p>';
+    return h + '</div>';
+  }
+
+  function saeulen(d) {
+    var cols = d.saeulen.map(function (s) {
+      return '<div class="sw-temple-col"><b>' + esc(s.t) + '</b><em>' + esc(s.f) + '</em><span class="klein">Grenzen:</span><ul>' +
+        s.grenzen.map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ul></div>';
+    }).join('');
+    return '<div class="sw-temple"><div class="sw-temple-roof">' + esc(d.dach) + '</div><div class="sw-temple-cols">' + cols +
+      '</div><div class="sw-temple-base">' + esc(d.fundament) + '</div></div>';
+  }
+
+  function pyramide(d) {
+    var n = d.stufen.length, h = '<div class="sw-pyr">';
+    for (var i = 0; i < n; i++) {
+      var w = 42 + Math.round((58 * i) / (n - 1));
+      h += '<div style="width:' + w + '%"><b>' + (i + 1) + '</b>' + esc(d.stufen[i]) + '</div>';
+    }
+    return h + '</div>' + (d.pfeil ? '<div class="sw-pyr-note">▲ Rang höher · ' + esc(d.pfeil) + '</div>' : '');
+  }
+
+  var RENDER = { mindmap: mindmap, baum: baum, flow: flow, saeulen: saeulen, pyramide: pyramide };
+
+  SW.figures = {
+    render: function (art, daten) {
+      if (!RENDER[art]) throw new Error('Unbekannte Abbildung: ' + art);
+      return RENDER[art](daten);
+    }
+  };
+})(this);
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – animierte Erklärsequenzen (SVG, Szenen mit Untertiteln, ohne Ton). */
+(function (root) {
+  'use strict';
+  var SW = root.SW = root.SW || {};
+  var U = SW.util, esc = U.esc;
+  var SVGNS = 'http://www.w3.org/2000/svg';
+
+  /* Element: {id, x, y, w, h, label}  (mit w/h: Kasten mit Text, sonst nur Text)
+     Szene:   {show:[ids], hide:[ids], hi:[ids], ok:[ids], dim:[ids], stamp:[ids], cap:'Untertitel'}
+     Zustände bauen sich Szene für Szene auf; hi/ok/dim/stamp gelten nur in ihrer Szene. */
+  function stateAt(def, idx) {
+    var vis = {}, i, j, s;
+    for (i = 0; i <= idx; i++) {
+      s = def.szenen[i];
+      for (j = 0; s.show && j < s.show.length; j++) vis[s.show[j]] = true;
+      for (j = 0; s.hide && j < s.hide.length; j++) delete vis[s.hide[j]];
+    }
+    return vis;
+  }
+
+  function mount(container, def, titel) {
+    var idx = 0, timer = null, playing = false;
+    var box = U.el('div', 'sw-card sw-anim');
+    box.innerHTML = '<div class="sw-figtitle">' + esc(titel) + '</div>';
+    var svg = document.createElementNS(SVGNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + def.w + ' ' + def.h);
+    svg.setAttribute('class', 'sw-anim-stage');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', titel);
+    var nodes = {};
+    for (var i = 0; i < def.elemente.length; i++) {
+      var e = def.elemente[i], g = document.createElementNS(SVGNS, 'g');
+      g.setAttribute('class', 'el');
+      if (e.w) {
+        var r = document.createElementNS(SVGNS, 'rect');
+        r.setAttribute('x', e.x); r.setAttribute('y', e.y); r.setAttribute('width', e.w); r.setAttribute('height', e.h); r.setAttribute('rx', 8);
+        g.appendChild(r);
+      }
+      var t = document.createElementNS(SVGNS, 'text');
+      t.setAttribute('x', e.w ? e.x + e.w / 2 : e.x);
+      t.setAttribute('y', e.w ? e.y + e.h / 2 : e.y);
+      if (e.size) t.setAttribute('style', 'font-size:' + e.size + 'px');
+      t.textContent = e.label;
+      g.appendChild(t);
+      svg.appendChild(g);
+      nodes[e.id] = g;
+    }
+    box.appendChild(svg);
+    var cap = U.el('p', 'sw-anim-cap');
+    cap.setAttribute('aria-live', 'polite');
+    box.appendChild(cap);
+    var ctrl = U.el('div', 'sw-anim-ctrl sw-noprint',
+      '<button type="button" class="sw-iconbtn" data-a="prev" aria-label="Zurück">⏮</button>' +
+      '<button type="button" class="sw-btn" data-a="play">▶ Abspielen</button>' +
+      '<button type="button" class="sw-iconbtn" data-a="next" aria-label="Weiter">⏭</button><div class="sw-dots"></div>');
+    box.appendChild(ctrl);
+    var dots = ctrl.querySelector('.sw-dots'), playBtn = ctrl.querySelector('[data-a="play"]');
+    for (i = 0; i < def.szenen.length; i++) dots.appendChild(document.createElement('i'));
+
+    function draw() {
+      var vis = stateAt(def, idx), s = def.szenen[idx], id;
+      for (id in nodes) {
+        if (!Object.prototype.hasOwnProperty.call(nodes, id)) continue;
+        var n = nodes[id];
+        U.setClass(n, 'on', !!vis[id]);
+        U.setClass(n, 'hi', !!(s.hi && s.hi.indexOf(id) > -1));
+        U.setClass(n, 'ok', !!(s.ok && s.ok.indexOf(id) > -1));
+        U.setClass(n, 'dim', !!(s.dim && s.dim.indexOf(id) > -1));
+        U.setClass(n, 'stamp', !!(s.stamp && s.stamp.indexOf(id) > -1));
+      }
+      cap.textContent = (idx + 1) + '/' + def.szenen.length + ' · ' + s.cap;
+      var ds = U.qsa(dots, 'i');
+      for (var k = 0; k < ds.length; k++) U.setClass(ds[k], 'on', k <= idx);
+    }
+    function stop() { playing = false; if (timer) clearInterval(timer); timer = null; playBtn.textContent = '▶ Abspielen'; }
+    function go(d) { idx = Math.max(0, Math.min(def.szenen.length - 1, idx + d)); draw(); }
+    U.on(ctrl, 'click', function (ev) {
+      var a = ev.target.getAttribute('data-a');
+      if (a === 'prev') { stop(); go(-1); }
+      if (a === 'next') { stop(); go(1); }
+      if (a === 'play') {
+        if (playing) { stop(); return; }
+        if (idx === def.szenen.length - 1) { idx = 0; draw(); }
+        playing = true; playBtn.textContent = '⏸ Pause';
+        timer = setInterval(function () { if (idx >= def.szenen.length - 1) stop(); else go(1); }, def.ms || 5500);
+      }
+    });
+    draw();
+    container.appendChild(box);
+    return { go: go, stop: stop };
+  }
+
+  SW.anim = { mount: mount, stateAt: stateAt, defs: SW.anim ? SW.anim.defs : {} };
+})(this);
+
+</script>
+<script>
+/* SwR12 Ermittlungsakten – Oberfläche einer Akte (ES5, iOS-Safari-sicher, ohne Drag-and-Drop). */
+(function (root) {
+  'use strict';
+  var SW = root.SW = root.SW || {};
+  var U = SW.util, esc = U.esc, terms = U.terms;
+  var HILFE_KLASSE = ['g', 'y', 'r'], HILFE_NAME = ['Tipp', 'Fachbegriffe erklärt', 'Weg zur Lösung'];
+
+  function mount(rootEl, A, store) {
+    var app = { A: A, store: store, root: rootEl, listeners: [] };
+    SW.app = app;
+    var taskIds = [];
+    A.kapitel.forEach(function (k) { k.bloecke.forEach(function (b) { if (b.t === 'task') taskIds.push(b.id); }); });
+    app.taskIds = taskIds;
+
+    try { var th = store.get('theme'); if (th) document.documentElement.setAttribute('data-theme', th); } catch (e) { /* egal */ }
+
+    /* ---------- Zustand ---------- */
+    function allTasks() { return store.get('tasks') || {}; }
+    function getT(id) {
+      var t = allTasks()[id];
+      return t || { p: 0, max: SW.scoring.evaluate(A.tasks[id], SW.scoring.solutionOf(A.tasks[id])).max, err: [], tries: 0, hints: [0, 0, 0], answer: null, done: false };
+    }
+    function putT(id, t) { var all = allTasks(); all[id] = t; store.set('tasks', all); changed(); }
+    function changed() { for (var i = 0; i < app.listeners.length; i++) app.listeners[i](); }
+    app.onChange = function (fn) { app.listeners.push(fn); };
+    app.getT = getT;
+
+    function stats() {
+      var p = 0, max = 0, done = 0, tried = 0;
+      for (var i = 0; i < taskIds.length; i++) {
+        var t = getT(taskIds[i]);
+        max += t.max;
+        if (t.tries > 0) { p += t.p; tried++; }
+        if (t.done) done++;
+      }
+      return { p: p, max: max, done: done, tried: tried, total: taskIds.length };
+    }
+    app.stats = stats;
+
+    /* ---------- Gerüst ---------- */
+    var warn = store.available ? '' : '<div class="sw-warn"><strong>Achtung:</strong> Dein Browser erlaubt hier keine Speicherung. Dein Fortschritt wird nicht gespeichert – arbeite die Akte in einem Zug durch und speichere am Ende unbedingt deine Ergebnis-Karte.</div>';
+
+    rootEl.innerHTML =
+      '<header class="sw-top"><div class="sw-top-in">' +
+      '<div class="sw-top-title">AKTE ' + A.nr + ' · ' + esc(A.titel) + ' <small>· SwR 12</small></div>' +
+      '<div class="sw-progress" id="sw-fortschritt"></div>' +
+      '<button type="button" class="sw-iconbtn" data-act="merkzettel" aria-label="Merkzettel">📎 <span class="klein">Merkzettel</span></button>' +
+      '<button type="button" class="sw-iconbtn" data-act="menu" aria-label="Einstellungen">☰</button>' +
+      '</div><div class="sw-bar"><i id="sw-bar"></i></div></header>' +
+      '<main class="sw-wrap" id="sw-main"></main>';
+    var main = rootEl.querySelector('#sw-main');
+
+    function updateProgress() {
+      var s = stats();
+      rootEl.querySelector('#sw-fortschritt').textContent = s.done + '/' + s.total + ' Spuren · ' + s.p + '/' + s.max + ' P.';
+      rootEl.querySelector('#sw-bar').style.width = Math.round((100 * s.done) / s.total) + '%';
+    }
+    app.onChange(updateProgress);
+
+    /* ---------- Aktendeckel ---------- */
+    function cover() {
+      var prof = store.get('profil') || {};
+      main.innerHTML = '<section class="sw-cover">' +
+        '<span class="sw-stamp">Vertraulich · Akte ' + A.nr + '</span>' +
+        '<p class="klein mono" style="margin-top:14px">' + esc(A.lernbereich) + '</p>' +
+        '<h1>' + esc(A.titel) + '</h1><p>' + esc(A.untertitel) + '</p>' + warn +
+        '<label for="sw-name">Dein Name (so erscheint er auf deiner Ergebnis-Karte)</label><input id="sw-name" autocomplete="name" value="' + esc(prof.name || '') + '">' +
+        '<label for="sw-klasse">Klasse</label><input id="sw-klasse" value="' + esc(prof.klasse || '') + '">' +
+        '<p class="klein" style="margin-top:12px">Dein Fortschritt bleibt nur in diesem Browser auf diesem Gerät. Niemand außer dir sieht ihn, bis du deine Ergebnis-Karte verschickst.</p>' +
+        '<button type="button" class="sw-btn" id="sw-start">Akte öffnen →</button> <span class="klein" id="sw-start-msg"></span>' +
+        '<p class="klein" style="margin-top:16px">' + esc(A.fiktiv) + '</p></section>';
+      U.on(main.querySelector('#sw-start'), 'click', function () {
+        var name = main.querySelector('#sw-name').value.replace(/^\s+|\s+$/g, '');
+        var klasse = main.querySelector('#sw-klasse').value.replace(/^\s+|\s+$/g, '');
+        if (!name) { main.querySelector('#sw-start-msg').textContent = 'Bitte zuerst deinen Namen eintragen.'; return; }
+        store.set('profil', { name: name, klasse: klasse });
+        akte();
+      });
+    }
+
+    /* ---------- Akte ---------- */
+    var kapEls = [];
+    function akte() {
+      var html = warn + '<nav class="sw-toc" id="sw-toc" aria-label="Kapitel"></nav>';
+      main.innerHTML = html;
+      kapEls = [];
+      for (var i = 0; i < A.kapitel.length; i++) {
+        var k = A.kapitel[i], sec = U.el('section', 'sw-kapitel sw-hidden');
+        sec.setAttribute('data-kap', k.id);
+        sec.innerHTML = '<div class="sw-kap-head"><div class="sw-kap-nr">' + esc(k.nr) + '</div><h2>' + esc(k.titel) + '</h2></div>';
+        for (var j = 0; j < k.bloecke.length; j++) sec.appendChild(block(k.bloecke[j]));
+        var nav = U.el('div', 'sw-nav',
+          (i > 0 ? '<button type="button" class="sw-btn sek" data-act="kap" data-i="' + (i - 1) + '">← ' + esc(A.kapitel[i - 1].titel) + '</button>' : '<span></span>') +
+          (i < A.kapitel.length - 1 ? '<button type="button" class="sw-btn" data-act="kap" data-i="' + (i + 1) + '">' + esc(A.kapitel[i + 1].titel) + ' →</button>' : ''));
+        sec.appendChild(nav);
+        main.appendChild(sec);
+        kapEls.push(sec);
+      }
+      showKap(Math.min(store.get('kap') || 0, A.kapitel.length - 1), true);
+      updateProgress();
+    }
+
+    function kapFertig(k) {
+      var any = false;
+      for (var j = 0; j < k.bloecke.length; j++) if (k.bloecke[j].t === 'task') { any = true; if (!getT(k.bloecke[j].id).done) return false; }
+      return any || (store.get('besucht') || []).indexOf(k.id) > -1;
+    }
+
+    function drawToc(cur) {
+      var toc = main.querySelector('#sw-toc');
+      if (!toc) return;
+      var h = '';
+      for (var i = 0; i < A.kapitel.length; i++) {
+        var k = A.kapitel[i];
+        h += '<button type="button" data-act="kap" data-i="' + i + '" class="' + (i === cur ? 'akt ' : '') + (kapFertig(k) ? 'fertig' : '') + '">' + esc(k.nr) + '</button>';
+      }
+      toc.innerHTML = h;
+    }
+
+    var curKap = 0;
+    function showKap(i, noScroll) {
+      curKap = i;
+      for (var j = 0; j < kapEls.length; j++) U.setClass(kapEls[j], 'sw-hidden', j !== i);
+      store.set('kap', i);
+      var b = store.get('besucht') || [];
+      if (b.indexOf(A.kapitel[i].id) === -1) { b.push(A.kapitel[i].id); store.set('besucht', b); }
+      drawToc(i);
+      if (!noScroll && root.scrollTo) { try { root.scrollTo(0, 0); } catch (e) { /* jsdom */ } }
+    }
+    app.onChange(function () { drawToc(curKap); });
+    app.showKap = showKap;
+
+    /* ---------- Blöcke ---------- */
+    function block(b) {
+      var w = U.el('div', 'sw-block');
+      w.setAttribute('data-block', b.t);
+      switch (b.t) {
+        case 'text': w.innerHTML = terms(b.html); break;
+        case 'hinweis': w.innerHTML = '<div class="sw-hinweis">' + terms(b.html) + '</div>'; break;
+        case 'beweis':
+          w.innerHTML = '<div class="sw-beweis"><span class="sw-tag">' + esc(A.fall.nr) + '</span><div class="sw-mailhead">Von: ' + esc(A.fall.von) + '<br>An: ' + esc(A.fall.an) +
+            '<br>Betreff: ' + esc(A.fall.betreff) + '</div><p>' + esc(A.fall.text) + '</p><p>' + esc(A.fall.gruss) + '</p></div><p style="margin-top:14px"><strong>' + esc(A.fall.auftrag) + '</strong></p>';
+          break;
+        case 'beweis2': w.innerHTML = '<div class="sw-beweis"><span class="sw-tag">' + esc(b.titel) + '</span>' + terms(b.html) + '</div>'; break;
+        case 'fragen':
+          w.innerHTML = '<h3>Offene Ermittlungsfragen</h3><ul class="sw-fragen">' + A.fragen.map(function (f) { return '<li><b>' + esc(f.k) + '</b><span>' + esc(f.t) + '</span></li>'; }).join('') + '</ul>';
+          break;
+        case 'figur': w.innerHTML = '<div class="sw-card"><div class="sw-figtitle">' + esc(b.titel) + '</div>' + SW.figures.render(b.art, b.daten) + '</div>'; break;
+        case 'animation': SW.anim.mount(w, SW.anim.defs[b.daten], b.titel); break;
+        case 'podcast': podcast(w); break;
+        case 'task': w.appendChild(task(b.id)); break;
+        case 'presse': presse(w); break;
+        case 'diskussion': diskussion(w); break;
+        case 'aufloesung': aufloesung(w); break;
+        case 'finale':
+          if (SW.finale) SW.finale.mount(w, A, store, app); else w.innerHTML = '<p>Das Schlussplädoyer wird vorbereitet.</p>';
+          break;
+        default: throw new Error('Unbekannter Block: ' + b.t);
+      }
+      return w;
+    }
+
+    function podcast(w) {
+      var p = A.podcast;
+      w.innerHTML = '<div class="sw-card"><div class="sw-podcast"><div class="sw-mic" aria-hidden="true">🎙</div><div><div class="sw-figtitle" style="margin:0">Podcast zur Akte</div><strong>' + esc(p.titel) + '</strong></div></div>' +
+        '<audio controls preload="none" src="' + esc(p.src) + '"></audio><p class="klein sw-pod-msg">' + esc(p.hinweis) + '</p>' +
+        (p.transkript ? '<details><summary>Transkript lesen</summary>' + p.transkript + '</details>' : '') + '</div>';
+      var audio = w.querySelector('audio');
+      U.on(audio, 'error', function () {
+        audio.className = 'sw-hidden';
+        w.querySelector('.sw-pod-msg').textContent = 'Diese Folge erscheint in Kürze. ' + (p.transkript ? 'Bis dahin könnt ihr das Transkript lesen.' : '');
+      });
+    }
+
+    function presse(w) {
+      w.innerHTML = '<div class="sw-presse">' + A.presse.map(function (n) {
+        return '<article class="sw-news"><div class="q">' + esc(n.quelle) + ' · ' + esc(n.datum) + '</div><h3>' + esc(n.titel) + '</h3>' +
+          '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">Zum Artikel</a><div class="bezug"><strong>Bezug zur Akte:</strong> ' + esc(n.bezug) + '</div></article>';
+      }).join('') + '</div><p class="klein" style="margin-top:10px">Stand der Presseschau: ' + esc(A.presseStand) + '. Es werden nur Überschriften verlinkt; der Artikel öffnet sich auf der Seite des Mediums.</p>';
+    }
+
+    function diskussion(w) {
+      var notes = store.get('notizen') || {};
+      w.innerHTML = '<ol class="sw-diskussion">' + A.diskussion.map(function (q, i) {
+        return '<li><div>' + esc(q) + '</div><textarea data-note="' + i + '" placeholder="Eure stärksten Argumente (nur für euch, wird nicht verschickt)">' + esc(notes[i] || '') + '</textarea></li>';
+      }).join('') + '</ol>';
+      U.on(w, 'input', function (e) {
+        var i = e.target.getAttribute('data-note');
+        if (i === null) return;
+        var n = store.get('notizen') || {}; n[i] = e.target.value; store.set('notizen', n);
+      });
+    }
+
+    function aufloesung(w) {
+      var offen = false;
+      function draw() {
+        var missing = 0;
+        for (var i = 0; i < taskIds.length; i++) if (getT(taskIds[i]).tries === 0) missing++;
+        if (missing > 0) {
+          w.innerHTML = '<div class="sw-card"><p><span class="sw-stamp">gesperrt</span></p><p>Die Auflösung ist noch gesperrt: Es sind noch <strong>' + missing + '</strong> Ermittlungsschritte offen. Prüft zuerst jeden Schritt mindestens einmal – sonst wäre das Ermitteln ja zu einfach.</p></div>';
+          return;
+        }
+        if (!offen) {
+          w.innerHTML = '<div class="sw-card"><p>Alle Spuren sind gesichert. Bereit für die Auflösung?</p><button type="button" class="sw-btn" data-act="aufloesen">Auflösung öffnen</button></div>';
+          return;
+        }
+        w.innerHTML = '<div class="sw-card"><h3>Die Antworten auf die Ermittlungsfragen</h3><ul class="sw-fragen">' +
+          A.aufloesung.antworten.map(function (a) { return '<li><b>' + esc(a.k) + '</b><span>' + a.t + '</span></li>'; }).join('') +
+          '</ul></div><div class="sw-beweis" style="margin-top:18px"><span class="sw-tag">Antwort der Personalabteilung</span><p>' + esc(A.aufloesung.mail) + '</p></div>';
+      }
+      app.aufloesen = function () { offen = true; draw(); };
+      app.onChange(draw);
+      draw();
+    }
+
+    /* ---------- Aufgaben ---------- */
+    function selectHtml(key, options, value) {
+      var h = '<select data-key="' + esc(key) + '"><option value="">– wählen –</option>';
+      for (var i = 0; i < options.length; i++) {
+        var o = options[i], v = typeof o === 'object' ? o.id : o, l = typeof o === 'object' ? o.label : o;
+        h += '<option value="' + esc(v) + '"' + (String(value) === String(v) ? ' selected' : '') + '>' + esc(l) + '</option>';
+      }
+      return h + '</select>';
+    }
+
+    function fieldHtml(key, f, value, col) {
+      var inner = f.kind === 'number'
+        ? '<input class="sw-num" type="text" inputmode="numeric" data-key="' + esc(key) + '" value="' + esc(value === undefined ? '' : value) + '" aria-label="Zahl">'
+        : selectHtml(key, f.options, value);
+      return '<td data-col="' + esc(col) + '">' + inner + '</td>';
+    }
+
+    function inputsHtml(id, tk, ans) {
+      ans = ans || {};
+      switch (tk.type) {
+        case 'assign':
+          return '<div class="sw-assign">' + tk.items.map(function (it) {
+            return '<div class="sw-row"><div>' + terms(it.label) + '</div>' + selectHtml(it.id, tk.targets, ans[it.id]) + '</div>';
+          }).join('') + '</div>';
+        case 'table':
+          var h = '<table class="sw-table"><thead><tr>' + tk.cols.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>';
+          for (var r = 0; r < tk.rows.length; r++) {
+            var row = tk.rows[r], ci = 1;
+            h += '<tr><td>' + terms(row.label) + '</td>';
+            if (row.info) { h += '<td data-col="' + esc(tk.cols[1]) + '"><span class="sw-info">' + esc(row.info) + '</span></td>'; ci = 2; }
+            for (var c = 0; c < row.cells.length; c++) h += fieldHtml(row.cells[c], tk.fields[row.cells[c]], ans[row.cells[c]], tk.cols[ci + c] || '');
+            for (c = ci + row.cells.length; c < tk.cols.length; c++) h += '<td></td>';
+            h += '</tr>';
+          }
+          return h + '</tbody></table>';
+        case 'cloze':
+          return '<p class="sw-cloze">' + esc(tk.text).replace(/\{\{(\w+)\}\}/g, function (m, g) { return selectHtml(g, tk.gaps[g], ans[g]); }) + '</p>';
+        case 'choice':
+          return '<div class="sw-choices">' + tk.options.map(function (o, i) {
+            return '<button type="button" class="sw-choice' + (ans === i ? ' sel' : '') + '" data-act="choose" data-i="' + i + '">' + terms(o) + '</button>';
+          }).join('') + '</div>';
+        case 'order':
+          var list = ans && ans.length ? ans : tk.start;
+          return '<ol class="sw-order">' + list.map(function (oid) {
+            var it = tk.items[oid];
+            return '<li data-id="' + esc(oid) + '"><span>' + esc(it) + '</span><button type="button" class="sw-iconbtn" data-act="up" aria-label="nach oben">↑</button><button type="button" class="sw-iconbtn" data-act="down" aria-label="nach unten">↓</button></li>';
+          }).join('') + '</ol>';
+        default: throw new Error('Unbekannter Aufgabentyp ' + tk.type);
+      }
+    }
+
+    function collect(box, tk) {
+      if (tk.type === 'choice') { var s = box.getAttribute('data-sel'); return s === null || s === '' ? null : Number(s); }
+      if (tk.type === 'order') return U.qsa(box, '.sw-order li').map(function (li) { return li.getAttribute('data-id'); });
+      var a = {};
+      U.qsa(box, '[data-key]').forEach(function (n) { a[n.getAttribute('data-key')] = n.value; });
+      return a;
+    }
+
+    function task(id) {
+      var tk = A.tasks[id], box = U.el('div', 'sw-card sw-task');
+      box.setAttribute('data-task', id);
+
+      function render() {
+        var t = getT(id);
+        box.className = 'sw-card sw-task' + (t.done ? (t.p === t.max ? ' ok' : ' teil') : '');
+        if (tk.type === 'choice') box.setAttribute('data-sel', t.answer === null || t.answer === undefined ? '' : t.answer);
+        var hilfen = '';
+        for (var i = 0; i < 3; i++) {
+          var open = t.hints[i] === 1, enabled = i === 0 || t.hints[i - 1] === 1;
+          hilfen += '<button type="button" class="sw-hilfe-btn ' + HILFE_KLASSE[i] + '" data-act="hilfe" data-i="' + i + '"' + (enabled && !open ? '' : ' disabled') + '>' +
+            (open ? '✓ ' : '') + HILFE_NAME[i] + '</button>';
+        }
+        var offeneHilfen = '';
+        for (i = 0; i < 3; i++) if (t.hints[i] === 1) offeneHilfen += '<div class="sw-hilfe ' + HILFE_KLASSE[i] + '"><strong>' + HILFE_NAME[i] + ':</strong> ' + terms(tk.hilfen[i]) + '</div>';
+        box.innerHTML = '<div class="sw-task-head"><h3>' + esc(tk.titel) + '</h3><span class="sw-pts">' + (t.tries ? 'Wertung: ' + t.p + '/' + t.max + ' P.' : t.max + ' P.') + '</span></div>' +
+          '<p>' + terms(tk.prompt) + '</p>' + inputsHtml(id, tk, t.answer) +
+          '<div class="sw-actions"><button type="button" class="sw-btn sw-pruefen" data-act="pruefen"' + (t.done ? ' disabled' : '') + '>' + (t.tries === 1 && !t.done ? 'Zweiter Versuch: prüfen' : 'Prüfen') + '</button>' +
+          '<span class="klein">' + (t.done ? 'Abgeschlossen' : (t.tries === 1 ? 'Gewertet ist schon der erste Versuch.' : 'Zwei Versuche – gewertet wird der erste.')) + '</span></div>' +
+          '<div class="sw-hilfen sw-noprint" aria-label="Hilfen">' + hilfen + '</div>' + offeneHilfen + feedback(t);
+        if (t.done) U.qsa(box, 'select, input, .sw-choice, .sw-order button').forEach(function (n) { n.disabled = true; });
+        if (t.tries > 0 && t.last) mark(t.last.detail);
+      }
+
+      function feedback(t) {
+        if (!t.tries) return '';
+        var last = t.last || {};
+        if (last.correct) return '<div class="sw-feedback ok">Volltreffer – Spur gesichert! ' + (t.tries === 1 ? 'Gewertet: ' + t.p + '/' + t.max + ' Punkte.' : 'Gewertet bleibt der erste Versuch: ' + t.p + '/' + t.max + ' Punkte.') + '</div>';
+        if (!t.done) return '<div class="sw-feedback teil">' + last.p + ' von ' + last.max + ' Punkten. ' + (hasDetail(last.detail) ? 'Rot markierte Felder stimmen noch nicht. ' : 'Das stimmt noch nicht ganz. ') + 'Ihr habt einen zweiten Versuch – überprüft eure Lösung, nutzt bei Bedarf die Hilfen.</div>';
+        return '<div class="sw-feedback teil">Auch der zweite Versuch passt noch nicht ganz. Die richtige Lösung ist jetzt eingetragen – schaut sie euch genau an. Gewertet: ' + t.p + '/' + t.max + ' Punkte.</div>';
+      }
+
+      function hasDetail(d) { for (var k in d) if (Object.prototype.hasOwnProperty.call(d, k)) return true; return false; }
+
+      function mark(detail) {
+        if (!detail) return;
+        U.qsa(box, '[data-key]').forEach(function (n) {
+          var k = n.getAttribute('data-key');
+          if (!(k in detail)) return;
+          U.setClass(n, 'sw-field-ok', detail[k] === true);
+          U.setClass(n, 'sw-field-bad', detail[k] === false);
+        });
+      }
+
+      U.delegate(box, 'click', {
+        pruefen: function () {
+          var t = getT(id), ans = collect(box, tk), r = SW.scoring.evaluate(tk, ans);
+          t.tries += 1;
+          if (t.tries === 1) { t.p = r.p; t.max = r.max; t.err = r.err; t.first = ans; }
+          t.done = r.correct || t.tries >= 2;
+          t.answer = (t.done && !r.correct) ? SW.scoring.solutionOf(tk) : ans;
+          t.last = { p: r.p, max: r.max, correct: r.correct, detail: (t.done && !r.correct) ? {} : r.detail };
+          putT(id, t);
+          render();
+        },
+        hilfe: function (n) {
+          var t = getT(id), i = Number(n.getAttribute('data-i'));
+          if (i > 0 && t.hints[i - 1] !== 1) return;
+          var keep = t.tries > 0 ? null : collect(box, tk);
+          t.hints[i] = 1;
+          if (keep !== null && t.tries === 0) t.answer = keep;
+          putT(id, t);
+          render();
+        },
+        choose: function (n) {
+          if (getT(id).done) return;
+          box.setAttribute('data-sel', n.getAttribute('data-i'));
+          U.qsa(box, '.sw-choice').forEach(function (c) { U.setClass(c, 'sel', c === n); });
+        },
+        up: function (n) { var li = n.parentNode; if (li.previousSibling) li.parentNode.insertBefore(li, li.previousSibling); },
+        down: function (n) { var li = n.parentNode; if (li.nextSibling) li.parentNode.insertBefore(li.nextSibling, li); }
+      });
+      render();
+      return box;
+    }
+
+    /* ---------- Glossar, Merkzettel, Menü ---------- */
+    function glossarPop(term) {
+      var old = document.getElementById('sw-glossar-pop');
+      if (old) old.parentNode.removeChild(old);
+      var gemerkt = (store.get('merkzettel') || []).indexOf(term) > -1;
+      var pop = U.el('div', 'sw-pop');
+      pop.id = 'sw-glossar-pop';
+      pop.setAttribute('role', 'dialog');
+      pop.innerHTML = '<h3>' + esc(term) + '</h3><p>' + esc(A.glossar[term] || '') + '</p><div class="sw-actions">' +
+        '<button type="button" class="sw-btn sw-merken" data-act="merken" data-term="' + esc(term) + '"' + (gemerkt ? ' disabled' : '') + '>' + (gemerkt ? '★ Auf dem Merkzettel' : '☆ Auf den Merkzettel') + '</button>' +
+        '<button type="button" class="sw-btn sek" data-act="popzu">Schließen</button></div>';
+      document.body.appendChild(pop);
+    }
+
+    function merkzettel() {
+      var m = store.get('merkzettel') || [], list = [], k;
+      for (k in A.glossar) if (Object.prototype.hasOwnProperty.call(A.glossar, k)) list.push(k);
+      list.sort(function (a, b) { return (m.indexOf(b) > -1) - (m.indexOf(a) > -1) || a.localeCompare(b, 'de'); });
+      panel('<h2>Merkzettel Fachbegriffe</h2><p class="klein">★ = von dir gemerkt. Tippe im Text auf unterstrichene Begriffe, um sie zu merken.</p>' +
+        list.map(function (t) { return '<div class="sw-gl-item' + (m.indexOf(t) > -1 ? ' gemerkt' : '') + '"><b>' + esc(t) + '</b><br>' + esc(A.glossar[t]) + '</div>'; }).join('') +
+        '<div class="sw-actions"><button type="button" class="sw-btn" data-act="drucken">Drucken / PDF</button><button type="button" class="sw-btn sek" data-act="panelzu">Schließen</button></div>');
+    }
+
+    function menu() {
+      var prof = store.get('profil') || {};
+      panel('<h2>Einstellungen</h2><p>Angemeldet als <strong>' + esc(prof.name || '–') + '</strong> ' + esc(prof.klasse || '') + '</p>' +
+        '<div class="sw-actions"><button type="button" class="sw-btn sek" data-act="profil">Name ändern</button><button type="button" class="sw-btn sek" data-act="theme">Hell/Dunkel wechseln</button></div>' +
+        '<h3 style="margin-top:20px">Gerät wechseln</h3><p class="klein">Sichere deinen Stand als Datei und lade ihn auf einem anderen Gerät wieder.</p>' +
+        '<div class="sw-actions"><button type="button" class="sw-btn sek" data-act="export">Stand sichern</button><label class="sw-btn sek">Stand laden<input type="file" accept="application/json,.json" id="sw-import" class="sw-hidden"></label></div><p class="klein" id="sw-import-msg"></p>' +
+        '<h3 style="margin-top:20px">Neu anfangen</h3><button type="button" class="sw-btn sek" data-act="reset">Alles löschen</button>' +
+        '<div class="sw-actions"><button type="button" class="sw-btn" data-act="panelzu">Schließen</button></div>');
+      var inp = document.getElementById('sw-import');
+      U.on(inp, 'change', function () {
+        var f = inp.files && inp.files[0];
+        if (!f) return;
+        var rd = new FileReader();
+        rd.onload = function () {
+          var ok = store.importJSON(String(rd.result));
+          document.getElementById('sw-import-msg').textContent = ok ? 'Stand geladen.' : 'Diese Datei passt nicht zu dieser Akte.';
+          if (ok) { closePanel(); akte(); }
+        };
+        rd.readAsText(f);
+      });
+    }
+
+    function panel(html) {
+      closePanel();
+      var p = U.el('div', 'sw-panel');
+      p.id = 'sw-panel';
+      p.innerHTML = '<div class="sw-panel-in" role="dialog">' + html + '</div>';
+      document.body.appendChild(p);
+      U.on(p, 'click', function (e) { if (e.target === p) closePanel(); });
+    }
+    function closePanel() { var p = document.getElementById('sw-panel'); if (p) p.parentNode.removeChild(p); }
+
+    function download(name, mime, data) {
+      var blob = new Blob([data], { type: mime }), a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.parentNode.removeChild(a); }, 1500);
+    }
+    app.download = download;
+
+    U.delegate(document.body, 'click', {
+      kap: function (n) { showKap(Number(n.getAttribute('data-i'))); },
+      merkzettel: merkzettel,
+      menu: menu,
+      panelzu: closePanel,
+      popzu: function () { var p = document.getElementById('sw-glossar-pop'); if (p) p.parentNode.removeChild(p); },
+      aufloesen: function () { if (app.aufloesen) app.aufloesen(); },
+      merken: function (n) {
+        var t = n.getAttribute('data-term'), m = store.get('merkzettel') || [];
+        if (m.indexOf(t) === -1) { m.push(t); store.set('merkzettel', m); }
+        n.disabled = true; n.textContent = '★ Auf dem Merkzettel';
+      },
+      drucken: function () {
+        document.body.setAttribute('data-print', 'merkzettel');
+        U.on(root, 'afterprint', function () { document.body.removeAttribute('data-print'); });
+        root.print();
+      },
+      theme: function () {
+        var cur = document.documentElement.getAttribute('data-theme');
+        var dark = cur ? cur === 'dark' : (root.matchMedia && root.matchMedia('(prefers-color-scheme: dark)').matches);
+        var next = dark ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        store.set('theme', next);
+      },
+      profil: function () { closePanel(); cover(); },
+      export: function () { download('akte' + A.nr + '-stand.json', 'application/json', store.exportJSON()); },
+      reset: function () {
+        if (root.confirm && !root.confirm('Wirklich alles löschen? Dein Fortschritt in dieser Akte geht verloren.')) return;
+        store.clear(); closePanel(); cover();
+      }
+    });
+    U.on(rootEl, 'click', function (e) {
+      var n = e.target;
+      while (n && n !== rootEl && !(n.getAttribute && n.getAttribute('data-term') && U.hasClass(n, 'sw-term'))) n = n.parentNode;
+      if (n && n !== rootEl) glossarPop(n.getAttribute('data-term'));
+    });
+
+    if (store.get('profil')) akte(); else cover();
+    updateProgress();
+    return app;
+  }
+
+  SW.ui = { mount: mount };
+})(this);
+
+</script>
+<script>
+/* Akte 1 · Der Fall Selin Aydin – Inhalte (Stunde 1, LB 2).
+   Grundlage: Info-Arbeitsblatt, Übungen und Lösungen der Lehrkraft zu Stunde 1.
+   Alle Namen und Unternehmen sind frei erfunden. Markup: [[Begriff]] oder [[Begriff|Anzeigetext]] öffnet das Glossar. */
+(function (root) {
+  'use strict';
+  root.SW = root.SW || {};
+
+  var AUFGABEN_PA = [
+    { id: 'bedarf', label: 'Ermittlung des Personalbedarfs' },
+    { id: 'beschaffung', label: 'Beschaffung und Einsatz von Mitarbeitern' },
+    { id: 'verwaltung', label: 'Personalverwaltung und Personalstatistik' },
+    { id: 'entwicklung', label: 'Personalentwicklung' },
+    { id: 'beendigung', label: 'Beendigung von Arbeitsverhältnissen' },
+    { id: 'motivation', label: 'Motivation durch Anreizsysteme' },
+    { id: 'entgelt', label: 'Entgeltermittlung' },
+    { id: 'beurteilung', label: 'Objektive Personalbeurteilung' }
+  ];
+
+  root.SW.AKTE = {
+    id: 'lb2-a1',
+    ns: 'swr12.lb2.akte1.v1',
+    nr: 1,
+    lernbereich: 'LB 2 · Für ein soziales Unternehmen Personal einstellen, führen und Arbeitsverträge beenden',
+    stunde: 'Aufgaben der Personalabteilung und Arbeitsrecht',
+    titel: 'Der Fall Selin Aydin',
+    untertitel: '20, 24 oder 30 Tage? Eine Bewerberin stolpert über ihren Vertrag – und die Personalabteilung muss ermitteln.',
+    fiktiv: 'Kita Kraterkrümel, Träger Rieser Lebenshilfe e. V., Nördlingen – alle Namen und Unternehmen sind frei erfunden.',
+
+    fall: {
+      nr: 'Beweisstück 1',
+      von: 'Selin Aydin',
+      an: 'Petra Wachter (Personalreferentin)',
+      betreff: 'Mein Vertragsentwurf – Kinderpflegerin im Kraterkrümel',
+      text: 'Hallo Frau Wachter, letzte Woche war ich bei Ihnen zum Vorstellungsgespräch. Wie besprochen würde ich sehr gern ab dem 1. Februar 2027 im Kraterkrümel anfangen. Den Vertragsentwurf habe ich mir in Ruhe durchgelesen und bin dabei über einige Ungereimtheiten gestolpert – vor allem beim Urlaub: Im Vertrag stehen 20 Arbeitstage, im Haustarifvertrag habe ich 30 Tage gelesen und im Gesetz angeblich 24. Welche Zahl gilt denn nun? Und noch etwas: Darf ich am Vertrag überhaupt etwas ändern lassen, oder muss ich einfach unterschreiben?',
+      gruss: 'Viele Grüße, Selin Aydin',
+      auftrag: 'Petra Wachter gibt die Anfrage an die Personalabteilung weiter – also an euch. Ihr seid ab jetzt das Ermittlungsteam.'
+    },
+    fragen: [
+      { k: 'a', t: 'Welche Aufgaben einer Personalabteilung stecken in diesem Fall?' },
+      { k: 'b', t: 'Wie viele Urlaubstage stehen Selin tatsächlich zu?' },
+      { k: 'c', t: 'Darf Selin mitbestimmen, was im Vertrag steht – oder muss sie einfach unterschreiben?' }
+    ],
+
+    podcast: {
+      src: 'audio/akte1.mp3',
+      titel: 'Folge 1: Drei Zahlen, ein Vertrag',
+      hinweis: 'Audio erzeugt mit ElevenLabs.',
+      transkript: ''
+    },
+
+    kapitel: [
+      {
+        id: 'k0', nr: 'Prolog', titel: 'Die Nachricht', teaser: 'Eine E-Mail landet in der Personalabteilung.',
+        bloecke: [
+          { t: 'beweis' },
+          { t: 'fragen' },
+          { t: 'podcast' },
+          { t: 'text', html: '<p>Drei Zahlen, ein Vertrag – und eine Bewerberin, die nicht einfach unterschreiben will. Bevor ihr Selin antwortet, müsst ihr klären, <strong>wer</strong> im Träger für sie zuständig ist, <strong>welche Regeln</strong> für ihr Arbeitsverhältnis gelten und <strong>welche Regel gewinnt</strong>, wenn sie sich widersprechen.</p>' }
+        ]
+      },
+      {
+        id: 'k1', nr: 'Kapitel 1', titel: 'Lagebesprechung: Wer ermittelt hier?', teaser: 'Die acht Aufgaben der Personalabteilung.',
+        bloecke: [
+          { t: 'text', html: '<p>Die Personalabteilung der Rieser Lebenshilfe kümmert sich um alles, was mit den Menschen im Kraterkrümel zu tun hat – vom ersten Bewerbungsgespräch bis zum Arbeitszeugnis. Dabei muss sie stets die <strong>arbeits- und tarifrechtlichen Regelungen</strong> beachten.</p>' },
+          { t: 'figur', art: 'mindmap', titel: 'Mindmap · Aufgaben der Personalabteilung', daten: {
+            zentrum: 'Personal-\nabteilung',
+            aeste: [
+              { t: 'Personalbedarf', s: 'Wie viele Kräfte brauchen wir? (Anstellungsschlüssel)' },
+              { t: 'Beschaffung & Einsatz', s: 'Anzeige, Auswahl, Einstellung, Gruppe zuteilen' },
+              { t: 'Verwaltung & Statistik', s: 'Personalakte, Urlaub, Krankenstand, Fluktuation' },
+              { t: 'Personalentwicklung', s: 'Fortbildung, Weiterqualifizierung' },
+              { t: 'Beendigung', s: 'Befristung, Kündigung, Arbeitszeugnis' },
+              { t: 'Anreizsysteme', s: 'Zuschüsse, Teamtag, flexible Dienstzeiten' },
+              { t: 'Entgeltermittlung', s: 'Gehalt, Zuschläge, Sozialversicherung' },
+              { t: 'Beurteilung', s: 'nach festen Kriterien, nicht nach Sympathie' }
+            ],
+            fuss: 'Grundlage für alles: arbeits- und tarifrechtliche Regelungen'
+          } },
+          { t: 'task', id: 'a1' },
+          { t: 'task', id: 'a1b' }
+        ]
+      },
+      {
+        id: 'k2', nr: 'Kapitel 2', titel: 'Spur 1: Wer ist hier eigentlich Arbeitnehmer?', teaser: 'Gebiete des Arbeitsrechts und der Arbeitnehmerbegriff.',
+        bloecke: [
+          { t: 'text', html: '<p>Wer arbeitet, braucht in der Regel das Einkommen und sitzt gegenüber dem Arbeitgeber am kürzeren Hebel. Das Arbeitsrecht schützt deshalb vor allem den Arbeitnehmer. Es besteht aus zwei großen Gebieten: dem [[Individualarbeitsrecht]] und dem [[Kollektivarbeitsrecht]].</p>' },
+          { t: 'figur', art: 'baum', titel: 'Infografik · Die zwei Gebiete des Arbeitsrechts', daten: {
+            wurzel: 'Arbeitsrecht',
+            zweige: [
+              { t: 'Individualarbeitsrecht', s: 'Arbeitgeber ↔ einzelner Arbeitnehmer', blaetter: ['Arbeitsvertragsrecht', 'Arbeitsschutzrecht'] },
+              { t: 'Kollektivarbeitsrecht', s: 'Gruppen regeln Bedingungen für viele', blaetter: ['Betriebsverfassungsrecht', 'Tarifvertragsrecht', 'Arbeitskampfrecht'] }
+            ]
+          } },
+          { t: 'task', id: 'a2a' },
+          { t: 'text', html: '<p><strong>Wann gilt Arbeitsrecht? – Nur für Arbeitnehmer.</strong> [[Arbeitnehmer]] ist, wer im Dienst eines anderen zur Leistung [[weisungsgebunden|weisungsgebundener]], fremdbestimmter Arbeit in persönlicher Abhängigkeit verpflichtet ist (§ 611a Abs. 1 BGB). Entscheidend ist, wie die Arbeit <em>tatsächlich</em> abläuft – nicht die Überschrift im Vertrag. Ein „Honorarvertrag“ macht niemanden automatisch zum Selbstständigen ([[Scheinselbstständigkeit]]).</p>' },
+          { t: 'figur', art: 'flow', titel: 'Flussdiagramm · Ist diese Person Arbeitnehmer?', daten: {
+            schritte: [
+              { frage: 'Arbeitet die Person im Dienst eines anderen – gegen Entgelt?', nein: 'Kein Arbeitnehmer (z. B. Ehrenamt)' },
+              { frage: 'Bestimmt ein anderer Inhalt, Zeit und Ort der Arbeit (weisungsgebunden)?', nein: 'Kein Arbeitnehmer (selbstständig)' },
+              { frage: 'Ist sie in die fremde Organisation eingebunden (persönliche Abhängigkeit)?', nein: 'Kein Arbeitnehmer (selbstständig)' }
+            ],
+            ja: 'Arbeitnehmer → Arbeitsrecht gilt (gegenüber genau diesem Arbeitgeber)',
+            hinweis: 'Es zählt die tatsächliche Durchführung, nicht die Bezeichnung im Vertrag (§ 611a Abs. 1 BGB).'
+          } },
+          { t: 'task', id: 'a2b' },
+          { t: 'task', id: 'u5' }
+        ]
+      },
+      {
+        id: 'k3', nr: 'Kapitel 3', titel: 'Spur 2: Muss Selin einfach unterschreiben?', teaser: 'Vertragsfreiheit und ihre Grenzen.',
+        bloecke: [
+          { t: 'text', html: '<p>Ein Arbeitsvertrag kommt durch zwei übereinstimmende [[Willenserklärung|Willenserklärungen]] zustande: [[Antrag]] (§ 145 BGB) und [[Annahme]] (§ 147 BGB) – etwa das Vertragsangebot des Trägers und Selins Zusage. Grundsätzlich gilt die [[Vertragsfreiheit]]. Sie hat drei Bestandteile – aber überall setzt der Gesetzgeber Grenzen.</p>' },
+          { t: 'figur', art: 'saeulen', titel: 'Infografik · Drei Freiheiten – drei Grenzen', daten: {
+            dach: 'Vertragsfreiheit',
+            saeulen: [
+              { t: 'Abschlussfreiheit', f: 'OB und mit WEM?', grenzen: ['Kinderarbeit verboten (§ 5 JArbSchG)', 'Diskriminierungsverbot (AGG)', 'Quote für schwerbehinderte Menschen (§ 154 SGB IX)', 'Kita: Führungszeugnis (§ 72a SGB VIII), Masernnachweis (§ 20 Abs. 9 IfSG)'] },
+              { t: 'Inhaltsfreiheit', f: 'WAS steht drin?', grenzen: ['Mindestlohn (MiLoG)', 'Mindesturlaub (BUrlG)', 'Höchstarbeitszeit (ArbZG)', 'Entgeltfortzahlung (EFZG), Kündigungsschutz (KSchG)', 'Tarifvertrag, Betriebsvereinbarung'] },
+              { t: 'Formfreiheit', f: 'WIE geschlossen?', grenzen: ['Nachweisgesetz (§ 2 NachwG)', 'Befristung nur schriftlich (§ 14 Abs. 4 TzBfG)', 'Kündigung nur schriftlich (§ 623 BGB)'] }
+            ],
+            fundament: 'Warum? Arbeitnehmer sind meist die schwächere Vertragspartei – niemand soll ausgebeutet werden.'
+          } },
+          { t: 'hinweis', html: '<strong>Zahlen-Check:</strong> Der gesetzliche [[Mindestlohn]] beträgt seit 1. Januar 2026 13,90 € und steigt zum 1. Januar 2027 auf 14,60 € brutto je Zeitstunde. Selin fängt am 1. Februar 2027 an.' },
+          { t: 'task', id: 'a3' },
+          { t: 'task', id: 'u6' }
+        ]
+      },
+      {
+        id: 'k4', nr: 'Kapitel 4', titel: 'Spur 3: Das Rätsel der Urlaubstage', teaser: 'Rangfolge der Regelwerke und Günstigkeitsprinzip.',
+        bloecke: [
+          { t: 'text', html: '<p>Was im Arbeitsverhältnis gilt, steht nicht nur im Arbeitsvertrag. Gesetze, [[Tarifvertrag]] und [[Betriebsvereinbarung]] wirken mit. Für Konflikte gilt eine [[Rangfolge]]: Das höherrangige Regelwerk geht vor.</p>' },
+          { t: 'figur', art: 'pyramide', titel: 'Infografik · Die Rangfolge der Regelwerke', daten: {
+            stufen: ['Grundgesetz & EU-Recht', 'Bundes- und Landesgesetze', 'Rechtsverordnungen', 'Tarifverträge', 'Betriebsvereinbarungen', 'Arbeitsvertrag', 'Weisungsrecht des Arbeitgebers'],
+            pfeil: 'Abweichen nach unten nur zugunsten des Arbeitnehmers'
+          } },
+          { t: 'text', html: '<p><strong>[[Günstigkeitsprinzip]]:</strong> Weil das Arbeitsrecht den Arbeitnehmer schützt, darf von dieser Rangfolge nur zu seinen Gunsten abgewichen werden. Ein rangniedrigeres Regelwerk darf also <em>mehr</em> bieten als das höhere – aber nicht weniger. Beispiel: Der Tarifvertrag sieht 3.000 € Gehalt vor. Im Arbeitsvertrag dürfen 3.200 € stehen – 2.800 € wären unwirksam.</p><p class="klein">Annahme für diese Akte: Der [[Haustarifvertrag]] der Rieser Lebenshilfe gilt für alle Beschäftigten des Trägers. Wann ein Tarifvertrag tatsächlich gilt, klärt Akte 2.</p>' },
+          { t: 'task', id: 'merke' },
+          { t: 'animation', titel: 'Erklärsequenz · 24 Werktage sind nicht 24 Arbeitstage', daten: 'urlaub' },
+          { t: 'beweis2', titel: 'Beweisstücke 2–4 · Die drei Regelwerke', html: '<p><strong>BUrlG § 3:</strong> (1) Der Urlaub beträgt jährlich mindestens 24 Werktage. (2) Als Werktage gelten alle Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind.</p><p><strong>Haustarifvertrag Rieser Lebenshilfe § 26 (1):</strong> […] Bei Verteilung der wöchentlichen Arbeitszeit auf fünf Tage in der Kalenderwoche beträgt der Urlaubsanspruch in jedem Kalenderjahr 30 Arbeitstage.</p><p><strong>Vertragsentwurf § 6:</strong> Der Arbeitnehmer hat Anspruch auf einen gesetzlichen Mindesturlaub von derzeit 20 Arbeitstagen im Kalenderjahr – ausgehend von einer Fünf-Tage-Woche. Der Arbeitgeber gewährt zusätzlich einen vertraglichen Urlaub von weiteren 0 Arbeitstagen.</p>' },
+          { t: 'figur', art: 'flow', titel: 'Flussdiagramm · Welche Regel gilt?', daten: {
+            schritte: [
+              { frage: 'Gleiche Einheit? Werktage (Mo–Sa) in Arbeitstage (Mo–Fr) umrechnen.', nein: null },
+              { frage: 'Widersprechen sich zwei Regelwerke?', nein: 'Es gilt die vereinbarte Regel' },
+              { frage: 'Ist das rangniedrigere Regelwerk für den Arbeitnehmer günstiger?', nein: 'Das ranghöhere Regelwerk gilt' }
+            ],
+            ja: 'Das günstigere, rangniedrigere Regelwerk gilt (Günstigkeitsprinzip)',
+            hinweis: 'Prüft nacheinander: Einheit → Rang → Günstigkeit.'
+          } },
+          { t: 'task', id: 'a4' },
+          { t: 'task', id: 'u2b' }
+        ]
+      },
+      {
+        id: 'k5', nr: 'Kapitel 5', titel: 'Die Presse berichtet', teaser: 'Echte Schlagzeilen zu unserem Fall.',
+        bloecke: [
+          { t: 'text', html: '<p>Selins Fall ist erfunden – die Themen dahinter stehen in den Nachrichten. Lest die Schlagzeilen und überlegt, welche Spur aus unserer Akte jeweils betroffen ist.</p>' },
+          { t: 'presse' }
+        ]
+      },
+      {
+        id: 'k6', nr: 'Kapitel 6', titel: 'Verhör der Experten', teaser: 'Diskussionsfragen für euer Team.',
+        bloecke: [
+          { t: 'text', html: '<p>Diskutiert zu zweit oder in der Gruppe. Diese Fragen werden nicht bewertet – haltet aber eure stärksten Argumente fest. Ihr könnt sie im Schlussplädoyer gebrauchen.</p>' },
+          { t: 'diskussion' }
+        ]
+      },
+      {
+        id: 'k7', nr: 'Kapitel 7', titel: 'Die Auflösung', teaser: 'Die Antwort an Selin.',
+        bloecke: [
+          { t: 'aufloesung' }
+        ]
+      },
+      {
+        id: 'k8', nr: 'Epilog', titel: 'Schlussplädoyer', teaser: 'Eure offene Frage – und eure Ergebnis-Karte.',
+        bloecke: [
+          { t: 'finale' }
+        ]
+      }
+    ],
+
+    tasks: {
+      a1: {
+        titel: 'Ermittlungsschritt 1 · Wer ist zuständig?', type: 'assign', zielLabel: 'Aufgabe der Personalabteilung',
+        prompt: 'Ordnet jede Situation aus dem Alltag der Personalabteilung der passenden Aufgabe zu. Jede Aufgabe kommt genau einmal vor.',
+        items: [
+          { id: 'A', label: 'A · Nach dem ersten Dienstjahr schreibt Nadine Brenner für Jonas eine Beurteilung nach festen Kriterien: Fachkompetenz, Zusammenarbeit mit den Eltern, Zuverlässigkeit – nicht nach Sympathie.' },
+          { id: 'B', label: 'B · Im September melden sich zwölf weitere Krippenkinder an. Die Personalabteilung rechnet mit dem Anstellungsschlüssel aus, wie viele zusätzliche Fach- und Ergänzungskräfte nötig werden.' },
+          { id: 'C', label: 'C · Am Monatsende werden die Gehälter samt Zuschlägen, vermögenswirksamen Leistungen und Sozialversicherungsbeiträgen berechnet und überwiesen.' },
+          { id: 'D', label: 'D · Die Elternzeitvertretung ist auf ein Jahr befristet. Die Personalabteilung bereitet das Vertragsende vor und stellt das Arbeitszeugnis aus.' },
+          { id: 'E', label: 'E · Anna Reiter besucht auf Kosten des Trägers die Fortbildung „Inklusive Pädagogik“. Selin soll sich später zur Erzieherin weiterqualifizieren.' },
+          { id: 'F', label: 'F · Für eine freie Krippenstelle wird eine Anzeige geschaltet. Die Bewerbungen werden gesichtet; nach der Einstellung teilt die Personalabteilung die neue Kollegin der Gruppe „Krümelnest“ zu.' },
+          { id: 'G', label: 'G · Alle Beschäftigten bekommen einen Zuschuss zum Deutschlandticket, einen Teamtag pro Jahr und flexible Dienstzeiten – damit sie gern im Kraterkrümel arbeiten.' },
+          { id: 'H', label: 'H · Die Personalabteilung führt die Personalakten, trägt Urlaub und Krankheitstage ein und wertet für den Jahresbericht Krankenstand und Fluktuation aus.' }
+        ],
+        targets: AUFGABEN_PA,
+        solution: { A: 'beurteilung', B: 'bedarf', C: 'entgelt', D: 'beendigung', E: 'entwicklung', F: 'beschaffung', G: 'motivation', H: 'verwaltung' },
+        errors: [{ when: { A: 'entwicklung' }, code: 'BEURTEILUNG_ENTWICKLUNG' }, { when: { E: 'beurteilung' }, code: 'BEURTEILUNG_ENTWICKLUNG' }],
+        hilfen: [
+          'Sucht in jeder Situation das Schlüsselwort: „Anstellungsschlüssel“, „Anzeige“, „Personalakte“, „Fortbildung“, „befristet“, „Zuschuss“, „Gehälter“, „Kriterien“.',
+          '<strong>Fluktuation</strong> = wie viele Beschäftigte gehen und neu kommen. <strong>Anreizsystem</strong> = Vorteile, die zum Bleiben motivieren. <strong>Anstellungsschlüssel</strong> = Verhältnis von Fachkräften zu betreuten Kindern.',
+          'Geht in zwei Runden vor: Ordnet zuerst die eindeutigen Fälle zu (C Gehälter, D Vertragsende, F Anzeige). Die übrigen fünf Situationen passen dann nur noch auf die restlichen fünf Aufgaben.'
+        ]
+      },
+      a1b: {
+        titel: 'Ermittlungsschritt 2 · Und in Selins Fall?', type: 'choice', points: 2,
+        prompt: 'Welche Aufgaben der Personalabteilung stecken <em>vor allem</em> in Selins Fall (Ermittlungsfrage a)?',
+        options: [
+          'Entgeltermittlung und objektive Personalbeurteilung',
+          'Beschaffung und Einsatz (Vertrag, Einstellung) sowie Personalverwaltung (Urlaubsanspruch, Personalakte)',
+          'Ermittlung des Personalbedarfs und Motivation durch Anreizsysteme',
+          'Personalentwicklung und Beendigung von Arbeitsverhältnissen'
+        ],
+        solution: 1,
+        hilfen: [
+          'Was passiert mit Selin gerade? Sie soll eingestellt werden – und hat eine Frage zu ihrem Urlaub.',
+          '<strong>Beschaffung</strong> umfasst auch den Vertragsabschluss. Die <strong>Personalverwaltung</strong> führt Urlaubsansprüche und Personalakten.',
+          'Streicht alle Paare, in denen eine Aufgabe vorkommt, die erst später im Arbeitsleben wichtig wird (Beurteilung, Fortbildung, Ende des Vertrags).'
+        ]
+      },
+      a2a: {
+        titel: 'Ermittlungsschritt 3 · Individuell oder kollektiv?', type: 'assign', zielLabel: 'Gebiet',
+        prompt: 'Ordnet die Beispiele dem Individual- oder dem Kollektivarbeitsrecht zu.',
+        items: [
+          { id: 'b1', label: '1 · Selins Arbeitsvertrag' },
+          { id: 'b2', label: '2 · Verhandlungen über den Haustarifvertrag' },
+          { id: 'b3', label: '3 · Jugendarbeitsschutzgesetz' },
+          { id: 'b4', label: '4 · Wahl des Betriebsrats' },
+          { id: 'b5', label: '5 · Warnstreik der Kita-Beschäftigten' },
+          { id: 'b6', label: '6 · Mutterschutz für eine schwangere Erzieherin' }
+        ],
+        targets: [{ id: 'ind', label: 'Individualarbeitsrecht' }, { id: 'kol', label: 'Kollektivarbeitsrecht' }],
+        solution: { b1: 'ind', b2: 'kol', b3: 'ind', b4: 'kol', b5: 'kol', b6: 'ind' },
+        errors: [{ when: { b3: 'kol' }, code: 'SCHUTZ_KOLLEKTIV' }, { when: { b6: 'kol' }, code: 'SCHUTZ_KOLLEKTIV' }],
+        hilfen: [
+          'Fragt bei jedem Beispiel: Geht es um das Verhältnis zwischen dem Arbeitgeber und <em>einem</em> Arbeitnehmer – oder handeln <em>Gruppen</em> (Gewerkschaft, Betriebsrat, Belegschaft)?',
+          '<strong>Arbeitsschutzrecht</strong> (z. B. Jugendarbeitsschutz, Mutterschutz) schützt den einzelnen Arbeitnehmer – es gehört zum Individualarbeitsrecht, auch wenn es viele betrifft.',
+          'Kollektiv sind genau drei Beispiele: eines zum Tarifvertragsrecht, eines zum Betriebsverfassungsrecht, eines zum Arbeitskampfrecht.'
+        ]
+      },
+      a2b: {
+        titel: 'Ermittlungsschritt 4 · Vier Verdächtige', type: 'table',
+        prompt: 'Entscheidet für jede Person, ob sie Arbeitnehmer im Sinne von § 611a BGB ist, und wählt die passende Begründung.',
+        cols: ['Person und Situation', 'Arbeitnehmer?', 'Begründung'],
+        rows: [
+          { label: '<strong>Jonas</strong>, Erzieher im Kraterkrümel: Dienstplan von Nadine Brenner, feste Gruppe, Gehalt jeden Monat.', cells: ['jonas', 'jonasB'] },
+          { label: '<strong>Frau Kaiser</strong>, Musikpädagogin: kommt mittwochs zum „Musikgarten“, bestimmt Inhalte und Methoden selbst, arbeitet auch für zwei andere Kitas, schreibt Rechnungen, bringt eigene Instrumente mit.', cells: ['kaiser', 'kaiserB'] },
+          { label: '<strong>Hannelore</strong>, Vorlesepatin: liest freiwillig einmal pro Woche vor, bekommt kein Entgelt, kommt, wann es ihr passt.', cells: ['hanne', 'hanneB'] },
+          { label: '<strong>Herr Berger</strong>, Reinigungskraft: putzt täglich nach Feierabend im Kraterkrümel, ist bei der Glanzwerk GmbH angestellt und bekommt Anweisungen von seiner Vorarbeiterin dort.', cells: ['berger', 'bergerB'] }
+        ],
+        fields: (function () {
+          var an = ['ja – bei der Rieser Lebenshilfe', 'ja – aber bei einem anderen Arbeitgeber', 'nein'];
+          var gr = ['weisungsgebunden, fremdbestimmt, feste Vergütung', 'frei in Inhalt und Zeit, mehrere Auftraggeber, Rechnungen', 'ehrenamtlich, kein Entgelt, keine Weisungsbindung', 'angestellt und weisungsgebunden – aber bei einer Fremdfirma'];
+          return {
+            jonas: { kind: 'select', options: an, solution: an[0] }, jonasB: { kind: 'select', options: gr, solution: gr[0] },
+            kaiser: { kind: 'select', options: an, solution: an[2] }, kaiserB: { kind: 'select', options: gr, solution: gr[1] },
+            hanne: { kind: 'select', options: an, solution: an[2] }, hanneB: { kind: 'select', options: gr, solution: gr[2] },
+            berger: { kind: 'select', options: an, solution: an[1] }, bergerB: { kind: 'select', options: gr, solution: gr[3] }
+          };
+        })(),
+        errors: [
+          { when: { berger: 'ja – bei der Rieser Lebenshilfe' }, code: 'FALSCHER_ARBEITGEBER' },
+          { when: { kaiser: 'ja – bei der Rieser Lebenshilfe' }, code: 'ARBEITNEHMER_MERKMALE' }
+        ],
+        hilfen: [
+          'Prüft jede Person mit dem Flussdiagramm oben: Entgelt? Weisungen? Eingebunden? – Und bei wem genau?',
+          '<strong>Weisungsgebunden</strong> = ein anderer bestimmt Inhalt, Zeit und Ort der Arbeit. <strong>Persönliche Abhängigkeit</strong> = man ist in eine fremde Organisation eingegliedert (Dienstplan, feste Gruppe).',
+          'Bei Herrn Berger lohnt ein zweiter Blick: Er arbeitet zwar im Kraterkrümel – aber wer gibt ihm die Anweisungen, und wer zahlt ihn?'
+        ]
+      },
+      u5: {
+        titel: 'Übung · Gilt das deutsche Arbeitsrecht?', type: 'table',
+        prompt: 'Entscheidet, ob das deutsche Arbeitsrecht in den folgenden Fällen gilt.',
+        cols: ['Fall', 'Arbeitsrecht gilt?'],
+        rows: [
+          { label: 'a) Im Kraterkrümel arbeiten außer Jonas zurzeit 13 weitere Beschäftigte und 2 Auszubildende.', cells: ['u5a'] },
+          { label: 'b) Die Musikpädagogin Frau Kaiser kommt auf Honorarbasis, gestaltet den „Musikgarten“ frei, arbeitet auch für andere Kitas und stellt Rechnungen.', cells: ['u5b'] },
+          { label: 'c) Die Reinigungskräfte im Kraterkrümel sind bei der Glanzwerk GmbH angestellt.', cells: ['u5c'] }
+        ],
+        fields: (function () {
+          var o = ['ja', 'ja – aber im Verhältnis zu einem anderen Arbeitgeber', 'nein'];
+          return { u5a: { kind: 'select', options: o, solution: o[0] }, u5b: { kind: 'select', options: o, solution: o[2] }, u5c: { kind: 'select', options: o, solution: o[1] } };
+        })(),
+        hilfen: [
+          'Arbeitsrecht gilt nur für Arbeitnehmer – und immer im Verhältnis zu ihrem eigenen Arbeitgeber.',
+          '<strong>Auszubildende</strong> sind arbeitsrechtlich ebenfalls geschützt. <strong>Honorarbasis</strong> allein entscheidet nichts – es zählt, wie die Arbeit tatsächlich abläuft.',
+          'Nutzt eure Ergebnisse aus Ermittlungsschritt 4: Frau Kaiser und Herr Berger kennt ihr schon.'
+        ]
+      },
+      a3: {
+        titel: 'Ermittlungsschritt 5 · Vier Vorhaben auf dem Prüfstand', type: 'table',
+        prompt: 'Ordnet jeder Situation die betroffene Freiheit zu, nennt die Grenze samt Gesetz und entscheidet, ob das Vorhaben erlaubt ist.',
+        cols: ['Situation', 'Freiheit', 'Grenze (Gesetz)', 'Ergebnis'],
+        rows: [
+          { label: '<strong>S1</strong> Nadine Brenner möchte einen Bewerber nicht einstellen, weil er mit 58 Jahren „zu alt für die Krippe“ sei.', cells: ['s1f', 's1g', 's1e'] },
+          { label: '<strong>S2</strong> Der Träger bietet einer Küchenhilfe ab Januar 2027 einen Stundenlohn von 9 € brutto an. Sie ist einverstanden.', cells: ['s2f', 's2g', 's2e'] },
+          { label: '<strong>S3</strong> Die Kita und eine neue Erzieherin einigen sich per Handschlag auf Beginn, Aufgaben und Gehalt. Es gibt noch nichts Schriftliches.', cells: ['s3f', 's3g', 's3e'] },
+          { label: '<strong>S4</strong> Ein Bewerber, Jahrgang 1998, will als Erzieher anfangen, aber weder ein erweitertes Führungszeugnis noch einen Masernnachweis vorlegen.', cells: ['s4f', 's4g', 's4e'] }
+        ],
+        fields: (function () {
+          var f = ['Abschlussfreiheit', 'Inhaltsfreiheit', 'Formfreiheit'];
+          var g = ['Diskriminierungsverbot (AGG)', 'Mindestlohngesetz (MiLoG)', 'Nachweisgesetz (§ 2 NachwG)', '§ 72a SGB VIII und § 20 Abs. 9 IfSG'];
+          var e = ['erlaubt', 'nicht erlaubt', 'Vertrag wirksam – aber schriftlicher Nachweis nötig', 'nicht erlaubt – der Träger darf ihn gar nicht beschäftigen'];
+          return {
+            s1f: { kind: 'select', options: f, solution: f[0] }, s1g: { kind: 'select', options: g, solution: g[0] }, s1e: { kind: 'select', options: e, solution: e[1] },
+            s2f: { kind: 'select', options: f, solution: f[1] }, s2g: { kind: 'select', options: g, solution: g[1] }, s2e: { kind: 'select', options: e, solution: e[1] },
+            s3f: { kind: 'select', options: f, solution: f[2] }, s3g: { kind: 'select', options: g, solution: g[2] }, s3e: { kind: 'select', options: e, solution: e[2] },
+            s4f: { kind: 'select', options: f, solution: f[0] }, s4g: { kind: 'select', options: g, solution: g[3] }, s4e: { kind: 'select', options: e, solution: e[3] }
+          };
+        })(),
+        errors: [
+          { when: { s2e: 'erlaubt' }, code: 'EINVERSTAENDNIS_MINDESTLOHN' },
+          { when: { s3e: 'nicht erlaubt' }, code: 'FORMFREIHEIT_MUENDLICH' },
+          { when: { s1e: 'erlaubt' }, code: 'AGG_ALTER' }
+        ],
+        hilfen: [
+          'Fragt bei jeder Situation: Geht es um das OB/mit WEM (Abschluss), um das WAS (Inhalt) oder um das WIE (Form)?',
+          '<strong>AGG</strong> = Allgemeines Gleichbehandlungsgesetz (keine Benachteiligung z. B. wegen des Alters). <strong>MiLoG</strong>: ab 1.1.2027 mindestens 14,60 €. <strong>NachwG</strong>: wesentliche Vertragsbedingungen müssen nachgewiesen werden.',
+          'Achtung bei S2: Das Einverständnis der Küchenhilfe ändert nichts. Und bei S3: Ein mündlicher Vertrag ist durch Antrag und Annahme zustande gekommen – was fehlt trotzdem noch?'
+        ]
+      },
+      u6: {
+        titel: 'Übung ★ · Selins Stundenlohn', type: 'choice', points: 2,
+        prompt: 'Im Vertragsentwurf für Selin steht ein Stundenlohn von 8 € brutto, Beginn 1. Februar 2027. Wie beurteilt ihr diese Vereinbarung?',
+        options: [
+          'Wirksam – Selin kann ja frei entscheiden, ob sie unterschreibt (Abschlussfreiheit).',
+          'Insoweit unwirksam – die Inhaltsfreiheit ist durch das Mindestlohngesetz begrenzt; Selin hat Anspruch auf mindestens 14,60 €.',
+          'Unwirksam – der ganze Vertrag ist nichtig, Selin ist nicht eingestellt.',
+          'Wirksam bis Ende 2026, danach gilt automatisch der Tariflohn.'
+        ],
+        solution: 1,
+        errors: [{ when: { answer: 0 }, code: 'EINVERSTAENDNIS_MINDESTLOHN' }],
+        hilfen: [
+          'Um welche Freiheit geht es, wenn über die Höhe des Lohns gesprochen wird?',
+          '<strong>§ 3 MiLoG:</strong> Vereinbarungen, die den Anspruch auf Mindestlohn unterschreiten, sind <em>insoweit</em> unwirksam – also nur dieser Teil.',
+          'Schaut auf das Datum des Arbeitsbeginns und vergleicht mit dem Zahlen-Check oben.'
+        ]
+      },
+      merke: {
+        titel: 'Merke · Das Günstigkeitsprinzip in einem Satz', type: 'cloze',
+        prompt: 'Vervollständigt den Merksatz.',
+        text: 'Das höherrangige Regelwerk {{g1}}. Nach dem {{g2}} darf davon nur zugunsten des {{g3}} abgewichen werden: Ein rangniedrigeres Regelwerk darf {{g4}} bieten, aber nicht {{g5}}.',
+        gaps: {
+          g1: ['geht vor', 'tritt zurück', 'gilt nur auf Antrag'],
+          g2: ['Günstigkeitsprinzip', 'Weisungsrecht', 'Nachweisgesetz'],
+          g3: ['Arbeitgebers', 'Arbeitnehmers', 'Betriebsrats'],
+          g4: ['weniger', 'mehr', 'dasselbe'],
+          g5: ['mehr', 'weniger', 'dasselbe']
+        },
+        solution: { g1: 'geht vor', g2: 'Günstigkeitsprinzip', g3: 'Arbeitnehmers', g4: 'mehr', g5: 'weniger' },
+        hilfen: [
+          'Wen will das Arbeitsrecht schützen? Daraus ergibt sich, in welche Richtung abgewichen werden darf.',
+          '<strong>Rangfolge</strong> = Reihenfolge der Regelwerke von oben (Grundgesetz) nach unten (Weisungsrecht). <strong>Günstigkeitsprinzip</strong> = Abweichung nur zum Vorteil des Arbeitnehmers.',
+          'Denkt an das Gehaltsbeispiel: Tarif 3.000 €, Vertrag 3.200 € erlaubt, 2.800 € unwirksam.'
+        ]
+      },
+      a4: {
+        titel: 'Ermittlungsschritt 6 · Selins Urlaub', type: 'table',
+        prompt: 'Löst Ermittlungsfrage b: Rechnet alle Angaben in Arbeitstage einer Fünf-Tage-Woche um, bringt die Regelwerke in die Rangfolge (1 = höchster Rang) und entscheidet, wie viele Urlaubstage Selin zustehen.',
+        cols: ['Regelwerk', 'Was steht dort?', 'in Arbeitstagen', 'Rang'],
+        rows: [
+          { label: '<strong>Gesetz</strong> (BUrlG § 3)', info: '24 Werktage', cells: ['gesetzAT', 'rangGesetz'] },
+          { label: '<strong>Haustarifvertrag</strong> (§ 26)', info: '30 Arbeitstage', cells: ['tarifAT', 'rangTarif'] },
+          { label: '<strong>Arbeitsvertrag</strong> (Entwurf § 6)', info: '20 Arbeitstage', cells: ['vertragAT', 'rangVertrag'] },
+          { label: '<strong>Ergebnis:</strong> Selin hat Anspruch auf … Arbeitstage Urlaub.', cells: ['anspruch'] }
+        ],
+        fields: {
+          gesetzAT: { kind: 'number', solution: 20 }, rangGesetz: { kind: 'select', options: ['1', '2', '3'], solution: '1' },
+          tarifAT: { kind: 'number', solution: 30 }, rangTarif: { kind: 'select', options: ['1', '2', '3'], solution: '2' },
+          vertragAT: { kind: 'number', solution: 20 }, rangVertrag: { kind: 'select', options: ['1', '2', '3'], solution: '3' },
+          anspruch: { kind: 'number', solution: 30, points: 2 }
+        },
+        errors: [
+          { when: { gesetzAT: 24 }, code: 'WERKTAG_ARBEITSTAG' },
+          { when: { anspruch: 24 }, code: 'WERKTAG_ARBEITSTAG' },
+          { when: { anspruch: 20 }, code: 'VERTRAG_STATT_GUENSTIGKEIT' }
+        ],
+        hilfen: [
+          'Vorsicht, Falle! Das Gesetz spricht von <em>Werktagen</em>, Tarif und Vertrag von <em>Arbeitstagen</em>. Vergleicht erst, wenn alles in derselben Einheit steht.',
+          '<strong>Werktage</strong> = Montag bis Samstag (6 pro Woche). <strong>Arbeitstage</strong> bei einer Fünf-Tage-Woche = Montag bis Freitag (5 pro Woche).',
+          '24 Werktage sind 4 Wochen Urlaub. Wie viele Arbeitstage sind 4 Wochen bei 5 Arbeitstagen pro Woche? Danach: Rangfolge aus der Pyramide – und dann das Günstigkeitsprinzip anwenden.'
+        ]
+      },
+      u2b: {
+        titel: 'Übung · Die Grippewelle', type: 'choice', points: 2,
+        prompt: 'Jonas arbeitet in Vollzeit an fünf Tagen pro Woche. Wegen einer Grippewelle im Team will die Geschäftsführung (Matthias Huber) Jonas’ Urlaub im Arbeitsvertrag auf 20 Arbeitstage kürzen. Ist das rechtlich möglich?',
+        options: [
+          'Ja – 20 Arbeitstage entsprechen genau dem gesetzlichen Mindesturlaub.',
+          'Ja – in einer Notlage darf der Arbeitgeber über sein Weisungsrecht den Urlaub kürzen.',
+          'Nein – der Vertrag darf vom Tarifvertrag (30 Arbeitstage) nur zugunsten von Jonas abweichen, ihn also nicht unterschreiten.',
+          'Nein – Urlaub darf grundsätzlich nie vertraglich geregelt werden.'
+        ],
+        solution: 2,
+        errors: [{ when: { answer: 0 }, code: 'GESETZ_STATT_TARIF' }, { when: { answer: 1 }, code: 'WEISUNGSRECHT_UEBERSCHAETZT' }],
+        hilfen: [
+          'Welches Regelwerk liegt in der Rangfolge zwischen Gesetz und Arbeitsvertrag?',
+          '<strong>Weisungsrecht</strong> (§ 106 GewO): Der Arbeitgeber bestimmt Inhalt, Ort und Zeit der Arbeit nur, soweit Vertrag, Tarifvertrag, Betriebsvereinbarung oder Gesetz nichts festlegen.',
+          'Dass 20 Tage das gesetzliche Minimum erfüllen, reicht nicht: Prüft, ob der Vertrag den Tarifvertrag unterschreitet.'
+        ]
+      }
+    },
+
+    fehlertexte: {
+      WERKTAG_ARBEITSTAG: 'Werktage (Mo–Sa) mit Arbeitstagen (Mo–Fr) verwechselt: 24 Werktage = 20 Arbeitstage.',
+      VERTRAG_STATT_GUENSTIGKEIT: 'Arbeitsvertrag angewendet, obwohl der ranghöhere Tarifvertrag günstiger ist.',
+      GESETZ_STATT_TARIF: 'Nur mit dem Gesetz verglichen, den Tarifvertrag übersehen.',
+      WEISUNGSRECHT_UEBERSCHAETZT: 'Weisungsrecht überschätzt: Es steht in der Rangfolge ganz unten.',
+      BEURTEILUNG_ENTWICKLUNG: 'Personalbeurteilung und Personalentwicklung verwechselt.',
+      SCHUTZ_KOLLEKTIV: 'Arbeitsschutz (Jugend-/Mutterschutz) für Kollektivarbeitsrecht gehalten.',
+      FALSCHER_ARBEITGEBER: 'Arbeitnehmer der Fremdfirma dem Träger zugeordnet.',
+      ARBEITNEHMER_MERKMALE: 'Selbstständige Honorarkraft für Arbeitnehmerin gehalten.',
+      EINVERSTAENDNIS_MINDESTLOHN: 'Einverständnis für ausreichend gehalten – Mindestlohn ist nicht verhandelbar.',
+      FORMFREIHEIT_MUENDLICH: 'Mündlichen Arbeitsvertrag für unwirksam gehalten (Formfreiheit).',
+      AGG_ALTER: 'Ablehnung wegen des Alters für zulässig gehalten (AGG).'
+    },
+
+    glossar: {
+      'Individualarbeitsrecht': 'Regelt die Beziehung zwischen dem Arbeitgeber und dem einzelnen Arbeitnehmer: Arbeitsvertragsrecht und Arbeitsschutzrecht.',
+      'Kollektivarbeitsrecht': 'Regelt die Beziehungen von Gruppen: Gewerkschaften, Arbeitgeberverbände, Betriebsrat. Dazu gehören Tarifvertrags-, Betriebsverfassungs- und Arbeitskampfrecht.',
+      'Arbeitnehmer': 'Wer im Dienst eines anderen zur Leistung weisungsgebundener, fremdbestimmter Arbeit in persönlicher Abhängigkeit verpflichtet ist (§ 611a Abs. 1 BGB).',
+      'weisungsgebunden': 'Wer nicht im Wesentlichen frei seine Tätigkeit gestalten und seine Arbeitszeit bestimmen kann (§ 611a Abs. 1 BGB).',
+      'Scheinselbstständigkeit': 'Jemand wird als „frei“ oder „Honorarkraft“ bezeichnet, arbeitet tatsächlich aber wie ein Arbeitnehmer. Dann gilt trotzdem das Arbeitsrecht.',
+      'Willenserklärung': 'Äußerung, mit der jemand eine Rechtsfolge herbeiführen will, z. B. „Ich biete Ihnen die Stelle an“.',
+      'Antrag': 'Das Vertragsangebot. Wer es abgibt, ist daran gebunden (§ 145 BGB).',
+      'Annahme': 'Die Zustimmung zum Antrag. Erst mit ihr ist der Vertrag geschlossen (§ 147 BGB: rechtzeitig).',
+      'Vertragsfreiheit': 'Jeder darf selbst entscheiden, ob, mit wem, mit welchem Inhalt und in welcher Form er einen Vertrag schließt – im Arbeitsrecht mit vielen Grenzen.',
+      'Mindestlohn': 'Gesetzliche Lohnuntergrenze (MiLoG): 13,90 € seit 1.1.2026, 14,60 € brutto je Stunde ab 1.1.2027. Niedrigere Vereinbarungen sind insoweit unwirksam (§ 3 MiLoG).',
+      'Tarifvertrag': 'Schriftlicher Vertrag zwischen Gewerkschaft und Arbeitgeberverband bzw. einzelnem Arbeitgeber über Löhne und Arbeitsbedingungen.',
+      'Haustarifvertrag': 'Tarifvertrag, den ein einzelner Arbeitgeber (hier: die Rieser Lebenshilfe) direkt mit der Gewerkschaft abschließt.',
+      'Betriebsvereinbarung': 'Vertrag zwischen Arbeitgeber und Betriebsrat, der für alle Beschäftigten eines Betriebs gilt.',
+      'Rangfolge': 'Reihenfolge der Regelwerke: Grundgesetz/EU-Recht – Gesetze – Verordnungen – Tarifverträge – Betriebsvereinbarungen – Arbeitsvertrag – Weisungsrecht.',
+      'Günstigkeitsprinzip': 'Von einem höherrangigen Regelwerk darf nur zugunsten des Arbeitnehmers abgewichen werden.'
+    },
+
+    fachwoerter: ['Arbeitnehmer', 'Weisungsgebundenheit', 'persönliche Abhängigkeit', '§ 611a BGB', 'Scheinselbstständigkeit', 'Abschlussfreiheit', 'Inhaltsfreiheit', 'Formfreiheit', 'Mindestlohn', 'Mindesturlaub', 'Tarifvertrag', 'Rangfolge', 'Günstigkeitsprinzip', 'Personalbeschaffung', 'Anreizsysteme', 'Fluktuation'],
+
+    presse: [
+      { titel: 'Bundeskabinett beschließt höheren Mindestlohn', quelle: 'tagesschau.de', datum: 'Oktober 2025', url: 'https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-erhoehung-mindestlohn-100.html', bezug: 'Spur 2: Die Inhaltsfreiheit endet beim Mindestlohn – ab 2027 bei 14,60 € pro Stunde.' },
+      { titel: 'Großteil der Kitas laut Studie von Personalmangel betroffen', quelle: 'ZEIT ONLINE', datum: 'Januar 2026', url: 'https://www.zeit.de/gesellschaft/2026-01/deutschland-kita-betreuung-personal-besetzung-gxe', bezug: 'Kapitel 1: Personalbedarf ermitteln und Personal beschaffen – die Kernaufgaben der Personalabteilung unter Druck.' },
+      { titel: 'Übergangsregelung für Honorar-Lehrkräfte', quelle: 'Süddeutsche Zeitung (dpa)', datum: 'Februar 2025', url: 'https://www.sueddeutsche.de/wirtschaft/scheinselbststaendigkeit-uebergangsregelung-fuer-honorar-lehrkraefte-dpa.urn-newsml-dpa-com-20090101-250202-930-363189', bezug: 'Spur 1: Ist eine Honorarkraft wirklich selbstständig? Es zählt die tatsächliche Durchführung – wie bei Frau Kaiser.' },
+      { titel: 'Flotte Stellenanzeige: Ab wann ist es Altersdiskriminierung?', quelle: 'Süddeutsche Zeitung (dpa)', datum: 'Februar 2024', url: 'https://www.sueddeutsche.de/wirtschaft/urteil-flotte-stellenanzeige-ab-wann-ist-es-altersdiskriminierung-dpa.urn-newsml-dpa-com-20090101-240213-99-973708', bezug: 'Spur 2: Die Abschlussfreiheit endet beim Diskriminierungsverbot des AGG – wie im Fall des 58-jährigen Bewerbers.' }
+    ],
+    presseStand: '30.11.2026',
+
+    diskussion: [
+      'Selin hätte den Vertrag mit 20 Urlaubstagen vielleicht einfach unterschrieben. Ist es Bevormundung oder notwendiger Schutz, dass das Recht sich über ihr Einverständnis hinwegsetzt?',
+      'Der Mindestlohn steigt 2027 auf 14,60 €. Soziale Träger arbeiten oft mit knappen, öffentlich finanzierten Budgets. Schutz für die Beschäftigten – oder Gefahr für Kita-Plätze?',
+      'Ohne Führungszeugnis und Masernnachweis darf niemand in der Kita arbeiten – auch wenn Personal fehlt. Wo endet die Abschlussfreiheit, wo beginnt der Schutz der Kinder?',
+      'Ist ein 58-jähriger Bewerber „zu alt für die Krippe“? Mit welchen Gründen dürfte der Träger ihm absagen – und mit welchen nicht?'
+    ],
+
+    aufloesung: {
+      antworten: [
+        { k: 'a', t: 'Vor allem <strong>Beschaffung und Einsatz</strong> (Vertragsentwurf, Einstellung zum 1.2.2027) und <strong>Personalverwaltung</strong> (Urlaubsanspruch, Personalakte) – beides unter Beachtung der arbeits- und tarifrechtlichen Regelungen.' },
+        { k: 'b', t: '<strong>30 Arbeitstage.</strong> Gesetz: 24 Werktage = 20 Arbeitstage (Mindestanspruch). Tarifvertrag: 30 Arbeitstage. Der Arbeitsvertrag steht in der Rangfolge unter Gesetz und Tarifvertrag und darf nur günstiger sein, nicht schlechter (Günstigkeitsprinzip). § 6 des Entwurfs muss auf 30 Arbeitstage korrigiert werden.' },
+        { k: 'c', t: 'Selin muss nicht unterschreiben (<strong>Abschlussfreiheit</strong>) und darf mitverhandeln (<strong>Inhaltsfreiheit</strong>), z. B. über Arbeitszeit, Gehalt oder zusätzlichen Urlaub. Grenzen: Mindestlohn, Mindesturlaub, Tarifvertrag und Betriebsvereinbarung dürfen nicht unterschritten werden. Mündlich wäre der Vertrag wirksam (<strong>Formfreiheit</strong>), aber der Träger muss die wesentlichen Bedingungen nachweisen (NachwG).' }
+      ],
+      mail: 'Liebe Frau Aydin, vielen Dank für Ihre aufmerksame Prüfung – Sie haben recht. Das Gesetz garantiert 24 Werktage, das sind bei Ihrer Fünf-Tage-Woche 20 Arbeitstage. Unser Haustarifvertrag sieht 30 Arbeitstage vor. Er steht in der Rangfolge über dem Arbeitsvertrag, der nur zu Ihren Gunsten davon abweichen darf. Ihnen stehen daher 30 Arbeitstage zu; wir korrigieren § 6 des Entwurfs. Zu Ihrer zweiten Frage: Niemand zwingt Sie zur Unterschrift. Sie dürfen Änderungswünsche äußern, solange Gesetze, Tarifvertrag und Betriebsvereinbarungen nicht unterschritten werden. Den korrigierten Entwurf erhalten Sie in den nächsten Tagen. Herzliche Grüße, Petra Wachter'
+    },
+
+    offen: {
+      titel: 'Das Schlussplädoyer',
+      szenario: 'Drei Monate später. Die Rieser Lebenshilfe findet kaum noch Erzieherinnen. Geschäftsführer Matthias Huber hat eine Idee und schickt sie an die Personalabteilung: <em>„Ab sofort stellen wir niemanden mehr fest an. Neue Kräfte arbeiten als freie Honorarkräfte – mit festem Dienstplan in einer Gruppe, aber ohne Tarifvertrag, ohne bezahlten Urlaub und für 12 € pro Stunde. Wer das nicht will, muss ja nicht unterschreiben. Vertragsfreiheit ist Vertragsfreiheit!“</em>',
+      frage: 'Beurteilt als Personalabteilung Matthias Hubers Plan. Prüft, ob er rechtlich trägt, und schätzt ein, welche Folgen er für den Träger hätte. Entwickelt am Ende eine eigene, begründete Empfehlung, wie der Träger sein Personalproblem lösen könnte.',
+      fachwoerter: null,
+      erwartung: [
+        'Arbeitnehmerbegriff: Fester Dienstplan, feste Gruppe = weisungsgebunden und eingegliedert → tatsächlich Arbeitnehmer (§ 611a Abs. 1 BGB), die Bezeichnung „Honorarkraft“ ändert nichts (Scheinselbstständigkeit).',
+        'Folge: Arbeitsrecht gilt trotzdem – Mindestlohn (14,60 € ab 2027, 12 € insoweit unwirksam, § 3 MiLoG), Mindesturlaub (BUrlG), ggf. Haustarifvertrag; Vertragsfreiheit ist durch Gesetze und Tarif begrenzt, Einverständnis hilft nicht.',
+        'Rangfolge/Günstigkeitsprinzip: Vertrag darf Gesetz und Tarifvertrag nicht unterschreiten.',
+        'Folgen für den Träger: Nachzahlungen, rechtliche Risiken, Imageschaden, noch weniger Bewerbungen, höhere Fluktuation.',
+        'Empfehlung aus Sicht der Personalabteilung: Personalbedarf ermitteln, Beschaffung verbessern, Anreizsysteme (z. B. Zuschüsse, flexible Dienstzeiten), Personalentwicklung (Weiterqualifizierung wie bei Selin).',
+        'Qualität: eigenständige Abwägung, Fachsprache, Bezug auf den Fall, klare Struktur (Behauptung – Begründung – Folgerung).'
+      ]
+    }
+  };
+
+  root.SW.AKTE.offen.fachwoerter = root.SW.AKTE.fachwoerter;
+})(this);
+
+</script>
+<script>
+/* Akte 1 · Erklärsequenz „24 Werktage sind nicht 24 Arbeitstage“ und „Wer gewinnt?“ */
+(function (root) {
+  'use strict';
+  var SW = root.SW = root.SW || {};
+  SW.anim = SW.anim || {};
+  SW.anim.defs = SW.anim.defs || {};
+
+  var tage = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'], el = [];
+  for (var i = 0; i < 7; i++) el.push({ id: 't' + i, x: 22 + i * 82, y: 40, w: 72, h: 72, label: tage[i] });
+  el.push({ id: 'werk', x: 300, y: 150, label: '6 Werktage pro Woche (Mo–Sa)', size: 26 });
+  el.push({ id: 'arb', x: 300, y: 150, label: '5 Arbeitstage pro Woche (Mo–Fr)', size: 26 });
+  el.push({ id: 'f1', x: 300, y: 205, label: '24 Werktage ÷ 6 = 4 Wochen', size: 30 });
+  el.push({ id: 'f2', x: 300, y: 260, label: '4 Wochen × 5 = 20 Arbeitstage', size: 30 });
+  el.push({ id: 'bG', x: 150, y: 60, w: 200, h: 56, label: 'Gesetz: 20' });
+  el.push({ id: 'bT', x: 150, y: 130, w: 300, h: 56, label: 'Tarifvertrag: 30' });
+  el.push({ id: 'bV', x: 150, y: 200, w: 200, h: 56, label: 'Vertrag: 20' });
+  el.push({ id: 'r1', x: 90, y: 88, label: 'Rang 1', size: 20 });
+  el.push({ id: 'r2', x: 90, y: 158, label: 'Rang 2', size: 20 });
+  el.push({ id: 'r3', x: 90, y: 228, label: 'Rang 3', size: 20 });
+  el.push({ id: 'st', x: 190, y: 285, w: 220, h: 56, label: 'Selin: 30 Tage' });
+
+  SW.anim.defs.urlaub = {
+    w: 600, h: 360, ms: 6000, elemente: el,
+    szenen: [
+      { show: ['t0', 't1', 't2', 't3', 't4', 't5', 't6'], cap: 'Selin liest „24“ im Gesetz und „20“ im Vertrag. Sieht nach einem klaren Fall aus – aber Vorsicht: Die beiden Zahlen messen nicht dasselbe.' },
+      { show: ['werk'], hi: ['t0', 't1', 't2', 't3', 't4', 't5'], dim: ['t6'], cap: 'Das Bundesurlaubsgesetz rechnet in Werktagen: alle Tage außer Sonn- und Feiertagen, also Montag bis Samstag (§ 3 Abs. 2 BUrlG).' },
+      { hide: ['werk'], show: ['arb'], ok: ['t0', 't1', 't2', 't3', 't4'], dim: ['t5', 't6'], cap: 'Selin arbeitet aber in einer Fünf-Tage-Woche. Für sie zählen nur Montag bis Freitag – Arbeitstage.' },
+      { show: ['f1'], cap: '24 Werktage bei 6 Werktagen pro Woche: Das Gesetz garantiert also 4 volle Wochen Urlaub.' },
+      { show: ['f2'], cap: '4 Wochen bei 5 Arbeitstagen pro Woche sind 20 Arbeitstage. Das gesetzliche Minimum für Selin: 20 Arbeitstage – nicht 24!' },
+      { hide: ['t0', 't1', 't2', 't3', 't4', 't5', 't6', 'arb', 'f1', 'f2'], show: ['bG', 'bT', 'bV', 'r1', 'r2', 'r3'], cap: 'Jetzt erst vergleichen – alles in Arbeitstagen und in der Rangfolge: Gesetz 20, Tarifvertrag 30, Vertrag 20.' },
+      { hi: ['bV'], cap: 'Der Vertrag erfüllt zwar das Gesetz. Aber er steht unter dem Tarifvertrag – und unterschreitet ihn um 10 Tage.' },
+      { show: ['st'], ok: ['bT'], dim: ['bV'], stamp: ['st'], cap: 'Günstigkeitsprinzip: Der rangniedrigere Vertrag darf nur besser sein, nie schlechter. Es gilt der Tarifvertrag – Selin bekommt 30 Arbeitstage.' }
+    ]
+  };
+})(this);
+
+</script>
+<script>
+SW.ui.mount(document.getElementById('app'), SW.AKTE, SW.store.create(SW.AKTE.ns));
+</script>
+</body>
+</html>
