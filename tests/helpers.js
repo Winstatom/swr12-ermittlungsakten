@@ -16,6 +16,7 @@ exports.openPage = function (rel, opts) {
     beforeParse: function (w) {
       w.HTMLCanvasElement.prototype.getContext = function () { return null; };
       w.HTMLMediaElement.prototype.load = function () {};
+      w.scrollTo = function () {}; // in jsdom nicht implementiert
       if (opts && opts.beforeParse) opts.beforeParse(w);
     }
   });

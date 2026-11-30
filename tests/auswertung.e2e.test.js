@@ -14,7 +14,7 @@ async function makeCard(browser, name, a1Wrong) {
   var p = await ctx.newPage();
   await p.goto('file://' + path.join(root, 'lb2/akte1-selin.html'));
   await p.fill('#sw-name', name); await p.fill('#sw-klasse', 'F12S2'); await p.click('#sw-start');
-  await p.evaluate(function () { SW.app.showKap(4); });
+  await p.evaluate(function () { SW.app.showTask('a4'); });
   await p.fill('[data-task="a4"] input[data-key="gesetzAT"]', a1Wrong ? '24' : '20');
   await p.click('[data-task="a4"] .sw-pruefen');
   await p.evaluate(function () { SW.app.showKap(SW.AKTE.kapitel.length - 1); });

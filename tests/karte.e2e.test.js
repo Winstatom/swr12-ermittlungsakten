@@ -23,7 +23,7 @@ async function setup(browser) {
 }
 
 async function solveA1(page) {
-  await page.evaluate(function () { SW.app.showKap(1); });
+  await page.evaluate(function () { SW.app.showTask('a1'); });
   var sol = { A: 'beurteilung', B: 'bedarf', C: 'entgelt', D: 'beendigung', E: 'entwicklung', F: 'beschaffung', G: 'motivation', H: 'verwaltung' };
   for (var k in sol) await page.selectOption('[data-task="a1"] select[data-key="' + k + '"]', sol[k]);
   await page.click('[data-task="a1"] .sw-pruefen');
@@ -103,6 +103,7 @@ test('Zeichnung wird gespeichert und als drawn markiert', async function () {
     var s = await setup(browser);
     await s.page.evaluate(function () { SW.app.showKap(SW.AKTE.kapitel.length - 1); });
     await s.page.click('[data-act="modus"][data-m="zeichnen"]');
+    await s.page.evaluate(function () { document.getElementById('sw-zeichenflaeche').scrollIntoView({ block: 'center' }); });
     var box = await s.page.locator('#sw-zeichenflaeche').boundingBox();
     await s.page.mouse.move(box.x + 30, box.y + 30);
     await s.page.mouse.down();
