@@ -1,0 +1,15 @@
+{
+  "name": "swr12-ermittlungsakten",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lernplattform SwR 12 (FOS Bayern) im True-Crime-Format",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tools/build.js && node --test tests/"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "1.4.4"
+  }
+}
