@@ -141,6 +141,6 @@ Durchgehend: Merkzettel Fachbegriffe (Begriffe beim Antippen im Text erklären u
 - Genaue Punktverteilung je Aufgabe.
 - Formulierung der Diskussionsfragen und der offenen Abschlussfrage, angelehnt an die Impulsprobleme; werden der Lehrkraft vor der Fertigstellung gezeigt.
 
-## 14. Offene Voraussetzung
+## 14. Bereitstellung
 
-- GitHub-Zugang: Das Anlegen und Befüllen des Repositorys ist aus dieser Sitzung derzeit nicht möglich. Bis dahin entsteht alles lokal und wird als ZIP geliefert.
+- Repository `Winstatom/swr12-ermittlungsakten` (öffentlich) ist angebunden. GitHub Pages muss einmalig in den Repository-Einstellungen aktiviert werden (Branch `main`, Ordner `/`).
